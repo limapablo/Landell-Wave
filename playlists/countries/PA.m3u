@@ -1,0 +1,147 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="a26e7e6e-2270-4f15-af80-300ddc1b4810" group-title="Panama | Chiriquí | Guayabal",GSRN-Faithful (Gospel)
+https://ams-pioneer02.dedicateware.com:1435/stream
+#EXTINF:-1 tvg-id="2ca4b62a-2ea2-4d5c-9328-810d01038a1c" group-title="Panama | Chiriquí | Nuevo San Carlitos",GSRN-F&S (Funk & Soul)
+https://ams-pioneer02.dedicateware.com:1425/stream
+#EXTINF:-1 tvg-id="d69c55a6-b065-4305-a605-3d628dda7b49" group-title="Panama | Chiriquí | Nuevo San Carlitos",GSRN-Jazz
+https://ams-pioneer02.dedicateware.com:1285/stream
+#EXTINF:-1 tvg-id="70889bc5-9593-458e-8f0f-c52ce58baf8e" group-title="Panama | Chiriquí | Nuevo San Carlitos",GSRN-Popular
+https://ams-pioneer02.dedicateware.com:1445/stream
+#EXTINF:-1 tvg-id="082e38fc-8545-4bae-97c3-eb7a8207429c" group-title="Panama | Panama | Juan Díaz",Super Q Panama
+https://sqserver.superqpanama.net:8005/superqpanama
+#EXTINF:-1 tvg-id="ca978096-5025-4dcc-8ba7-9137234af7a5" group-title="Panama | Panama | San Francisco",Like 105.7 FM Panamá
+https://usest-sp1.golivestream.net/8024/stream
+#EXTINF:-1 tvg-id="4cc058c9-d6ea-4258-ab64-b1fe33052ee1" tvg-logo="https://ui-avatars.com/api/?name=Antena+8&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Antena 8
+https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC_SC
+#EXTINF:-1 tvg-id="0dc5cb9e-5773-4dfc-8cb9-8381423ce022" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Panama | Panama | San José",Antenna Web Panama
+https://tinyurl.com/Antenna-Web-Panama
+#EXTINF:-1 tvg-id="0c5dc60d-5c5b-48eb-ba17-f4989407ce59" tvg-logo="https://ui-avatars.com/api/?name=Bautista&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Bautista
+https://stream.zeno.fm/ptduhpdcd2zuv
+#EXTINF:-1 tvg-id="914574ee-a3b1-47cf-a581-b9ad7acdd342" tvg-logo="https://ui-avatars.com/api/?name=Decadas+Solo+Baladas&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Decadas Solo Baladas
+https://stream.zeno.fm/5t7f63sd0rhvv
+#EXTINF:-1 tvg-id="8fdd598c-a5e6-41ca-9bec-d479120a9b6f" tvg-logo="https://ui-avatars.com/api/?name=Dj.+NuN+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Dj. NuN Radio
+https://servidor17.brlogic.com:7946/live
+#EXTINF:-1 tvg-id="c702dec6-d87d-4846-a9e5-8a831b0ac66f" tvg-logo="https://ui-avatars.com/api/?name=Estereo+Azul&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Estereo Azul
+https://playerservices.streamtheworld.com/api/livestream-redirect/ESTEREOAZULAAC_SC
+#EXTINF:-1 tvg-id="ecda204d-4755-4f24-bb3f-c02f0cec78a8" tvg-logo="https://ui-avatars.com/api/?name=FM99&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",FM99
+https://c34.radioboss.fm/stream/969
+#EXTINF:-1 tvg-id="6baf126e-4aa3-41c5-a9fc-f9a2fcc7763a" tvg-logo="https://ui-avatars.com/api/?name=Fusion+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Fusion Music
+https://stream.zeno.fm/idsj4jxw49ouv
+#EXTINF:-1 tvg-id="01061ab5-5a6c-4183-ad0c-668391c00585" tvg-logo="https://ui-avatars.com/api/?name=HIT+FM+Latinoamerica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",HIT FM Latinoamerica
+https://laradiossl.online:10429/
+#EXTINF:-1 tvg-id="7fc80386-67dc-4b47-a1a6-f6089e63b921" tvg-logo="https://ui-avatars.com/api/?name=Hola+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Hola Panama
+https://www.streaming507.net:8124/stream
+#EXTINF:-1 tvg-id="4595f49e-05be-4098-aeca-14c8974b1738" tvg-logo="https://ui-avatars.com/api/?name=Hosanna+Capital&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Hosanna Capital
+https://radios.host-pa.com:8044/stream
+#EXTINF:-1 tvg-id="e52b6f62-778f-4fee-a56d-a082923ada69" tvg-logo="https://ui-avatars.com/api/?name=Hosanna+Carismatica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Hosanna Carismatica
+https://radios.host-pa.com:8002/stream.mp3
+#EXTINF:-1 tvg-id="2424beb4-ffe7-4c3c-b063-78f9f02511a5" tvg-logo="https://ui-avatars.com/api/?name=La+Buena+Radio+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",La Buena Radio Panama
+https://stream.zeno.fm/qtmws4x8qmzuv
+#EXTINF:-1 tvg-id="bd2c8b70-c4f7-4e50-bfc5-5e4a2d633c16" tvg-logo="https://ui-avatars.com/api/?name=LA+EXITOSA+95.3+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",LA EXITOSA 95.3 FM
+https://stream.zeno.fm/nvpr0uec8e9uv
+#EXTINF:-1 tvg-id="a834460c-ff28-4d6d-89f3-c7fe58961123" tvg-logo="https://ui-avatars.com/api/?name=La+Ky+92.5+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",La Ky 92.5 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LAKY_PANAMAAAC_SC
+#EXTINF:-1 tvg-id="e0ae509e-fc31-40fa-9db9-167d590b2a08" tvg-logo="https://ui-avatars.com/api/?name=Los+40+Panam%C3%A1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Los 40 Panamá
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PANAAC_SC
+#EXTINF:-1 tvg-id="480fe3b3-7906-4cb6-92e6-af3099222ce6" tvg-logo="https://ui-avatars.com/api/?name=Los+40+Principales+PA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Los 40 Principales PA
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_PAN_SC
+#EXTINF:-1 tvg-id="be7a7521-7e2c-4f3d-8cb8-fcb99f34d4fb" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.globalstream.pro&size=128" group-title="Panama | Panama | San José",Mia Panama
+https://sonic.globalstream.pro/8036/stream
+#EXTINF:-1 tvg-id="767a977f-d65e-4c7e-849a-d7bb0b1ef2b0" tvg-logo="https://ui-avatars.com/api/?name=Mixes+Azuero+Radio+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Mixes Azuero Radio Panama
+https://stream.zeno.fm/zpft5vns4tzuv
+#EXTINF:-1 tvg-id="0d1c3563-ffd0-4cb4-a89e-f1e4de7e01be" tvg-logo="https://ui-avatars.com/api/?name=Musical+Venture+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Musical Venture Radio
+https://cast6.my-control-panel.com/proxy/musicalv/stream
+#EXTINF:-1 tvg-id="1c3f0619-ab03-429c-bc44-6e3e798edf93" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fnsrlive.vip&size=128" group-title="Panama | Panama | San José",NSR LIVE
+https://stream.nsrlive.vip/listen/nsrlive.vip/radio.mp3
+#EXTINF:-1 tvg-id="f26edf0f-3f58-47b1-8a71-995575eed723" tvg-logo="https://ui-avatars.com/api/?name=Panama+Hit+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Panama Hit Radio
+https://www.streaming507.net:8024/stream
+#EXTINF:-1 tvg-id="3f24e422-74d6-4bfe-a1d0-b3a8a89035ac" tvg-logo="https://ui-avatars.com/api/?name=Radio+Adoraci%C3%B3n+Internacional&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Adoración Internacional
+https://studio20.radiolize.com/radio/8050/radio.mp3
+#EXTINF:-1 tvg-id="058929f7-f2e7-4a50-bf62-ef4dba2bad1d" tvg-logo="https://ui-avatars.com/api/?name=Radio+Amor+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Amor Panama
+https://stream.zeno.fm/y2u27kg5138uv
+#EXTINF:-1 tvg-id="b0e78c34-f882-4d02-982e-d6fff374c994" tvg-logo="https://ui-avatars.com/api/?name=Radio+Chiriqui&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Chiriqui
+https://stream-177.surfernetwork.com/jdakxvgm30ptv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJqZGFreHZnbTMwcHR2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjZSSUM3eEV1UldLLWxXSnVqZV9yWHciLCJpYXQiOjE3OTYyMDM4NzMsImV4cCI6MTc5NjIwMzkzM30.1tu7JBflUl_KXXlMspM56PFCNlW923ZIk5bpiBkxl5k
+#EXTINF:-1 tvg-id="c121a7aa-b862-43e5-8f6f-03f2e2667203" tvg-logo="https://ui-avatars.com/api/?name=Radio+Cristiana+YouthForChrist&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Cristiana YouthForChrist
+https://stream.zeno.fm/0vw3q18eytzuv
+#EXTINF:-1 tvg-id="3ca6c397-f910-4588-9366-9eab9434b794" tvg-logo="https://ui-avatars.com/api/?name=Radio+Hogar&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Hogar
+https://www.streaming507.net:9222/stream
+#EXTINF:-1 tvg-id="5d55571d-c405-4d25-8154-a2d33890d0a0" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonic.globalstream.pro&size=128" group-title="Panama | Panama | San José",Radio Mia - Los Santos
+https://sonic.globalstream.pro/8042/stream
+#EXTINF:-1 tvg-id="fd074619-4cc8-4b56-95aa-f7e9a77e8f79" tvg-logo="https://ui-avatars.com/api/?name=Radio+Panama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Panama
+https://streaming.radiopanama.com.pa/stream
+#EXTINF:-1 tvg-id="ad6ec8fc-6753-4b5a-b370-e0ae48ad4ac4" tvg-logo="https://ui-avatars.com/api/?name=Radio+Pen%C3%ADnsula&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Península
+https://radio11.servidorderadio.net/8136/stream
+#EXTINF:-1 tvg-id="fbeb5b7e-7427-43ca-8221-4e852616cbda" tvg-logo="https://ui-avatars.com/api/?name=Radio+Rom%C3%A1ntica+Panam%C3%A1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Romántica Panamá
+https://stream-281.surfernetwork.com/q84q9ffcswzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxODRxOWZmY3N3enV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlEya0ZSNjV5Und5dVJKOHdHNThnVXciLCJpYXQiOjE3OTYyMDUzNzIsImV4cCI6MTc5NjIwNTQzMn0.8wB2O9j93K3qGfBSZ51mnW3x2dgdMqiSco6rKjFTtOo
+#EXTINF:-1 tvg-id="3faaae87-ccbb-4e72-ba7a-41b575edec9a" tvg-logo="https://ui-avatars.com/api/?name=Radio+Sonora&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Radio Sonora
+https://s30.myradiostream.com:20827/stream
+#EXTINF:-1 tvg-id="7b92fca9-3d66-44c8-946b-bbc513b69330" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.tmcreativos.com&size=128" group-title="Panama | Panama | San José",Ritmo 890 Am
+https://sonicpanel.tmcreativos.com/8046/stream
+#EXTINF:-1 tvg-id="2ad45f71-2aff-4df7-aebd-3e49a9f28f37" tvg-logo="https://ui-avatars.com/api/?name=Stereo+Fe+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Stereo Fe Radio
+https://www.streaming507.net:8016/stream
+#EXTINF:-1 tvg-id="d57e474a-208e-4c5f-bbec-6dab421792bf" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fapp.sonicpanelradio.com&size=128" group-title="Panama | Panama | San José",Top Radio
+https://app.sonicpanelradio.com/8054/stream
+#EXTINF:-1 tvg-id="ad03a2b2-91a7-4827-aa9b-fb7088bff0d2" tvg-logo="https://ui-avatars.com/api/?name=Vistazo+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Vistazo Online
+https://pcbrothers.net/listen/vistazoonline/vistazoonline
+#EXTINF:-1 tvg-id="09709479-ed19-4d0c-b9dd-13ac8f28dc8b" tvg-logo="https://ui-avatars.com/api/?name=Wakala+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Panama | Panama | San José",Wakala Radio
+https://wakalaradio.radioca.st/stream
+#EXTINF:-1 tvg-id="6679f26b-3354-4150-8f28-a7a21be51900" group-title="Panama | Panama | Unknown city",la mega
+https://usest-sp1.golivestream.net/8022/stream
+#EXTINF:-1 tvg-id="bf74c1bf-ad1e-4018-bc02-4c90d6f5d4e9" tvg-logo="https://share.google/2gyeGIferxFq9eJdv" group-title="Panama | Panama | Unknown city",Radio Onda Éxitos Panamá
+https://mediastreamm.com/8254/stream
+#EXTINF:-1 tvg-id="f570d89b-d8d3-4016-a1d2-42248689be8d" tvg-logo="https://pbs.twimg.com/profile_images/1246331679/Twiter_400x400.jpg" group-title="Panama | Panamá | Bella Vista",Omega Stereo
+https://www.streaming507.net:8048/stream
+#EXTINF:-1 tvg-id="f4262a98-e82e-4f38-997d-e7236b8f9ed3" tvg-logo="https://platform-upload.cdn-brlogic.com/253166/logo-horizontal/c58e9bf5473040817b5c350cd0f8561d.png" group-title="Panama | Panamá | Bella Vista",Radio Ancon
+https://servidor40-3.brlogic.com:7074/live?source=website
+#EXTINF:-1 tvg-id="cb57164d-ddb9-496a-8dcb-0ebd54c66b85" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/MypDp5LTEv.png" group-title="Panama | Panamá | San Felipe",Beat Life Panama
+https://cast4.asurahosting.com/proxy/ondabra2/stream
+#EXTINF:-1 tvg-id="1317c913-512c-48d1-bddc-be42e2e4b099" tvg-logo="https://cdn.onlineradiobox.com/img/l/2/33452.v5.png" group-title="Panama | Unknown region | Unknown city",AL TOPE RADIO
+https://server.laradio.online/proxy/edwin_chacon?mp=/stream
+#EXTINF:-1 tvg-id="2372baf4-797e-4ba6-b124-dad255b8967b" tvg-logo="https://www.antena8.com/wp-content/uploads/2019/04/logo-antena-peque.png" group-title="Panama | Unknown region | Unknown city",Antena 8 100.1 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/ANT8AAC.aac
+#EXTINF:-1 tvg-id="43db44ab-92e1-4db8-8f38-8a4d9da2842c" tvg-logo="https://i.imgur.com/xAIF7eX.jpeg" group-title="Panama | Unknown region | Unknown city",Brava Radio 507
+https://laradiossl.online:10660/
+#EXTINF:-1 tvg-id="65ece5f4-e9f5-4c0d-a8e2-f59b9c9d5a8b" tvg-logo="https://www.cht1077.com/images/bg.jpg" group-title="Panama | Unknown region | Unknown city",CHT FM 107.7
+https://radios.host-pa.com:8046/;
+#EXTINF:-1 tvg-id="2e3771f4-5a60-43a3-92c1-1d99910642d1" group-title="Panama | Unknown region | Unknown city",Dinamix fm
+https://jcbroadcast.org:8000/dinamixfm
+#EXTINF:-1 tvg-id="7560d23e-8605-4032-a0df-a8fe37242a7b" tvg-logo="https://www.estereoazul.com/wp-content/uploads/2019/03/logo-azul-1.png" group-title="Panama | Unknown region | Unknown city",Estéreo Azul 100.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/ESTEREOAZULAAC.aac
+#EXTINF:-1 tvg-id="1e586ac9-e78b-4522-b7ad-5cbf483257d1" group-title="Panama | Unknown region | Unknown city",Fabulosa Estéreo 100.5 FM
+https://www.streaming507.net:8130/stream
+#EXTINF:-1 tvg-id="323aca98-970c-4545-a667-b4abe656f7ee" tvg-logo="https://festival1540am.com/wp-content/uploads/2016/01/LOGO-NUEVO-transparente1.png" group-title="Panama | Unknown region | Unknown city",Festival 1540 AM
+http://streaming507.net:8128/stream
+#EXTINF:-1 tvg-id="cabdb540-aa7f-4bd8-bc4d-543063d6737e" tvg-logo="https://fmcorazonellenguajedelamor.com/wp-content/uploads/2024/04/fmcorazon-150x150.jpeg" group-title="Panama | Unknown region | Unknown city",FM Corazón 102.5
+https://sp4.colombiatelecom.com.co/8006/stream
+#EXTINF:-1 tvg-id="36395653-8cd9-40e2-bd4b-1ce9c3e6d50b" tvg-logo="https://pbs.twimg.com/profile_images/1233402500671250437/lEGH0-Yd_400x400.jpg" group-title="Panama | Unknown region | Unknown city",LA TIPIK
+https://stream.mixesurbanospty.com:8090/tipik.mp3
+#EXTINF:-1 tvg-id="55379f7f-2692-473f-a83f-390a0aacfeb6" tvg-logo="https://radioparallevar.com/wp-content/uploads/2020/08/magic_hd-e1695935759999.png" group-title="Panama | Unknown region | Unknown city",Magic FM
+https://laradio.stream/proxy/magicfm/stream
+#EXTINF:-1 tvg-id="b201735f-bade-4b10-9da7-672044b9c319" tvg-logo="https://assets.clrd.net/uploads/logos/autodj/019d92d3-969b-7071-a2df-da5a5b3fc6b1/b1b5469d-3920-4f6b-a07d-2edc8faae2bf.webp" group-title="Panama | Unknown region | Unknown city",Okey 96.3 FM
+https://icy.cloudrad.io/5b3fc6b1
+#EXTINF:-1 tvg-id="25975ffe-136a-4c96-b25a-2225cdaa52ad" tvg-logo="https://www.originalstereo.net/wp-content/uploads/2023/07/LOGO_ORIGINAL_STEREO.png" group-title="Panama | Unknown region | Unknown city",Original Stereo 90.7 FM
+https://original.radioca.st/;
+#EXTINF:-1 tvg-id="23749ae2-31cb-4121-9145-96fe81e66f31" group-title="Panama | Unknown region | Unknown city",Original Stereo 90.7 FM
+http://rosetta.shoutca.st:8931/;
+#EXTINF:-1 tvg-id="a3075574-5a91-11e9-a622-52543be04c81" group-title="Panama | Unknown region | Unknown city",RADIO MARIA PANAMA
+http://dreamsiteradiocp.com:8082/stream
+#EXTINF:-1 tvg-id="37562f27-e290-4065-b5ae-a70c43eb2737" tvg-logo="https://radiomaria.pa/wp-content/themes/radiomaria/img/logo-chiaro.png" group-title="Panama | Unknown region | Unknown city",RADIO MARIA PANAMA
+https://dreamsiteradiocp2.com/proxy/rmpanama2?mp=/stream
+#EXTINF:-1 tvg-id="0b59023f-7eaf-4f86-89ae-2d2e6e25a424" tvg-logo="https://www.rpcradio.com/site/assets/files/others/2018/02/28/MEDGEN/1034/dummylogo.768x461.jpg" group-title="Panama | Unknown region | Unknown city",RPC Radio
+https://s9.stweb.tv/thinkindot-fast-3/live/playlist.m3u8
+#EXTINF:-1 tvg-id="95dfbeef-7d88-4f4e-90db-e08466abf59c" group-title="Panama | Unknown region | Unknown city",Rumba FM
+https://laradiossl.online:10355/;stream.nsv
+#EXTINF:-1 tvg-id="0685eddf-858f-4034-99e5-40d959688900" tvg-logo="https://stereovida.org/mt-content/uploads/2023/05/stereo-vida.jpg" group-title="Panama | Unknown region | Unknown city",Stereo Vida Panama
+https://stream.zeno.fm/fz1rcfd1x1zuv
+#EXTINF:-1 tvg-id="c7372749-49a0-4514-8f24-406d2fe66699" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/103/telemetro-radio.d78fb02c.png" group-title="Panama | Unknown region | Unknown city",Telemetro Radio
+https://s9.stweb.tv/thinkindot-fast-1/live/playlist.m3u8
+#EXTINF:-1 tvg-id="963165f8-dc1c-4b6f-bdcd-cd833715b7a3" tvg-logo="https://www.tropiq.com/wp-content/uploads/2018/06/Logo-Tropi-Q.png" group-title="Panama | Unknown region | Unknown city",TropiQ
+https://www.streaming507.net:8140/stream
+#EXTINF:-1 tvg-id="ed3bbacb-8945-4733-b641-c43e95146365" tvg-logo="https://cdn-profiles.tunein.com/s186597/images/logod.png" group-title="Panama | Unknown region | Unknown city",TVN Radio
+https://mdstrm.com/audio/654a5c9f40fd924d7ba3cd41/live.m3u8?_=1742584558819&dnt=true&player=6652918b0895f378e25e2728&uid=bd4OLrAP9gIxbw92y28cJBSUgVhCxWFY&sid=XbHbf3SdW8OPynroe95JSyz2nfB3iN5C&pid=coEcFUo064cTG0feq0zr1KKM5touhYMQ&an=tvn-pass-app-web&at=web-app&av=v1.0.18&sc=0&ref=tvn-especiales-editorial-comercial.s3.us-east-2.amazonaws.com&res=1536x864
+#EXTINF:-1 tvg-id="37f0a7ca-02db-4021-b1f9-689ac498194c" tvg-logo="https://www.fmultrastereo.com/assets/images/logo-ultrastereo.png" group-title="Panama | Unknown region | Unknown city",Ultra Stereo 98.9 FM
+https://www.streaming507.net:8134/stream
+#EXTINF:-1 tvg-id="4817a306-7501-47db-b73f-2d3ea7e394ae" tvg-logo="https://grupojapradiotv.com/wp-content/themes/yootheme/cache/47/yxy-4721fd1e.webp" group-title="Panama | Unknown region | Unknown city",YXY
+https://sp4.colombiatelecom.com.co:8006/stream
+#EXTINF:-1 tvg-id="960b3af3-0601-11e8-ae97-52543be04c81" tvg-logo="https://amoriginal.net/wp-content/uploads/2024/03/cropped-logo_am_original_v2_512x512-180x180.png" group-title="Panama | Veraguas | Unknown city",AM Original 1180 Veraguas
+http://rosetta.shoutca.st:9264/stream

@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="b4358b1d-30f4-4a42-974e-a633e49b25e8" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="The Comoros | Comoros | Koimbani",Antenna Web Moroni
+https://tinyurl.com/AntennaWebcomore
+#EXTINF:-1 tvg-id="49962924-7cac-4b85-9eb0-b61afd5a1ead" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fvestaradio.com&size=128" group-title="The Comoros | Comoros | Koimbani",Radio Océan Indien
+https://stream.vestaradio.com/RadioMRV
+#EXTINF:-1 tvg-id="abd944ed-126f-48c7-a917-dd58dde7e793" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="The Comoros | Comoros | Koimbani",ZAWIYA FM
+https://listen.radioking.com/radio/400576/stream/452719
+#EXTINF:-1 tvg-id="65927162-0c6e-42cf-980b-56b1a3721aa5" group-title="The Comoros | Grande Comore | Bahani",Radio Chifa
+http://www.radiochifa.fr:8000/main
+#EXTINF:-1 tvg-id="e109a504-99de-4eb2-b071-9b6e7b1c072b" group-title="The Comoros | Grande Comore | Bahani",Radio Chifa
+http://www.radiochifa.fr:8000/main
+#EXTINF:-1 tvg-id="a7a7cec4-59f2-447b-bae2-b729f6d42f60" group-title="The Comoros | Grande Comore | Bahani",Radio Chifa
+http://164.132.107.52:8000/main
+#EXTINF:-1 tvg-id="d7da8f81-c68d-11e8-a498-52543be04c81" group-title="The Comoros | Unknown region | Unknown city",Radio Domoni Inter
+http://www.domoni-inter.org:8000/live
