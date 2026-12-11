@@ -1,0 +1,79 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="8d19ab98-ff22-440c-af05-0b1669b8a2ba" tvg-logo="https://beufm.kz/template/logo_white.png" group-title="Kazakhstan | Almaty | Almaty",((beu))
+https://stream.beufm.kz/beufm
+#EXTINF:-1 tvg-id="465e8c27-0340-4e2b-a067-3319f55cdbff" tvg-logo="https://palmerablanca.com/cover.png" group-title="Kazakhstan | Almaty | Almaty",Palmera Blanca radio - Daystream
+https://daystream.palmerablanca.com/daystream-128.mp3
+#EXTINF:-1 tvg-id="56963e07-ab34-4a52-9149-b4a6ee37fbe3" group-title="Kazakhstan | Almaty | Unknown city",Darhan Radio
+https://stream.darhanradio.com/live
+#EXTINF:-1 tvg-id="9239fe5a-34fd-4f22-a021-4e835fdad527" group-title="Kazakhstan | Almaty | Unknown city",Energy FM 102.2 Almaty
+http://89.219.34.117:8008/NEWENERGY
+#EXTINF:-1 tvg-id="a47510c5-2d32-11e9-a35e-52543be04c81" group-title="Kazakhstan | Almaty | Unknown city",KTK TV
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:-1 tvg-id="3aa2641c-45aa-4ee8-b1e2-1b397fac47e5" tvg-logo="https://qazradio.fm/images/qazradio.png" group-title="Kazakhstan | Almaty | Unknown city",Qazaq radiosy
+https://radio-streams.kaztrk.kz/qazradio/qazradio/icecast.audio
+#EXTINF:-1 tvg-id="a2bd39a4-986a-40b6-87bd-8d11177a058f" tvg-logo="https://radio.muzzone.tv/logo-kazakhstan.jpg" group-title="Kazakhstan | Almaty (City) | Unknown city",MUZZONE RADIO
+https://stream4.rcast.net/74046
+#EXTINF:-1 tvg-id="ec84163e-cb4f-4b60-b62a-eb905c84dfdc" group-title="Kazakhstan | Aqmola | Zhana Kiima",Auto Radio Kazakhstan
+http://178.88.167.62:8080/AVTORADIO_192
+#EXTINF:-1 tvg-id="dd1745e2-b8ee-46fb-b82b-2aae118e7ff4" tvg-logo="https://play-lh.googleusercontent.com/5RoB9Ug0phTuTpTqgExTIo5cdgPllBJhvpEmLfj_t2tZCkUJst9OzrwzhgsNGvv_VwQ=w240-h480-rw" group-title="Kazakhstan | Aqtobe | Aktobe",Aspan FM
+http://77.240.38.228:8000/aspanfm
+#EXTINF:-1 tvg-id="065763eb-324c-4565-8c7e-ee1f0652d607" group-title="Kazakhstan | Karagandinskaja oblast' | Karagandy",Жаңа Lounge
+https://live.zhanafm.kz:8443/zhanalounge
+#EXTINF:-1 tvg-id="46793fb4-4daf-47c6-b64e-f59510f2ec14" group-title="Kazakhstan | Karagandinskaja oblast' | Karagandy",Жаңа MIX
+https://live.zhanafm.kz:8443/zhanamix
+#EXTINF:-1 tvg-id="6e18d0d4-d3f4-436e-b7df-efb27105d92e" tvg-logo="https://zhanafm.kz/favicon-32x32.png" group-title="Kazakhstan | Karagandinskaja oblast' | Karagandy",Жаңа Rock
+https://live.zhanafm.kz:8443/zhanarock
+#EXTINF:-1 tvg-id="0f5b450f-2e5f-461a-bfc7-401b5c2067ce" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128" group-title="Kazakhstan | Kazakhstan | Qarsaqbay",Love Radio
+https://stream.gakku.kz:8443/love128.mp3
+#EXTINF:-1 tvg-id="3e5203f2-2370-42bc-bbea-04f56a07c202" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128" group-title="Kazakhstan | Kazakhstan | Qarsaqbay",Радио АВЕРС
+https://listen9.myradio24.com/8134
+#EXTINF:-1 tvg-id="7f933a95-11ab-4af1-bb3d-aefce2c99750" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128" group-title="Kazakhstan | Kazakhstan | Qarsaqbay",Радио Дача
+https://stream.gakku.kz:8443/dacha
+#EXTINF:-1 tvg-id="7e7fcdd3-2113-407a-944a-f176308d1d21" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B5%D1%82%D1%80%D0%BE+FM+%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan | Kazakhstan | Qarsaqbay",Ретро FM Казахстан
+https://hls-01-retro.emgsound.ru/12/128/playlist.m3u8
+#EXTINF:-1 tvg-id="3f0e10ed-9019-4873-bff4-41bdc9887b41" tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+%D0%90%D0%B7%D0%B8%D1%8F&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan | Kazakhstan | Qarsaqbay",Русское Радио Азия
+https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3
+#EXTINF:-1 tvg-id="e11cc315-37bf-4b05-a3ac-039f546fdb44" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128" group-title="Kazakhstan | Kazakhstan | Qarsaqbay",Той Думан
+https://stream.gakku.kz:8443/live.mp3
+#EXTINF:-1 tvg-id="faf8bdda-5653-438e-94a2-e8fdad745661" group-title="Kazakhstan | Pawlodar | Pavlodar",Радио NS Павлодар
+https://service.ns.kz/bc/live
+#EXTINF:-1 tvg-id="53d8dc8f-92cf-452f-8674-3d404e91e776" tvg-logo="https://streema.com/_ipx/f_avif,webp&q_80&s_160x160/https://static-media.streema.com/media/cache/e2/b9/e2b9f77fd2d83b6447e2bb6ebb6a9f22.jpg" group-title="Kazakhstan | Semey | Unknown city",Radio 90 Eurodance
+https://myradio24.org/5967
+#EXTINF:-1 tvg-id="700c9a09-b765-4c30-b484-f41729ed4afc" group-title="Kazakhstan | Semey | Unknown city",Радио 7 Семей
+https://listen2.myradio24.com/8334
+#EXTINF:-1 tvg-id="d42ce8ee-f967-4f2a-8dfe-06b730899968" tvg-logo="https://ui-avatars.com/api/?name=Synthwave+Club&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan | Ulytau Region | Qarsaqbay",Synthwave Club
+https://stream.zeno.fm/hutw7c7q9c0uv
+#EXTINF:-1 tvg-id="6753dc9f-2923-4c41-bf15-00d1cf854771" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyrh.ru&size=128" group-title="Kazakhstan | Ulytau Region | Qarsaqbay",Айсын FM
+https://listen.myrh.ru/balalarfm
+#EXTINF:-1 tvg-id="616573f5-571b-479a-8c38-32d21ca06745" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128" group-title="Kazakhstan | Ulytau Region | Qarsaqbay",Радио Агла ша
+https://listen9.myradio24.com/91712
+#EXTINF:-1 tvg-id="2e6a360a-f107-492f-83a0-96e1b9ea4963" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiokn.kz&size=128" group-title="Kazakhstan | Ulytau Region | Qarsaqbay",Радио КН
+https://player.radiokn.kz/56
+#EXTINF:-1 tvg-id="2b89d5b7-6cee-447c-8561-2f564ef33ec0" group-title="Kazakhstan | Unknown region | Unknown city",Green Dance Kazachstan
+https://listen.radio-greendance.su/listen/green_dance/green_dance
+#EXTINF:-1 tvg-id="75437893-9527-4de8-902e-c04f08af2dfc" tvg-logo="https://loveradio.kz/img/touch-icon-ipad-pro.png" group-title="Kazakhstan | Unknown region | Unknown city",Love Radio Kazakhstan
+https://stream.gakku.tv:8443/love128.mp3
+#EXTINF:-1 tvg-id="41a64f88-c639-4f5b-8dec-0543f94ceb1a" group-title="Kazakhstan | Unknown region | Unknown city",Pioner FM
+https://live.zhanafm.kz:8443/pionerfm
+#EXTINF:-1 tvg-id="a9c1d385-48ed-4e6c-b235-0d4f2e383916" tvg-logo="https://cdn.onlineradiobox.com/img/l/7/3257.v8.png" group-title="Kazakhstan | Unknown region | Unknown city",Radio Bulbul
+https://radiobulbul.stream.laut.fm/radiobulbul
+#EXTINF:-1 tvg-id="193a1672-2f14-43c1-8290-7ceb3a6e132b" group-title="Kazakhstan | Unknown region | Unknown city",Radio Nostalgie (Kazakhstan)
+https://listen7.myradio24.com/alexx333
+#EXTINF:-1 tvg-id="2c21d6a9-8cf2-4d26-a4bb-712352e918db" tvg-logo="https://cdn.onlineradiobox.com/img/l/1/99521.v1.png" group-title="Kazakhstan | Unknown region | Unknown city",Russian Dance Radio
+https://lux-radio.com:8015/stream
+#EXTINF:-1 tvg-id="21745b17-764e-471a-ae34-5f92c88e7e34" tvg-logo="https://qazradio.fm/images/icon-114x114.png?9" group-title="Kazakhstan | Unknown region | Unknown city",Shalqar
+https://radio-streams.kaztrk.kz/shalqar/shalqar/icecast.audio
+#EXTINF:-1 tvg-id="b6880700-012f-44dc-89bf-cdcae418bf7b" tvg-logo="https://svetilo.online/wp-content/uploads/2026/01/svetilo.online-logo.webp" group-title="Kazakhstan | Unknown region | Unknown city",SVETILO.ONLINE - духовно - осознанное
+https://streams.svetilo.online/listen/svetilo.online/radio.mp3
+#EXTINF:-1 tvg-id="a0d11402-f9cd-487a-904f-cabc86924a8c" group-title="Kazakhstan | Unknown region | Unknown city",Zhulduz Radio
+http://91.201.214.229:8000/zhulduz
+#EXTINF:-1 tvg-id="59996d89-7bf3-4c1f-80b3-a141ac769fa3" group-title="Kazakhstan | Unknown region | Unknown city",ЖАНА FM
+https://live.zhanafm.kz:8443/zhanafm_onair
+#EXTINF:-1 tvg-id="51dd947f-f30a-4f15-8259-7c062190e8c1" group-title="Kazakhstan | Unknown region | Unknown city",Радио SANA
+https://listen4.myradio24.com/radiosana
+#EXTINF:-1 tvg-id="017ee3eb-83e7-45cb-88e0-cf3a222c0f2d" group-title="Kazakhstan | Unknown region | Unknown city",Радио Рауан
+https://listen4.myradio24.com/rauan
+#EXTINF:-1 tvg-id="4beb9a12-0267-4726-a9ea-33a88754811b" group-title="Kazakhstan | Unknown region | Unknown city",Радио Талап
+https://okeyradio.ru/okey
+#EXTINF:-1 tvg-id="22a02704-edaa-4f2a-b90b-77ee2b8e4189" tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240423_115629497.jpg?alt=media&token=ffd13e64-214c-4108-b5e5-8a7ab3355f27" group-title="Kazakhstan | Unknown region | Unknown city",Радио ТМК
+https://a4.radioheart.ru:9036/RH13170

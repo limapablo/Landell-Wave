@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="98688060-6cbe-4f73-be94-da8d8efc2ead" group-title="Qatar | Ad Dawḩah | Aţ Ţarfah",Al araby
+https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio
+#EXTINF:-1 tvg-id="7d796fbc-95c2-4a46-a69c-4f2371a4a589" group-title="Qatar | Al-Shahaniya | Ash Shīḩānīyah",Radio Uthamiyae FM
+https://ssl.aloncast.com:1595/
+#EXTINF:-1 tvg-id="a6bc8a3b-67bf-4042-9af8-f7bad29f0734" tvg-logo="https://www.aljazeera.com/wp-content/uploads/2025/05/english-live-1747222410.png?resize=270%2C270&quality=80" group-title="Qatar | Baladiyat ad Dawhah | As Sadd",Al Jazeera - English
+https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
+#EXTINF:-1 tvg-id="87837d17-7314-459a-adb4-3a0b9bf76bbf" group-title="Qatar | Doha | Unknown city",Qatar Radio
+https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8
+#EXTINF:-1 tvg-id="d16884d0-0340-43af-a687-94f3f75bf6ca" tvg-logo="https://qbsradio.qa/assets/images/logomix1.png" group-title="Qatar | Doha | Unknown city",QBS Radio 97.5
+https://live.kwikmotion.com/qmcqbsradiolive/qbsradio/playlist.m3u8
+#EXTINF:-1 tvg-id="f518d918-8700-460f-89f4-de27b6cc8dce" tvg-logo="https://www.aljazeera.com/favicon_aje.ico" group-title="Qatar | Doha QATAR | Farīj Kulayb",Al Jazeera English (Audio)
+https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
+#EXTINF:-1 tvg-id="a653a073-83fe-4f31-94df-c10894240992" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128" group-title="Qatar | Qatar | Ash Shīḩānīyah",rede brazil live Doha
+https://sonicpanel.oficialserver.com:7164/
+#EXTINF:-1 tvg-id="e4046469-8cef-4ffd-a95d-528e57e4641b" group-title="Qatar | Unknown region | Unknown city",Al Jazeera - Arabic
+http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
+#EXTINF:-1 tvg-id="a93d497f-74d9-43b9-bb61-fe376ebe240e" tvg-logo="https://www.aljazeera.net/wp-content/uploads/2025/05/arabic-live-1747222223.jpg" group-title="Qatar | Unknown region | Unknown city",Al Jazeera Arabic
+https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8
+#EXTINF:-1 tvg-id="5d9e440c-d634-4473-b56c-8f505ed33302" group-title="Qatar | Unknown region | Unknown city",aljazeera
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-id="edc133eb-0736-4056-a955-2f02fdc8c0e2" tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/7/71/Aljazeera.svg/1200px-Aljazeera.svg.png" group-title="Qatar | Unknown region | Unknown city",الجزيرة صوت
+https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
+#EXTINF:-1 tvg-id="244cf1a8-52d8-4e26-bf23-821a21129bbf" tvg-logo="https://www.aljazeera.net/favicon.ico" group-title="Qatar | Unknown region | Unknown city",قناة الجزيرة
+https://live-hls-web-aja.getaj.net/AJA/06.m3u8

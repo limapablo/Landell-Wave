@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="a3e9a601-4db7-4cdd-89ba-f44e2f4b70e0" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Botswana | Botswana | Unknown city",Antenna Web Gaborone
+https://tinyurl.com/AntennaWebGaborone
+#EXTINF:-1 tvg-id="56039fe9-7dfe-4c76-b0e1-2fd0c2968c62" group-title="Botswana | South-East | Ramotswa",Moagi Sharp FM
+https://play.radioking.io/moagi-sharp-fm/917321
+#EXTINF:-1 tvg-id="68c06be6-cab9-4c88-9872-6719839a287b" group-title="Botswana | Unknown region | Unknown city",Duma FM
+http://s3.voscast.com:10076/stream
+#EXTINF:-1 tvg-id="89e6f90f-35e5-4dc4-9068-68ca4ef8c631" group-title="Botswana | Unknown region | Unknown city",DumaFM
+http://s3.voscast.com:10076/;
+#EXTINF:-1 tvg-id="4b55e126-ebed-4530-9616-d65aaba2af50" tvg-logo="https://ui-avatars.com/api/?name=JazzySoul+Radio+Nata&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Botswana | Unknown region | Unknown city",JazzySoul Radio Nata
+https://az13.yesstreaming.net:8360/radio.mp3
+#EXTINF:-1 tvg-id="7057d1f1-729f-4aae-bccd-987331d87ee8" tvg-logo="https://yaronafm.co.bw/wp-content/uploads/2020/05/logo-yarona.png" group-title="Botswana | Unknown region | Unknown city",Yarona FM
+http://capeant.antfarm.co.za:8000/yarona

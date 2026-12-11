@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="0a16ed25-639b-4400-8e29-2a8a3b2a34e6" tvg-logo="https://ui-avatars.com/api/?name=Mapholi+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Lesotho | Lesotho | Mantsonyane",Mapholi Fm
+https://a12.asurahosting.com/listen/mapholi_fm/radio.mp3?1756077409753=
+#EXTINF:-1 tvg-id="ad63f57d-76bc-40a4-b592-3682901887de" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Lesotho | Thaba-Tseka | Mantsonyane",Antenna Web Maseru
+https://tinyurl.com/AntennaWebMaseru
+#EXTINF:-1 tvg-id="6d02ff25-d00e-4fab-8ae1-2159e3388b43" tvg-logo="https://dreamsiteradioplayer.it/wf/wflesotho/tmp/images/default.jpg" group-title="Lesotho | Unknown region | Unknown city",Radio Maria Lesotho
+https://dreamsiteradiocp5.com/proxy/rmlesotho?mp=/stream

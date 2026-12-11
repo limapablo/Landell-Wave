@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="60af2bb3-ebb0-4456-84d1-410102621fcf" tvg-logo="https://ui-avatars.com/api/?name=Bangladesh+Betar&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Bangladesh | Bangladesh | Dukuria",Bangladesh Betar
+https://stream.zeno.fm/8sn7cac604zuv
+#EXTINF:-1 tvg-id="79faaa2b-9edb-44c6-a265-09cd7758306f" tvg-logo="https://i.postimg.cc/0NWMBYGh/bd-radio-foorti.webp" group-title="Bangladesh | Dhaka | Dhaka",Radio Foorti
+https://radiofoorti.fm/api/stream
+#EXTINF:-1 tvg-id="b174d5db-bfb0-4274-b284-96fc98e81311" tvg-logo="https://radiojkkniu.vercel.app/radiojkkniu_logo.png" group-title="Bangladesh | Dhaka | Mymensingh",Radio JKKNIU
+https://stream.zeno.fm/risgdzpf1cxtv
+#EXTINF:-1 tvg-id="46e58cb0-de1f-4664-a5a5-0807d1ef8c0f" tvg-logo="https://radioullash.com/wp-content/uploads/2021/07/cropped-radio-ullash-round-180x180.png" group-title="Bangladesh | Dhaka | Unknown city",Radio Ullash
+http://stream.zeno.fm/gpgkgp9mp18uv.mp3
+#EXTINF:-1 tvg-id="b93c0711-31d0-4aae-8580-2620c7813c59" tvg-logo="https://i.postimg.cc/DZmTxs5c/bd-spice-fm.webp" group-title="Bangladesh | Dhaka | Unknown city",Spice FM
+https://stream.spicefmbd.com/stream.m3u8
+#EXTINF:-1 tvg-id="58940095-dc8b-477f-a7e1-cbac01932f5c" tvg-logo="https://www.mellowbangla.com/icon.png" group-title="Bangladesh | Dhaka Division | Dhanmondi",Mellow Bangla
+https://radio.mellowbangla.com/stream
+#EXTINF:-1 tvg-id="953034fd-4289-41d3-8836-6de4e3577646" tvg-logo="https://cdn-radiotime-logos.tunein.com/s260643q.png" group-title="Bangladesh | Dhaka Division | Gulshan",Radio Bhumi
+https://stream-156.zeno.fm/be5bqmk1k18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJiZTVicW1rMWsxOHV2IiwiaG9zdCI6InN0cmVhbS0xNTYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjB1c0x1ZURGVEhTR0EwSDE1N2VBVmciLCJpYXQiOjE3MzU0NTM5MjQsImV4cCI6MTczNTQ1Mzk4NH0.vjlgqsHzQRt-_2T0LIHscJkAVHXd8hYV8Z6NDvvEWYk
+#EXTINF:-1 tvg-id="80b6b9c0-9692-4829-bc11-cdb0956d627d" group-title="Bangladesh | Mymensingh | Unknown city",Radio Vivid Voice
+https://stream.zeno.fm/xuin6ocdc2juv
+#EXTINF:-1 tvg-id="4ef03374-f664-4b2c-91b2-b37b9ab4c32a" group-title="Bangladesh | Rajshahi | Rajshahi",Rajshahi FM
+https://stream.zeno.fm/nxfshdayjrdvv
+#EXTINF:-1 tvg-id="c6428c62-75d9-11ea-b1cf-52543be04c81" group-title="Bangladesh | Unknown region | Unknown city",AL-QURAN BANGLA
+http://66.45.232.131:9994/;stream/1/;
+#EXTINF:-1 tvg-id="42135588-75d9-11ea-b1cf-52543be04c81" tvg-logo="https://www.liveonlineradio.net/wp-content/uploads/2011/08/bangla-al-quran-1.jpg" group-title="Bangladesh | Unknown region | Unknown city",AL-QURAN BANGLA
+http://66.45.232.131:9994/
+#EXTINF:-1 tvg-id="520d1aba-0149-47bb-a007-fdf903ec2d1a" group-title="Bangladesh | Unknown region | Unknown city",Dhaka FM 90.4
+http://118.179.219.244:8000/;?n=d70ecddb2aebf420177c
+#EXTINF:-1 tvg-id="016f355b-e306-4a4d-a4f3-d80fe56c423f" group-title="Bangladesh | Unknown region | Unknown city",Muhammad Siddiq al-Minshawi
+https://qurango.net/radio/mohammed_siddiq_alminshawi
+#EXTINF:-1 tvg-id="e52e5607-4d6f-4efd-a5bc-29a815f8d066" group-title="Bangladesh | Unknown region | Unknown city",Peoples Radio 91.6 FM
+https://s3.myradiostream.com:14498/listen.mp3
+#EXTINF:-1 tvg-id="d3de929b-1967-4082-8f9e-b2b57a3377b9" group-title="Bangladesh | Unknown region | Unknown city",Radio GoonGoon
+https://audio.streamcast.xyz/listen/radiogoongoon/radio.mp3
+#EXTINF:-1 tvg-id="4aa68f72-39dd-44d2-b57f-099078a94755" group-title="Bangladesh | Unknown region | Unknown city",বাংলাদেশ বেতার ঢাকা ক
+http://as1.digitalsynapsebd.com:8582/;

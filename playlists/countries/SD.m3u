@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="57de9e48-20d7-48c7-94bd-8450ce48103a" tvg-logo="https://ui-avatars.com/api/?name=Hero+Radio+%28Sudan%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | North Kordofan | El Obeid",Hero Radio (Sudan)
+https://a2.asurahosting.com:6790/sudan.mp3
+#EXTINF:-1 tvg-id="ee4b8b15-8d7a-4946-a97b-59bc5c588853" tvg-logo="https://ui-avatars.com/api/?name=RADIO+SAMAR&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | North Kordofan | El Obeid",RADIO SAMAR
+https://radio.radiosamar.org/samar_64
+#EXTINF:-1 tvg-id="a93ac406-4094-4822-9f40-bde7a7866f22" tvg-logo="https://ui-avatars.com/api/?name=%DB%A9+%D8%A7%D9%84%D8%B2%D8%A7%D9%88%D9%8A%D8%A9+%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D9%86%D9%8A%D8%A9+%DB%A9&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | North Kordofan | El Obeid",۩ الزاوية التجانية ۩
+https://tijaniyyah.asuscomm.com:8000/stream/1/
+#EXTINF:-1 tvg-id="a4a6f1e1-a25c-4b25-99e4-ebc075b4e0eb" tvg-logo="https://ui-avatars.com/api/?name=%E2%9D%A6+%D8%A3%D9%87%D9%84+%D8%A7%D9%84%D8%B5%D9%81%D8%A7+%E2%9D%A6&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | North Kordofan | El Obeid",❦ أهل الصفا ❦
+https://tijaniyyah.asuscomm.com:8000/stream/4/
+#EXTINF:-1 tvg-id="64730abe-5846-4daf-a701-e84cb1e4c67b" tvg-logo="https://ui-avatars.com/api/?name=%E2%AC%A4+%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9+%D8%A7%D9%84%D9%85%D9%82%D8%B1%D9%86+%E2%AC%A4&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | North Kordofan | El Obeid",⬤ إذاعة المقرن ⬤
+https://tijaniyyah.asuscomm.com:8000/stream/5/
+#EXTINF:-1 tvg-id="9af57126-c90b-4956-be29-6cfd79e237a8" tvg-logo="https://ui-avatars.com/api/?name=%EF%B7%BA+%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9+%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D8%AD+%EF%B7%BA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | North Kordofan | El Obeid",ﷺ إذاعة المديح ﷺ
+https://tijaniyyah.asuscomm.com:8000/stream/3/
+#EXTINF:-1 tvg-id="4974ff56-f36a-48d9-a0bb-cd3b5ce07f31" tvg-logo="https://dialradio.live/favicon.ico" group-title="The Sudan | Nouvelle-Aquitaine | Unknown city",Dial Radio
+https://cast.dialradio.live/stream.aac
+#EXTINF:-1 tvg-id="2bc7481e-1736-4ff1-8502-5632a0715e33" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="The Sudan | Sudan | El Obeid",Antenna Web Khartum
+https://tinyurl.com/AntennaWebKhartum
+#EXTINF:-1 tvg-id="f8cd8c0b-b9cb-4cca-aa4c-16244a0abb03" tvg-logo="https://ui-avatars.com/api/?name=AYWA+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | Sudan | El Obeid",AYWA FM
+https://cast4.asurahosting.com/proxy/aywafm/stream
+#EXTINF:-1 tvg-id="df068616-d29b-43c6-ab9e-fc50610eaf6e" tvg-logo="https://ui-avatars.com/api/?name=Radio+DeeShaK%21-+Sudan&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | Sudan | El Obeid",Radio DeeShaK!- Sudan
+https://s7.reliastream.com/proxy/osmmal01?mp=%2Fstream
+#EXTINF:-1 tvg-id="a7be6b28-0c11-420e-9b96-1262254889fd" tvg-logo="https://ui-avatars.com/api/?name=%DB%9E+%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9+%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86+%DB%9E&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="The Sudan | Sudan | El Obeid",۞ إذاعة القرآن ۞
+https://tijaniyyah.asuscomm.com:8000/stream/2/
+#EXTINF:-1 tvg-id="8d0e2e24-22c4-4544-8eb9-5f9fba1c441d" tvg-logo="https://www.dabangasudan.org/wp-content/uploads/2022/12/dabanga-logo-x2.png" group-title="The Sudan | Unknown region | Unknown city",Dabanga Radio
+https://stream.dabangasudan.org/
+#EXTINF:-1 tvg-id="9793ba8c-91b0-4109-b053-d88a29bc2672" group-title="The Sudan | Unknown region | Unknown city",HAWA al Sudan
+https://stream.zeno.fm/mqctx1bfd8zuv
+#EXTINF:-1 tvg-id="25e55b99-0e82-4fc6-ab43-4a875451fbec" tvg-logo="https://www.secretoffuture.com/favicon.ico" group-title="The Sudan | Unknown region | Unknown city",SECRET OF FUTURE
+https://panel.radiocast.net/listen/secret_of_future/radio.mp3

@@ -1,0 +1,211 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="cc242589-6948-4e3c-948a-ef20195805c5" group-title="Estonia | Estonia | Tallinn",Raadio 7
+https://edge05.cdn.bitflip.ee:8888/R7
+#EXTINF:-1 tvg-id="8996b9dc-bc84-4fd9-8bd6-12e0af4d25e5" tvg-logo="https://ui-avatars.com/api/?name=Raadio+4+-+ER4&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Estonia | Estonia | Vändra",Raadio 4 - ER4
+https://icecast.err.ee/raadio4madal.mp3
+#EXTINF:-1 tvg-id="5714900d-8b99-476d-b100-dc6103206a38" tvg-logo="https://ui-avatars.com/api/?name=Sooviraadio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Estonia | Estonia | Vändra",Sooviraadio
+https://play.sooviraadio.net/stream.mp3
+#EXTINF:-1 tvg-id="91ff5c64-9080-4976-b506-aee6c755a94a" tvg-logo="https://starfm.tv3.ee/ui/images/icons//apple-icon-120x120.png" group-title="Estonia | Harjumaa | Järveküla",Star FM Eesti
+https://ice.leviracloud.eu/starFMEesti96-aac
+#EXTINF:-1 tvg-id="64fac07f-7b58-4212-b441-df480b7136c8" tvg-logo="https://coolfm.ee/assets/logo/coolfm-logo-on-cobalt.svg" group-title="Estonia | Harjumaa | Kesklinn",Cool FM
+http://94.130.105.20/listen/coolfm/radio.mp3
+#EXTINF:-1 tvg-id="19233009-58fb-43cc-89cd-84ffa36d3676" group-title="Estonia | Harjumaa | Kesklinn",Duo Country
+http://le304.euddn.net/bed1076a7195edfdf8ecf6ec58880f970fac0f639d59b58839c57b7105b4ebc997a7589458530f48a9ee1d31e93e3de9d0437e6ed400809a4e65f2b44f75567dca37e2c3dd5f08a2b5d16a059a6107a852242076805179d89b39e8c716a2ae4179acb7c5f4dc1dc861dc6a1d67b098f2223b8cf391d1efc985f9ba1955f94231ed7d6fd9cc81240c5fc05c015d11bd45c1cb7039034fd884700664781784574a1b35184299d95fb1f7504866516d28bc/dc_duocountry.aac
+#EXTINF:-1 tvg-id="499138df-1d11-4cda-ba38-d9deaa15ee8f" tvg-logo="https://f302.pmo.ee/9fiNHF2zDHnAOorNiKg4V0He9XM=/460x460/smart/filters:quality(90)/https://f303.pmo.ee/media/2023/07/duo-rock.png" group-title="Estonia | Harjumaa | Kesklinn",Duo Rock
+http://le304.euddn.net/19960d836b2fa67124d900b225fc00033a20dade46b6cd7c1b2b7f2221d251fff6d9b26d3dd15a82108d5a7f61808765ecb82e103784ac1ea21cdd19c2c513fb87755ffb406dff4d42f6f38121b2f72715f5cace2b059f85a6386a18c7b246fe1afb156af54a3a309e29228d6e945a4eb487af7a429d81403a506a18617bfd074628b86f183e87245a40143e7a88c217d84449cb10326e44af7711ec8232b6ef67d312e25a6a372d6be555bd604567cc/rokk.aac
+#EXTINF:-1 tvg-id="f257abd4-9397-4110-b810-c7ca9fb8fbf7" group-title="Estonia | Harjumaa | Kesklinn",KlaRa Jazz
+https://icecast.err.ee/klarajazz.mp3
+#EXTINF:-1 tvg-id="1227cb0c-1047-422e-b54e-b4822ce9f281" group-title="Estonia | Harjumaa | Kesklinn",KlaRa Klassika
+https://icecast.err.ee/klaraklassika.mp3
+#EXTINF:-1 tvg-id="1b6fd0fd-a475-4f6d-ab49-645b744447e1" group-title="Estonia | Harjumaa | Kesklinn",KlaRa Nostalgia
+https://icecast.err.ee/klaranostalgia.mp3
+#EXTINF:-1 tvg-id="e549ebd3-b019-477d-9606-5dacfd6171be" tvg-logo="https://myhits.pleier.ee/favicons/myhits/apple-touch-icon.png" group-title="Estonia | Harjumaa | Kesklinn",MyHits
+http://le305.euddn.net/23536b000fa29060f24f5c5d0a8e5151abee188b2a8953c7ee4b082ff8ad01e7da1b1fadf3f1e0a4ca98bae6eb3d819a65c94f900bd75267cd97a8f00a473ea16ecd40e0d05951420b0c31f72d935886dbb100334e8c5eb740a1c941c754930acc34a204f64905e574e1744feeb9d199ea952243c3ec97f871b381fe22a580f7dcc620cc32804e38bbcba9638e0e3c0af009e29a13abae603c11f8b8dbc2e2823adaf7903f85c8c8c8c2953fa23399dd/myhits.aac
+#EXTINF:-1 tvg-id="3b46b40f-e906-4566-9213-0f8e79e16da4" group-title="Estonia | Harjumaa | Kesklinn",R2 Eesti
+https://icecast.err.ee/r2eestikorge.mp3
+#EXTINF:-1 tvg-id="6b2be64f-bc1e-4076-b447-853c4da80cb8" group-title="Estonia | Harjumaa | Kesklinn",Vikerraadio
+https://icecast.err.ee/vikerraadiokorge.mp3
+#EXTINF:-1 tvg-id="a2cbad2f-eaef-4c44-9a9a-c162d7dd301d" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2021-08/nrj.svg" group-title="Estonia | Harjumaa | Kristiine",NRJ
+https://edge01.cdn.bitflip.ee:8888/NRJ?_i=5b8169cb
+#EXTINF:-1 tvg-id="1842c0ab-efa4-4e7d-bf50-6bd3f9ded92a" tvg-logo="https://hitmix.ee/wp-content/uploads/2020/12/cropped-hitmix-fav-180x180.png" group-title="Estonia | Harjumaa | Muraste",Hitmix Estonia
+https://stream.hitmix.ee:8443/HIT_320
+#EXTINF:-1 tvg-id="a2624589-8279-4be3-9ea0-514dcd29cef8" group-title="Estonia | Harjumaa | Püünsi",Võmba FM
+https://c4.radioboss.fm:18123/stream
+#EXTINF:-1 tvg-id="266acf45-a1ad-4a67-9a81-3cdf54dc8ceb" tvg-logo="https://pleier.ee/favicons/pleier/favicon-32x32.png" group-title="Estonia | Harjumaa | Tallinn",Duo Gold (Estonia)
+https://le302.euddn.net/2a5d8920cf2e94969317ddf9ea3310aa49a74cc2a0f90031a3b58ffd3ff1bd7eab212cb8cae59faa2d9da74a2e3d0f4c667b5ccfcb5d5ebfa6031342446e75b88c83971155212983c5a12ce3c4cad5be2decc01b86b8aba4f716c4aac8aec29b606fa5798b5c2c94380474a8b752c37a3dc8cc341ecb1f5d3f40262c230d0f4eabfd39383d5dfae932c2877bc6bc3ac7224e991df26dbe905a064ddfebf396cb7ae94426b1576e16aa69b78230af8c9e/kuld.aac
+#EXTINF:-1 tvg-id="99a610a0-0126-4527-975e-9e74c981ee56" tvg-logo="https://pleier.ee/favicons/pleier/favicon-32x32.png" group-title="Estonia | Harjumaa | Tallinn",Duo GreatestHits (Estonia)
+http://le303.euddn.net/f757ce25e244acfe81eaf89f9e6c8d072711e5b61393a9da42f6a98543ebc98e817824dfd23928bc3daea64662ab9395fbe9b2e219ce944dec9c4b91af3b55a6c4a278666a870c02e6070e5c47137bcb11f09584bb55a855287d782ee1a4792306fca4fbebf3de80751a9d4dd7b2fc6a98d1006cf60af1c76194b5cb5596838c6fe0557ddfc0df06b2fecdfbe0e6b51d096e29046ed26e64b1f1c76b76b94a53c0090b8498ebb7347b237e209e20be7f/hitmix.aac
+#EXTINF:-1 tvg-id="a13e6834-cb4c-423d-912b-d8b25962b88b" tvg-logo="https://elmar.pleier.ee/favicons/elmar/apple-touch-icon.png" group-title="Estonia | Harjumaa | Tallinn",Elmari Kuld
+https://le11.euddn.net/d15d071d4f73afad16807c29a8cfe7447ef9fb6dc8928de64be3300e8ca0f3ca5c5b547137da3e2640917468e13ac1d7701b052f6ec9a2a3e207246d31ad7e936db6e1331b35e581cf1c988b303c617e81caf69b44a4afdcaceb809a218d0a9dd4aec230d75e57587a911bdb0faaaaa126ba9f040b7014729c340e2ab241ccfc0af5a1112d14756b8f322bf7a153eace53f699eeebaffdff8ab7ca1c91e4b2505f8f7dee05e2d8150305addddea91bd3/elmarikuld.aac
+#EXTINF:-1 tvg-id="4b889ec9-03bd-4926-9daf-492883756e55" tvg-logo="https://radio.globalexport.ee/logo-192.png" group-title="Estonia | Harjumaa | Tallinn",Global Export FM
+https://radio.globalexport.ee/stream.mp3
+#EXTINF:-1 tvg-id="8545fda3-dab7-4897-9263-462815742015" group-title="Estonia | Harjumaa | Tallinn",Sky Plus
+https://stream.skymedia.ee/live/SKYPLUS
+#EXTINF:-1 tvg-id="9620751d-0601-11e8-ae97-52543be04c81" group-title="Estonia | Harjumaa | Unknown city",ERR Raadio 4
+http://icecast.err.ee/raadio4.mp3?type=.mp3/;stream.mp3
+#EXTINF:-1 tvg-id="e1aa6731-3ecd-48bd-8968-d7b9e9a60170" group-title="Estonia | Järvamaa | Paide",Elmari tantsuõhtu 24/7
+http://le06.euddn.net/ae8821b28a7ca7c6ddaf673b4ee3c0458a952561d983bb63ec515fa5d7770f7309dc7883405cad14b4e6d606be0c2e88cf797f09212f2fac552f26ffe4c1ce6aec65ef71ad9508fefc3ec62528c09b3ec49f63d556f3f18b205a4443f6074e9675c7e31610197735b447dc2343bf9fe282cfc05c4272b471b2bd5b07b254d9cf4ddd6dba52319f62a590b206d5144be1c6a4fb61bfa69e3344f293ba1432ef47ef3ea702ad52b3c3d19db1cce7f44d8b04927aef2c3cc776aaf8fa295de1faea/elmaritantsuohtu.aac
+#EXTINF:-1 tvg-id="1eaa705b-38f7-40f4-9417-3a9e7d760c9b" tvg-logo="https://cdn.instant.audio/images/brand/icon_192x192.png" group-title="Estonia | Järvamaa | Paide",Estonian Party Radio
+http://maggie.torontocast.com:8110/stream
+#EXTINF:-1 tvg-id="013895af-254b-4928-bca8-fc190f652985" group-title="Estonia | Läänemaa | Haapsalu",Hardcore Predictor FM
+https://azura.hpsbassline.club/listen/hardcore_predictorfm/radio.mp3
+#EXTINF:-1 tvg-id="27a69f19-4001-4bf4-b602-92511bc1e682" tvg-logo="https://www.hpsbassline.club/favicon.ico" group-title="Estonia | Läänemaa | Haapsalu",HPS Bassline
+https://azura.hpsbassline.club/listen/haapsaly_bassline/radio.mp3
+#EXTINF:-1 tvg-id="fce644c0-558c-4c4b-9835-7c67f1ea6dca" tvg-logo="https://pcr.fm/favicon.png" group-title="Estonia | Parnu | Pärnu",PCR.FM (Parnu Club Radio)
+https://pcrfm.radiocult.fm/stream
+#EXTINF:-1 tvg-id="d535ac16-7fd2-4c9f-9436-6db63cb0579d" tvg-logo="https://kaguraadio.ee/wp-content/uploads/2019/11/cropped-Kaguraadio-logo-roheline3-2.jpg" group-title="Estonia | Põlva | Põlva",Kaguraadio
+https://radio.vlevelscdn.net/radio/kaguraadio.stream/chunklist_w936127105.m3u8
+#EXTINF:-1 tvg-id="31946e60-f679-4d3b-933f-d7dbda58d6ba" group-title="Estonia | Saare | Kuressaare",Raadio Kadi
+https://edge06.cdn.bitflip.ee:8888/kadi
+#EXTINF:-1 tvg-id="af59d217-e29d-4274-b817-6be6dd78d54c" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2023-11/mini_kissfm.svg" group-title="Estonia | Tallinn | Kristiine",Kiss FM
+https://stream.skymedia.ee/live/KISS
+#EXTINF:-1 tvg-id="af1616c5-56b9-49b0-b7c2-38dfb3c07a49" tvg-logo="https://sky.ee/favicon.ico" group-title="Estonia | Tallinn | Kristiine",Kiss FM
+https://edge02.cdn.bitflip.ee:8888/KISS
+#EXTINF:-1 tvg-id="05781c28-9d5a-40c5-af53-a36d2b8e2ae9" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2024-11/legendaarne_3.svg" group-title="Estonia | Tallinn | Tallinn",Legendaarne Raadio
+https://edge01.cdn.bitflip.ee:8888/Legendaarne?_i=52831a92
+#EXTINF:-1 tvg-id="278b3d8e-8f30-43cd-853d-a0cd7aba4894" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2024-11/legendaarne_3.svg" group-title="Estonia | Tallinn | Tallinn",Legendaarne Raadio
+https://stream.skymedia.ee/live/Legendaarne
+#EXTINF:-1 tvg-id="3b089bf1-8411-40a2-8516-cf6d6d576991" group-title="Estonia | Tallinn | Unknown city",BIGfm
+https://sc2.flamebox.org/bigfm-hd
+#EXTINF:-1 tvg-id="387b334b-d28e-40f9-a51b-dbd9e9281711" group-title="Estonia | Tallinn | Unknown city",Elmari tantsuõhtu
+https://le301.euddn.net/5f34546e82cf4a89ddf79b57ac48ad57840e95a31237517f8f453426745141110d1132b537afce99199696373ecc2481459d494bbe4c657dac49edf174573a74288f210eff7aa01572849f52e004d20862420919785e1a2b8f718c0b9786b71cba793dd1dd94a68c8739ab0bf5c51f8cb56e7ed9dc11e8d442ee79dfff38561d0cb24250ca8c929a1fb393b013c301265e99e2ce9c8265828bce3743ecb195a61e64ec8bfe311f0fe6ba8f75ffcb051d5eab03941fffa816e2f2d7371c0d8446/elmaritantsuohtu.aac
+#EXTINF:-1 tvg-id="8292e637-6ed6-4ed3-8273-f3e3b84913bc" group-title="Estonia | Tallinn | Unknown city",Hits Show Radio - EST
+https://stream.zeno.fm/dghp9excl67vv
+#EXTINF:-1 tvg-id="8cca3d09-a483-4709-af7e-482eb0f62b37" group-title="Estonia | Tallinn | Unknown city",MyHits Dance
+https://le302.euddn.net/d4d9ca98f5984b34338d7fd545d35ec48a38588bed7c5de07e03eb06248a5dba6a27124d24d48cad8cfe34c2201d8c6bd311a9942bf710606f9e1b9d2a3455a3027795497d2bad4ee498606924b8eaa37557cb3ccade55d1340bb05b06b4256afca0ac5a7c70b247d08254d1be1e2cb6837ebef217262faefbc046a28d5a4e4086f3779becc69add0baa1be99ee6659bc9fa9854641a092d6b0ca912bfaa14124511dbaf1a26728e1b5e26134a63ec56/md_mhdance.aac
+#EXTINF:-1 tvg-id="d12b1da7-33ca-42a3-bfd3-6d5fc7da5c21" group-title="Estonia | Tallinn | Unknown city",NRJ DnB
+https://stream.skymedia.ee/live/NRJdnb
+#EXTINF:-1 tvg-id="cbc3d2c2-133d-4efc-97f8-875e560c9344" group-title="Estonia | Tallinn | Unknown city",NRJ Estonia
+https://stream.skymedia.ee/live/NRJ
+#EXTINF:-1 tvg-id="50db1f55-91da-45e8-9e5c-06a7e18ba890" group-title="Estonia | Tallinn | Unknown city",R2Extra - Rap
+http://icecast.err.ee/r2pkorge.mp3
+#EXTINF:-1 tvg-id="c5aca242-c975-4c74-9cfa-0f027066e8c9" group-title="Estonia | Tallinn | Unknown city",R2Extra Pop
+https://live.err.ee/live/r2pop.m3u8?short=true
+#EXTINF:-1 tvg-id="07520a11-a65e-4298-804f-1ff7b1cacb53" tvg-logo="https://druzi.media/wp-content/uploads/2026/09/druzi-site-icon-300x300.png" group-title="Estonia | Tallinn | Unknown city",Radio DRUZI
+https://stream.druzi.media/192mp3
+#EXTINF:-1 tvg-id="8c877ce7-0f67-4806-960d-8805664b16bd" group-title="Estonia | Tallinn | Unknown city",Radio Maximum
+https://stream.radiomaximum.ee/stream
+#EXTINF:-1 tvg-id="fc9112ee-bf38-4c12-b18a-96fb5a268edf" group-title="Estonia | Tallinn | Unknown city",Rahvaraadio
+http://streamer.tt.ee:8000/rahvaraadio
+#EXTINF:-1 tvg-id="1ca62b19-44b3-405f-b455-b1de5854e098" group-title="Estonia | Tallinn | Unknown city",Relax Instrumental
+https://stream.relaxfm.ee/instrumental
+#EXTINF:-1 tvg-id="69084a62-d6db-4ca7-bcfd-65773e56a366" group-title="Estonia | Tallinn | Unknown city",Retro FM - Jõulud
+https://stream.skymedia.ee/live/RetroJ6ulud
+#EXTINF:-1 tvg-id="36fdf13a-63f4-48cf-8bf2-721067f607fa" group-title="Estonia | Tallinn | Unknown city",Retro FM Eestikas
+https://stream.skymedia.ee/live/retro2.mp3
+#EXTINF:-1 tvg-id="1c60a71b-13aa-4e2e-8ee6-5eb27da51993" group-title="Estonia | Tallinn | Unknown city",Space FM
+https://stream.spacefm.ee/live
+#EXTINF:-1 tvg-id="df89e10f-97af-4a04-b1eb-c42e2511188f" group-title="Estonia | Tallinn | Unknown city",SSS-Radio
+https://uvn-67-97.tll01.zonevs.eu/sss-radio
+#EXTINF:-1 tvg-id="4500023c-8d14-4a1e-8913-a405c58ab6ed" group-title="Estonia | Tallinn | Unknown city",Super Ретро
+https://stream.skymedia.ee/live/rrretro
+#EXTINF:-1 tvg-id="8f5a0564-651e-40cc-9740-a2e98d795d9d" group-title="Estonia | Tallinn | Unknown city",Super Рок
+https://stream.skymedia.ee/live/rrock
+#EXTINF:-1 tvg-id="c9fbea70-22ed-4f24-952f-fe1d7f713f51" group-title="Estonia | Tallinn | Unknown city",Tunitemusic
+https://stream.radiojar.com/6x51bmzpfy3vv
+#EXTINF:-1 tvg-id="89b39e02-0aba-4c39-b767-984ac7db1859" group-title="Estonia | Tallinn | Unknown city",XFM Eesti
+https://sc2.treraadio.ee/xfm-tallinn
+#EXTINF:-1 tvg-id="2ce7678c-04cb-4821-a75d-132c8d4280c2" group-title="Estonia | Tallinn | Unknown city",Пирамида FM
+https://listen9.myradio24.com/93928
+#EXTINF:-1 tvg-id="b759ab6c-2a20-4b05-bf27-d29100716029" tvg-logo="https://static.wixstatic.com/media/95be61_02d07ad6f61f44d39a9d02873253eb24%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/95be61_02d07ad6f61f44d39a9d02873253eb24%7Emv2.png" group-title="Estonia | Tartu | Puhja",Hits Show Radio
+https://stream.zeno.fm/7sreyeyustkuv
+#EXTINF:-1 tvg-id="99dba6ec-5162-498b-a7f6-4f9d67a1eae2" tvg-logo="https://f302.pmo.ee/XCwVL9vwguHbm8jFYYsRXolq8Xg=/460x460/smart/filters:quality(90)/https://f303.pmo.ee/media/2023/12/raadio-kidzone-logo.png" group-title="Estonia | Tartu | Tartu",Raadio Kidzone
+https://le305.euddn.net/6d17dde20579fc305719f7488055197dcab8a32fcff09fbf9e113ae4568ffe6947a6e5f306cf1514acd2bff5feeeca8708d9284cce90bc94587c20b450e3212aeeab5635ff7b38c955fb949d601293b2d696d2c053b743fc124b40000f42761c3369a13281fa3af46239d8202a0f41e40bb9bc77528b35b7aaeb44c15efbda99d805dc60c52b6af27102c6d54e84fcaf5e6dde344eb3317f76f1e16bd44c3f9194159c689b21d0106adb28417cdc0774/kidzone.aac
+#EXTINF:-1 tvg-id="9841da34-8bf0-4916-aa2b-81e620edc454" group-title="Estonia | Tartu | Unknown city",XL Radio Estonia
+https://stream.rcast.net/69794
+#EXTINF:-1 tvg-id="df8d900f-9d12-48d2-978b-9bf078f22de0" tvg-logo="https://raadio.aieon.ee/static/icons/production/192.png" group-title="Estonia | Unknown region | Unknown city",AiEon
+https://raadio.aieon.ee/radio.mp3
+#EXTINF:-1 tvg-id="c3989383-e624-11e8-a9cc-52543be04c81" group-title="Estonia | Unknown region | Unknown city",ERR Klassikaraadio
+http://icecast.err.ee/klassikaraadio.mp3
+#EXTINF:-1 tvg-id="5e498e8c-9025-4b6d-b49a-e0d5ed9285f2" tvg-logo="https://finestfm.fi/upload/623c699818c312.68089185.ico" group-title="Estonia | Unknown region | Unknown city",FinEst Radio
+https://shoutcast.finestfm.fi/stream/1/:80/;stream
+#EXTINF:-1 tvg-id="37723443-7b1f-4001-a9ec-d37a12b63ceb" tvg-logo="https://idaidaida.net/favicons/favicon-16x16.png" group-title="Estonia | Unknown region | Unknown city",IDA Radio
+https://broadcast.idaidaida.net:8000/stream
+#EXTINF:-1 tvg-id="f62e23d6-8104-44e4-a994-5007428289d6" tvg-logo="https://jumorfm.ee/wp-content/uploads/superpwa-splashIcons/super_splash_screens/icon_640x1136.png" group-title="Estonia | Unknown region | Unknown city",Jumor FM Estonia
+https://a10.asurahosting.com:7640/radio.mp3
+#EXTINF:-1 tvg-id="639b8e0e-c798-424f-9a0a-789d10f90fa7" tvg-logo="https://klara.err.ee/assets/icons/favicon.png" group-title="Estonia | Unknown region | Unknown city",Klara Jazz
+http://icecast.err.ee/klarajazz.opus
+#EXTINF:-1 tvg-id="bea3ee49-f679-47f4-ba33-4188bf3f79cb" tvg-logo="https://klara.err.ee/assets/icons/favicon.png" group-title="Estonia | Unknown region | Unknown city",Klara Klassika (128 kbps Ogg Opus) | Eesti Rahvusringhääling | err.ee
+http://icecast.err.ee/klaraklassika.opus
+#EXTINF:-1 tvg-id="5502ef32-d037-4730-89c6-f574d3be3d72" group-title="Estonia | Unknown region | Unknown city",Klassikaraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | klassikaraadio.err.ee
+http://icecast.err.ee/klassikaraadio.opus
+#EXTINF:-1 tvg-id="63605956-305a-4806-80a0-c3da8e62f3ff" group-title="Estonia | Unknown region | Unknown city",NEUROSCOPE FM
+https://a13.asurahosting.com/listen/neuroscope_fm/radio.mp3
+#EXTINF:-1 tvg-id="59635e48-2f8a-4043-a061-8d656f6d07b4" group-title="Estonia | Unknown region | Unknown city",Pereraadio Kuressaare
+http://icecast.pereraadio.ee:8000/Kuressaare
+#EXTINF:-1 tvg-id="19a71d09-084b-4895-b95f-72f3e930c6fb" group-title="Estonia | Unknown region | Unknown city",Pereraadio Tallinn
+http://icecast.pereraadio.ee:8000/Tallinn
+#EXTINF:-1 tvg-id="4e167516-d0cc-4981-978f-93b0b97128ee" group-title="Estonia | Unknown region | Unknown city",Pereraadio Tartu
+http://icecast.pereraadio.ee:8000/Tartu
+#EXTINF:-1 tvg-id="f1506143-16f9-42f9-801c-6f3524d628eb" tvg-logo="https://r2extra.err.ee/assets/icons/405_favicon.png" group-title="Estonia | Unknown region | Unknown city",R2 Rock
+http://icecast.err.ee/r2rock.mp3
+#EXTINF:-1 tvg-id="1e549790-a0fe-4b30-82fb-8a8976448cb0" group-title="Estonia | Unknown region | Unknown city",R2Altpop
+http://icecast.err.ee/r2alternatiiv.opus
+#EXTINF:-1 tvg-id="655edb47-5ad8-49ea-b8d2-e3fd2100f2b5" group-title="Estonia | Unknown region | Unknown city",r2chill
+http://icecast.err.ee/r2chill.opus
+#EXTINF:-1 tvg-id="e693901a-1ffd-44f8-b92e-f3a9d3d80d9a" group-title="Estonia | Unknown region | Unknown city",R2Rock
+http://icecast.err.ee/r2rock.opus
+#EXTINF:-1 tvg-id="6e25ec62-c2d4-4d80-9f22-cb9edc3157a8" tvg-logo="https://s.err.ee/www/images/favicon/R2Favicon@2x.png?2740" group-title="Estonia | Unknown region | Unknown city",Raadio 2 (128 kbps Ogg Opus) | Eesti Rahvusringhääling | r2.err.ee
+http://icecast.err.ee/raadio2.opus
+#EXTINF:-1 tvg-id="dc541a57-9f64-4e15-8889-63f6c3e6485a" group-title="Estonia | Unknown region | Unknown city",Raadio 2 (HQ)
+http://icecast.err.ee/raadio2korge.mp3
+#EXTINF:-1 tvg-id="3b55fb9b-756b-41f7-9453-21ad1a69344f" group-title="Estonia | Unknown region | Unknown city",Raadio 2 HQ
+http://icecast.err.ee/raadio2korge.mp3
+#EXTINF:-1 tvg-id="ad50048b-9f2a-4b2c-97ee-9aafa6e9857f" tvg-logo="https://s.err.ee/www/images/favicon/R4_favicon@2x.png?3006" group-title="Estonia | Unknown region | Unknown city",Raadio 4
+http://icecast.err.ee/r4retro.mp3
+#EXTINF:-1 tvg-id="5be25c88-4f25-4a69-96ff-e48979e796f5" tvg-logo="https://raadioduo.pleier.ee/favicons/duo/apple-touch-icon.png" group-title="Estonia | Unknown region | Unknown city",Raadio Duo
+https://le03.euddn.net/643e1d6549b37ef476e9291c8a2416f4c7a26fd8c57720075bfc75e9f8989cec756cd63e9bedeab335cb6d27c3cf06643a3b5e57c811be0e6789ef0d2b81e1d1a37bb18b37f32cd4af628f7044d43fa5f323de0c4edf8f1019b07a3fdeb4bac2410fbbe27a31a7c3f9c3d63da38af0935a770bf4447693219bf8317e70ab02c958b988455d7b1b47dc0715c9eaf503c9ecccde7213c5b4c9a328e2377aeac41517a186c7148f9b516b9cd799b32b8d8c/radioduo.aac
+#EXTINF:-1 tvg-id="7288ee15-12f6-42d9-9c93-216f5240efc0" tvg-logo="https://kuku.pleier.ee/favicons/kuku/apple-touch-icon.png" group-title="Estonia | Unknown region | Unknown city",Raadio KUKU
+http://le305.euddn.net/7de368eba886390cea5b4d2678671c9a4110d04b2292bef426d63e6a3798da4ea6dbc70737a2043c66de873ac9a9427395b3abadfa6ab9012af8df0edcfd97fe0594dfc91054db2bb139c4fd7768595112cf26ebcbae46eae0d707eb01a14a5c86f760508c96b8d52e1338b41ff0de2dfe81b4df8b740baaebf92bc4773e0f4860ef436d0b7a8e86c298695dd567fb16d0e06665079a40003cdcdc555e9f7c8999245c10b73aa3d26983605b4eeddcf2/kuku_low.mp3
+#EXTINF:-1 tvg-id="19d7d7ff-a49d-432e-b709-6bc3a82fac22" tvg-logo="https://s.err.ee/photo/crop/2018/10/23/558567h9916t62.jpg" group-title="Estonia | Unknown region | Unknown city",Raadio Tallinn
+http://icecast.err.ee/raadiotallinn.mp3
+#EXTINF:-1 tvg-id="96072324-0601-11e8-ae97-52543be04c81" group-title="Estonia | Unknown region | Unknown city",Raadio Tallinn
+http://icecast.err.ee/raadiotallinn.mp3?type=.mp3/;stream.mp3
+#EXTINF:-1 tvg-id="26a83979-8d28-4521-a744-d752ecd9441a" tvg-logo="https://s.err.ee/www/images/favicon/R-TLN_Favicon@2x.png?2740" group-title="Estonia | Unknown region | Unknown city",Raadio Tallinn (128 kbps Ogg Opus) | Eesti Rahvusringhääling | raadiotallinn.err.ee
+http://icecast.err.ee/raadiotallinn.opus
+#EXTINF:-1 tvg-id="98a2bd0a-a207-4c3c-b273-df0a0dba20dc" group-title="Estonia | Unknown region | Unknown city",Radio Azathoth Revival
+https://cast4.asurahosting.com/proxy/aadu/stream
+#EXTINF:-1 tvg-id="3bf46ae3-91e6-4e80-87a9-78fd99119d52" group-title="Estonia | Unknown region | Unknown city",Radio Eli
+http://icecast.pereraadio.ee:8000/RadioEli
+#EXTINF:-1 tvg-id="6d6de9a4-da28-44f6-ab3c-b1f415cc70d0" tvg-logo="https://radioeurope.net/wp-content/uploads/favicon-512.png" group-title="Estonia | Unknown region | Unknown city",Radio Europe Network
+https://listen.teekonda.media/europeradio.mp3
+#EXTINF:-1 tvg-id="3c65a674-3fc7-4924-ad4f-8c9531f552fb" group-title="Estonia | Unknown region | Unknown city",Radio Nostalgia Estonia
+https://c16.radioboss.fm:8327/stream
+#EXTINF:-1 tvg-id="ca99e935-84e5-4c9f-9d98-f6b85987104d" group-title="Estonia | Unknown region | Unknown city",Radio Pangea
+https://eu4.fastcast4u.com/proxy/r123312/stream
+#EXTINF:-1 tvg-id="32eb1eb1-b712-4137-b670-0a620ce04d97" group-title="Estonia | Unknown region | Unknown city",Relax cafe
+https://stream.relaxfm.ee/cafe
+#EXTINF:-1 tvg-id="3d02a973-8cde-45db-9185-07438068f548" tvg-logo="https://site.prelive.sky.ee/sites/default/files/2023-11/relax_fm.svg" group-title="Estonia | Unknown region | Unknown city",Relax FM Eesti
+https://stream.relaxfm.ee/relax
+#EXTINF:-1 tvg-id="dd6671b8-263a-43d8-95be-a6cb08de6b20" tvg-logo="https://sky.ee/favicon.ico" group-title="Estonia | Unknown region | Unknown city",Retro FM Estonia
+https://stream.skymedia.ee/live/RETRO_AAC
+#EXTINF:-1 tvg-id="3f930fbb-d418-459e-8923-3584620a2428" tvg-logo="https://sky.ee/favicon.ico" group-title="Estonia | Unknown region | Unknown city",Sky Plus
+https://skymedia-live.bitflip.ee/SKYPLUS
+#EXTINF:-1 tvg-id="a1b766be-8f2a-4556-8f6c-be42ed0accb3" group-title="Estonia | Unknown region | Unknown city",Sky-Radio
+https://stream.skymedia.ee/live/SKY
+#EXTINF:-1 tvg-id="619c88a6-f858-4c39-861e-da47fcd77b85" tvg-logo="https://www.tv3.ee/wp-content/themes/amb/assets/favicons/favicon-128.png" group-title="Estonia | Unknown region | Unknown city",Star Fm
+https://ice.leviracloud.eu/star96-aac
+#EXTINF:-1 tvg-id="694c17ea-4de8-4055-a6a5-a2b1dcadfb91" tvg-logo="https://cdn.instant.audio/images/logos/raadiod-com/star-fm.png" group-title="Estonia | Unknown region | Unknown city",Star FM
+https://ice.leviracloud.eu/star320-mp3
+#EXTINF:-1 tvg-id="df5f5446-7a0d-4072-8584-1d40c3c65707" tvg-logo="https://taifuun.eu/favicon.ico" group-title="Estonia | Unknown region | Unknown city",Taifuun FM
+https://eagle.streemlion.com/proxy/taifuunfm?mp=/stream
+#EXTINF:-1 tvg-id="dd5d6354-ece5-46c5-a8f9-f0f3e6f63668" tvg-logo="https://pohjaeesti.treraadio.ee/favicon.ico" group-title="Estonia | Unknown region | Unknown city",Tre Raadio Põhja-Eesti
+http://cdn.treraadio.ee/pohja-tre
+#EXTINF:-1 tvg-id="08824e6f-0f14-4dc4-9e84-b100c3c1a338" tvg-logo="https://ringfm.treraadio.ee/apple-touch-icon.png" group-title="Estonia | Unknown region | Unknown city",Tre Raadio Ring FM
+https://cdn.treraadio.ee/ringfm
+#EXTINF:-1 tvg-id="27d1c68e-fe17-4709-8182-37b0de3737c9" group-title="Estonia | Unknown region | Unknown city",VIKERRAADIO
+http://icecast.err.ee/vikerraadiokorge.mp3
+#EXTINF:-1 tvg-id="26b44f47-910e-455e-91bc-7304cf7f728e" tvg-logo="https://i.ibb.co/tmy5mXw/Vikerraadio.png" group-title="Estonia | Unknown region | Unknown city",Vikerraadio
+http://icecast.err.ee/vikerraadio.mp3
+#EXTINF:-1 tvg-id="961f5b44-0601-11e8-ae97-52543be04c81" group-title="Estonia | Unknown region | Unknown city",Vikerraadio
+http://icecast.err.ee/vikerraadio.mp3
+#EXTINF:-1 tvg-id="dbc2c642-d8d8-44ec-8b6d-e37baf84de1d" tvg-logo="https://s.err.ee/www/images/favicon/Vikr_favicon@2x.png?2740" group-title="Estonia | Unknown region | Unknown city",Vikerraadio (128 kbps Ogg Opus) | Eesti Rahvusringhääling | vikerraadio.err.ee
+http://icecast.err.ee/vikerraadio.opus
+#EXTINF:-1 tvg-id="a2a7db6e-e625-11e8-a9cc-52543be04c81" tvg-logo="https://www.aripaev.ee/favicons/aripaev/favicon.ico" group-title="Estonia | Unknown region | Unknown city",Äripäeva Raadio
+https://www.aripaev.ee/raadio/stream.mp3
+#EXTINF:-1 tvg-id="3cca537f-0533-4810-b962-c9885527c9d6" tvg-logo="https://ruutfm.treraadio.ee/img/logo_valga.svg" group-title="Estonia | Valgamaa | Valga",RUUT FM
+https://a1.asurahosting.com/listen/ruut_fm/radio.mp3
+#EXTINF:-1 tvg-id="d949f80a-9a36-4b8e-b128-4fb6f3750a83" group-title="Estonia | Viljandimaa | Viiratsi",Hot Fields AI Radio
+https://radio.citrina.ee/listen/hot_fields_ai_radio/radio.mp3
+#EXTINF:-1 tvg-id="dccda812-d94d-4619-89d5-81ec9f5d75d0" group-title="Estonia | Võru | Unknown city",PUNK FM
+https://sapircast.caster.fm:11309/OsZpV

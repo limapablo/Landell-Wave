@@ -1,0 +1,41 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ddaa3752-5047-4c4d-a301-ba4b05ce9604" group-title="Suriname | Commewijne District | Meerzorg",radio Rapar
+https://audio-edge-ey5nr.ams.s.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092
+#EXTINF:-1 tvg-id="94306c6d-600e-425f-af96-39d407c2eccb" group-title="Suriname | Nickerie District | Nieuw Nickerie",Ishara
+https://a8.asurahosting.com:7030/radio.mp3
+#EXTINF:-1 tvg-id="95a9b1b1-548c-41ce-8001-bc4e5be30ddc" tvg-logo="https://images.radio.co/station_logos/s85a633f73.20220705111511.jpg" group-title="Suriname | Paramaribo | Unknown city",Radio 10 Magic FM
+https://s5.radio.co/s85a633f73/listen
+#EXTINF:-1 tvg-id="cc9051fc-007b-4e08-a15b-db18560a04e4" group-title="Suriname | Paramaribo | Unknown city",Radio Apintie
+http://surilive.com:8000/str
+#EXTINF:-1 tvg-id="bf7d3ba9-4e78-4879-9442-da76f7989f8d" tvg-logo="https://ui-avatars.com/api/?name=FM.sr+Sranan+Radio+-+100%25+Suriname&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Suriname | Unknown city",FM.sr Sranan Radio - 100% Suriname
+https://my.surilive.com/listen/sr/stream
+#EXTINF:-1 tvg-id="f048a41d-fa03-4afd-b671-34049f31c512" tvg-logo="https://ui-avatars.com/api/?name=NIO+FM+107.5+-+Feel+The+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Suriname | Unknown city",NIO FM 107.5 - Feel The Music
+https://niofm.beheerstream.nl:8060/stream
+#EXTINF:-1 tvg-id="0d5cb537-934b-4779-8f8b-ec5552884701" tvg-logo="https://ui-avatars.com/api/?name=PIPEL+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Suriname | Unknown city",PIPEL FM
+https://rs.suricloud.com/radio/8010/radio.mp3
+#EXTINF:-1 tvg-id="76345084-b7e5-44cb-b901-ba8beb00cf2a" tvg-logo="https://ui-avatars.com/api/?name=Radio+SRS+Suriname+-+Powered+by+SuriLive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Suriname | Unknown city",Radio SRS Suriname - Powered by SuriLive.com
+https://surilive.com:8060/
+#EXTINF:-1 tvg-id="c0de1311-445d-4d66-9260-7838203791a4" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiomast.io&size=128" group-title="Suriname | Suriname | Unknown city",RP ACME
+https://streams.radiomast.io/d7e8093b-6a7e-4442-a096-37f259cb7092?referer=onlinetingfm
+#EXTINF:-1 tvg-id="37d5a1c6-6d58-4b0a-a247-423538871483" tvg-logo="https://ui-avatars.com/api/?name=SMOOTH+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Suriname | Unknown city",SMOOTH FM
+https://video1.getstreamhosting.com:8340/stream
+#EXTINF:-1 tvg-id="ed0fa55e-59c8-4107-ad0f-489daf587abd" tvg-logo="https://ui-avatars.com/api/?name=Suri-Lite+Online+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Suriname | Unknown city",Suri-Lite Online Radio
+https://cast.surilite.net/lite/stream
+#EXTINF:-1 tvg-id="6acc4b45-9ed6-4273-8e1f-4ff274513b3a" tvg-logo="https://ui-avatars.com/api/?name=TRISHUL+BROADCASTING+NETWORK&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Suriname | Unknown city",TRISHUL BROADCASTING NETWORK
+https://rs.suricloud.com/radio/8050/radio.mp3
+#EXTINF:-1 tvg-id="e5960ca2-3a95-4435-9746-f8d8fecc0a3f" tvg-logo="https://ui-avatars.com/api/?name=Color+Radio+102.5+-+Powered+by+SuriLive.&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Unknown region | Unknown city",Color Radio 102.5 - Powered by SuriLive.com
+https://surilive.com:8070/
+#EXTINF:-1 tvg-id="64eca2bc-f34a-4dca-8892-7e97578e7ba8" tvg-logo="https://ui-avatars.com/api/?name=FM.sr+Christmas+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Unknown region | Unknown city",FM.sr Christmas Radio
+https://surilive.com/xmas/stream
+#EXTINF:-1 tvg-id="a87a7666-2400-4390-9c73-b0c3f7aadde7" tvg-logo="https://nio.sr/wp-content/uploads/2017/10/logo.png" group-title="Suriname | Unknown region | Unknown city",NIO 107.5FM
+https://loa.beheerstream.nl:8060/stream
+#EXTINF:-1 tvg-id="ed6449b9-8709-410d-ab7a-73229831db90" tvg-logo="https://radiolpm.com/wp-content/uploads/2018/07/NOVO-LOGO-R%C3%81DIO-LPM-97.5-FM-1.png" group-title="Suriname | Unknown region | Unknown city",Radio LPM A SUA Radio
+https://surilive.com:8050/stream
+#EXTINF:-1 tvg-id="984b41aa-7620-4f0f-af96-978310e127f2" tvg-logo="https://ui-avatars.com/api/?name=Radio+Shalom+Suriname&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Unknown region | Unknown city",Radio Shalom Suriname
+https://worldstreaminglive.com/proxy/radioshalom/stream
+#EXTINF:-1 tvg-id="a13bdba3-add9-4b9c-a35d-0afaa3c6830e" group-title="Suriname | Unknown region | Unknown city",Radio Shruti
+https://rs.suricloud.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="0ad39d4f-6277-497f-a294-2836c09efc57" tvg-logo="https://radios.rmaisbr.com/assets/brand-pack/slam-suriname/slam-suriname-diretorios-600x600.png" group-title="Suriname | Unknown region | Unknown city",SLAM! Suriname
+https://mais-tuner-replay-production.up.railway.app/live/slam
+#EXTINF:-1 tvg-id="f221076a-8096-41d8-bdb2-2eb1b1ac65de" tvg-logo="https://ui-avatars.com/api/?name=Surja+Vibes&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Suriname | Unknown region | Unknown city",Surja Vibes
+https://s5.radio.co/s1735f3c1d/listen

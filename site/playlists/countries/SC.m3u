@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="42ace5e9-fbb1-49c1-8e46-c3c6ab109ce0" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Seychelles | Cascade | Cascade",Antenna Web Victoria
+https://tinyurl.com/AntennaWebVictoria
+#EXTINF:-1 tvg-id="04f760da-8e27-4dba-9042-a660913d044b" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.co&size=128" group-title="Seychelles | Cascade | Cascade",Inside Seychelles
+https://stream.radio.co/sb947e1883/listen
+#EXTINF:-1 tvg-id="835aa5f2-d4f4-481c-b029-7787aecd7748" tvg-logo="https://ui-avatars.com/api/?name=Radio+078&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Seychelles | Cascade | Cascade",Radio 078
+https://cc6.beheerstream.com/proxy/radio078?mp=%2Fstream
+#EXTINF:-1 tvg-id="1a62a959-f6d9-470e-b3ff-613318262b19" group-title="Seychelles | La Rivière Anglaise | Victoria",Offshore Radio
+https://live.offshoreradio.net/listen/offshore_radio/radio.mp3
+#EXTINF:-1 tvg-id="18d9b902-3d2b-442a-8287-752fa3923340" group-title="Seychelles | Unknown region | Unknown city",SBC Paradise FM - Seychelles Best Mix
+https://streaming.fabrik.fm/paradise-fm/echocast/audio/index.m3u8

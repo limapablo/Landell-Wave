@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="873e8220-51cd-43ca-96bd-6dcd09ecc884" tvg-logo="https://media.info/l/o/5/5.1647094643.png" group-title="The Falkland Islands Malvinas | stanley | Unknown city",BFBS Falklands
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs6.aac
+#EXTINF:-1 tvg-id="97887f52-540f-409e-a625-967e4698d829" group-title="The Falkland Islands Malvinas | Unknown region | Stanley",Falklands Radio 530 Stanley
+https://streaming.broadcastradio.com:8332/flklnd
+#EXTINF:-1 tvg-id="a170dccb-c40f-11e9-8502-52543be04c81" group-title="The Falkland Islands Malvinas | Unknown region | Unknown city",Falklands Radio
+http://streaming.broadcastradio.com:8330/flklnd

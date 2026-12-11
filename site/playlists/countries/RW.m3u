@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="37c113d8-52c3-4988-95d2-196943bfaa82" group-title="Rwanda | City of Kigali | Unknown city",KISS FM 102.3
+https://kissfm-atunwadigital.streamguys1.com/kissfm
+#EXTINF:-1 tvg-id="f2f65d44-2101-4742-9c93-314f124dedbf" group-title="Rwanda | City of Kigali | Unknown city",Magic FM
+http://listen.rba.co.rw:8080/
+#EXTINF:-1 tvg-id="d05521ae-0b07-4c1e-ac57-939dc30771f0" tvg-logo="https://rba.co.rw/icon/icr_home_rwanda.png" group-title="Rwanda | Kigali | Unknown city",Radio Rwanda
+https://listen.rba.co.rw:8008/rwanda/
+#EXTINF:-1 tvg-id="13f26139-b4eb-44b6-8296-dbf973b8ab8e" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Rwanda | Rwanda | Eglise Catholique, Centrale GIKO",Antenna Web Kigali
+https://tinyurl.com/AntennaWebKigali
+#EXTINF:-1 tvg-id="3dbbd60d-8564-4a71-96a5-d9fbabdbf6e3" tvg-logo="https://ui-avatars.com/api/?name=Bethel+Radio+%28RW%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Rwanda | Eglise Catholique, Centrale GIKO",Bethel Radio (RW)
+https://a5.asurahosting.com:7290/Rwanda
+#EXTINF:-1 tvg-id="0267fe10-446d-487c-9f73-9e33f3ddf21a" tvg-logo="https://ui-avatars.com/api/?name=CNM+Station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Rwanda | Eglise Catholique, Centrale GIKO",CNM Station
+https://stream.zeno.fm/ewcnhntrbq8uv
+#EXTINF:-1 tvg-id="a6c81598-ee77-4a29-9a9f-d84957611136" group-title="Rwanda | rwanda | Unknown city",KC RADIO - Kigali
+https://a1.asurahosting.com/listen/kc_radio/radio.mp3
+#EXTINF:-1 tvg-id="39f40699-927d-4ba3-ae2d-8c60820743d4" tvg-logo="https://ui-avatars.com/api/?name=103.5+Capital+Fm+Kigali&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Southern Province | Eglise Catholique, Centrale GIKO",103.5 Capital Fm Kigali
+https://stream.zeno.fm/wmf5p1176juvv
+#EXTINF:-1 tvg-id="3a4ef0c1-6fe9-49df-8b90-06baefd96d19" tvg-logo="https://ui-avatars.com/api/?name=92.8+Radio+O&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Southern Province | Eglise Catholique, Centrale GIKO",92.8 Radio O
+https://stream.zeno.fm/wek79fxvy7zuv
+#EXTINF:-1 tvg-id="2d0750de-5042-4efe-b1f6-6b276def8532" tvg-logo="https://ui-avatars.com/api/?name=Bois+d%27Ebene&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Southern Province | Eglise Catholique, Centrale GIKO",Bois d'Ebene
+https://stream.zeno.fm/utunwpbaptzuv
+#EXTINF:-1 tvg-id="ed2397aa-277d-42cb-97eb-a59a9ec7ad39" tvg-logo="https://ui-avatars.com/api/?name=Energy+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Southern Province | Eglise Catholique, Centrale GIKO",Energy Radio
+https://eu7.fastcast4u.com/proxy/energy?mp=%2F1
+#EXTINF:-1 tvg-id="c9630cb1-939c-4289-a035-fdcf1baf37ca" tvg-logo="https://ui-avatars.com/api/?name=Radio10&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Southern Province | Eglise Catholique, Centrale GIKO",Radio10
+https://radio10rwanda-atunwadigital.streamguys1.com/Radio10Rwanda
+#EXTINF:-1 tvg-id="5b4b4a06-6235-4b49-99dd-a12aa1050916" tvg-logo="https://ui-avatars.com/api/?name=SDA+Radio+station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rwanda | Southern Province | Eglise Catholique, Centrale GIKO",SDA Radio station
+https://stream.zeno.fm/tx5ktvnp4ehvv
+#EXTINF:-1 tvg-id="e21f6651-f2e0-4fe6-8e45-2cf63b7e5c96" group-title="Rwanda | Unknown region | Unknown city",90.7 Magic FM
+http://listen.rba.co.rw:8080/;
+#EXTINF:-1 tvg-id="b099e625-1ed4-401c-81ae-115ef6fa1388" tvg-logo="https://images.zeno.fm/uOG0m4DEoqAlAohkUfT4sTOslg0TsvxX66pvr3lQbYU/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2IwNzExOTU4LWE0YTMtNGJkMC05MjZmLWE4MTJhZTU5MzMyZC9pbWFnZS8_dT0xNzg0NzI5NjE4MzEx.webp" group-title="Rwanda | Unknown region | Unknown city",MENYA FM
+https://stream.zeno.fm/k5rq7qwkggauv

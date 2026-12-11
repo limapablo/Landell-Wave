@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="0342bfd0-94f1-4479-8526-43a2860bcaea" tvg-logo="https://ui-avatars.com/api/?name=Good+News+Catholic+Radio+99.5FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Grenada | Grenada | Grenville",Good News Catholic Radio 99.5FM
+https://stream.expo69.net/8016/stream
+#EXTINF:-1 tvg-id="ba817e06-4d5d-4de8-96bb-fe658943d7ed" tvg-logo="https://ui-avatars.com/api/?name=Harbour+Light+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Grenada | Grenada | Grenville",Harbour Light Radio
+https://stream.zeno.fm/8pbaase2w2quv
+#EXTINF:-1 tvg-id="c22e574a-d30b-4cbf-b6f3-20813921b940" tvg-logo="https://ui-avatars.com/api/?name=LIve+Wire+HD+Grenada&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Grenada | Grenada | Grenville",LIve Wire HD Grenada
+https://caribspy.com/proxy/livewire/stream
+#EXTINF:-1 tvg-id="5b1eff00-d967-4bfd-aa72-bf4b201068f9" tvg-logo="https://ui-avatars.com/api/?name=Power+95+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Grenada | Grenada | Grenville",Power 95 FM
+https://stream.zeno.fm/1d022fxdvreuv
+#EXTINF:-1 tvg-id="6c349dd4-b02e-44c3-b771-cb2b076b48c3" tvg-logo="https://ui-avatars.com/api/?name=Pulse+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Grenada | Grenada | Grenville",Pulse Radio
+https://stream.zeno.fm/s3s0z4qv4f0uv
+#EXTINF:-1 tvg-id="abbffb8b-02cb-48a7-89b4-0a2f3eb691df" tvg-logo="https://ui-avatars.com/api/?name=Radio+Wee+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Grenada | Saint Andrew Parish | Grenville",Radio Wee FM
+https://usa1.fastcast4u.com/proxy/mhutchin?mp=%2F%3B&1600324465996=
+#EXTINF:-1 tvg-id="dbfd0142-0a08-4342-b66f-54838a6e1ea2" group-title="Grenada | St. George's | Unknown city",Boss FM 104.1-104.9 - Grenada
+https://usa8.fastcast4u.com/proxy/bossfm2?mp=/1
+#EXTINF:-1 tvg-id="9c2c5d0e-89ac-4231-8995-ffc01047ce77" group-title="Grenada | St. George's | Unknown city",Wee FM 93.3/93.9 - Grenada
+https://usa8.fastcast4u.com/proxy/weefm2?mp=/1
+#EXTINF:-1 tvg-id="68d8a2ac-2d16-4f6c-a18a-30b4ba0a9bd6" group-title="Grenada | St. John's | Unknown city",Hot Shotz Radio - Grenada
+http://usa1.fastcast4u.com:3292/stream

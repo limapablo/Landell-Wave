@@ -1,0 +1,45 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="a5a06790-3481-4e6a-85f5-1a86797eb5ca" tvg-logo="https://listentoair.live/assets/air-official-512.jpg" group-title="Malta | Il-Mellieħa | Mellieħa",AIR AI Radio
+https://listentoair.live/stream
+#EXTINF:-1 tvg-id="f3143aef-d033-42a3-a416-64aa51bfb2a3" tvg-logo="https://ui-avatars.com/api/?name=AW+Malta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | L-Imġarr | Imġarr",AW Malta
+https://malta.radioantennaweb.com/Valletta
+#EXTINF:-1 tvg-id="aaf80ce4-a0f0-4138-a51f-4bc62f853599" tvg-logo="https://ui-avatars.com/api/?name=African+Media+Association+Malta+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",African Media Association Malta Radio
+https://stream.zeno.fm/bg2zy31banzuv
+#EXTINF:-1 tvg-id="3829dfaf-7576-42c8-8cc4-61078a1ba303" tvg-logo="https://ui-avatars.com/api/?name=Antenna+Web+G%C4%A7ajnsielem&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",Antenna Web Għajnsielem
+https://malta.radioantennaweb.com/Ghajnsielem
+#EXTINF:-1 tvg-id="0be23283-01ad-4349-bf25-19d8a9de9a30" tvg-logo="https://ui-avatars.com/api/?name=Antenna+Web+La+Valletta&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",Antenna Web La Valletta
+https://malta.radioantennaweb.com/LaValletta
+#EXTINF:-1 tvg-id="45e8dcfe-aaa6-4aed-bdbb-5ae1c75424d6" tvg-logo="https://ui-avatars.com/api/?name=Mediterranea+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",Mediterranea Radio
+https://stream2.xdevel.com/audio6s194-49/stream/icecast.audio
+#EXTINF:-1 tvg-id="aca897a1-4d9e-43fb-beca-ac69e4ecfcfc" tvg-logo="https://ui-avatars.com/api/?name=Radio+105&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",Radio 105
+https://radio105-radio105network.radioca.st/
+#EXTINF:-1 tvg-id="c067f4f5-dd35-48e9-98db-8ae38db03073" tvg-logo="https://ui-avatars.com/api/?name=RADIO+Patata&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",RADIO Patata
+https://radiopatata.stream.laut.fm/radiopatata
+#EXTINF:-1 tvg-id="c29a8b41-0e6b-407c-a9d7-c652a9dea748" tvg-logo="https://ui-avatars.com/api/?name=Radju+Lehen+il-Belt&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",Radju Lehen il-Belt
+https://az.wannastream.com/radio/8010/radjulehenil-beltvictoria?1585159351=
+#EXTINF:-1 tvg-id="fd89c252-2834-4bc7-96a1-c16bda54fdfd" tvg-logo="https://ui-avatars.com/api/?name=Radju+Luminaria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",Radju Luminaria
+https://az.wannastream.com/radio/8000/radjuluminaria
+#EXTINF:-1 tvg-id="6d147423-1d05-41f5-9f12-93b0bdf844e6" tvg-logo="https://ui-avatars.com/api/?name=YouGo+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Malta | Malta | Imġarr",YouGo Radio
+https://listen.radioking.com/radio/425008/stream/478492
+#EXTINF:-1 tvg-id="179e2ab4-539e-11e8-a4d1-52543be04c81" group-title="Malta | Rabat Malta | Unknown city",Radju Maria Malta
+http://dreamsiteradiocp.com:8102/
+#EXTINF:-1 tvg-id="d509b24b-d833-4617-b278-88eba4ee8287" tvg-logo="https://bay.com.mt/wp-content/uploads/2020/10/ListenToBay.png.webp" group-title="Malta | Unknown region | Unknown city",89.7 Bay
+https://stream.v3.network/proxy/897bay/stream.mp3
+#EXTINF:-1 tvg-id="26df1ec1-d11b-4703-a4d2-07519b431b66" tvg-logo="https://bay.com.mt/wp-content/plugins/phastpress/phast.php/c2VydmljZT1pbWFnZXMmc3JjPWh0dHBzJTNBJTJGJTJGYmF5LmNvbS5tdCUyRndwLWNvbnRlbnQlMkZ1cGxvYWRzJTJGMjAyMCUyRjEwJTJGU2l0ZUxvZ28ucG5nJmNhY2hlTWFya2VyPTE2NjIwNDc3MjQtNTA3OCZ0b2tlbj1jZTE2YTcwZTBiOTdkMTYy.q.png" group-title="Malta | Unknown region | Unknown city",Bay 89.7
+https://stream.v3.network/proxy/897bay/stream.mp3?_=1
+#EXTINF:-1 tvg-id="5ae47396-1ba4-4b1d-92c7-bdc62d6f8879" tvg-logo="https://bayeasy.mt/wp-content/uploads/2023/07/BayEasy_BLU-copy.png" group-title="Malta | Unknown region | Unknown city",Bay Easy 100.2
+https://stream.v3.network/proxy/easy/stream.mp3
+#EXTINF:-1 tvg-id="bc95a0d2-666d-400d-9d9b-bba9f50277b3" tvg-logo="https://img1.wsimg.com/isteam/ip/cb21df74-856b-42e1-a8fe-bc24d4311d14/favicon/d3247829-803d-4f26-8709-620bb7b8109f.png/:/rs=w:120,h:120,m" group-title="Malta | Unknown region | Unknown city",Calypso Radio
+https://s4.radio.co/sf3aa4c25a/listen
+#EXTINF:-1 tvg-id="5acaf6b3-101d-41c6-b3e8-c6d63bed8999" group-title="Malta | Unknown region | Unknown city",Christmas Radio Malta
+http://philae.shoutca.st:8402/stream?type=http&nocache=165
+#EXTINF:-1 tvg-id="38f192a9-5cf9-419b-be7d-4d36c7409cc5" tvg-logo="https://magic.mt/wp-content/uploads/2024/11/cropped-pwa-icon-192x192-2-192x192.png" group-title="Malta | Unknown region | Unknown city",Magic
+https://s46.myradiostream.com:6076/stream
+#EXTINF:-1 tvg-id="8476625d-8355-4e72-95bb-2d16fd44a096" group-title="Malta | Unknown region | Unknown city",Malta's Lite Radio
+http://s3.voscast.com:9258/default
+#EXTINF:-1 tvg-id="450228f9-dff3-4924-aff1-d637135551aa" group-title="Malta | Unknown region | Unknown city",One Radio
+http://cdn.voscast.com/resources/?key=249f148a69ad7268c63c10098840e4d6&c=wmp
+#EXTINF:-1 tvg-id="bc745d84-6996-11e9-af37-52543be04c81" tvg-logo="https://radjumarija.org/wp-content/uploads/2016/01/favicon-1.ico" group-title="Malta | Unknown region | Unknown city",RADJU MARIJA MALTA
+http://dreamsiteradiocp.com:8102/stream
+#EXTINF:-1 tvg-id="d8c4b2f4-2f21-4592-88ec-362f56473d74" group-title="Malta | Ħaż-Żebbuġ | Haz-Zebbug",GrungInRadio
+https://stream.grunginradio.com/listen/grunginradio/radio.mp3
