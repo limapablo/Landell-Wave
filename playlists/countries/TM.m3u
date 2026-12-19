@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="d5b40b49-b53b-43ce-b310-457182a6cf90" tvg-logo="https://www.hayatmix.com/png/hayatmix.png" group-title="Turkmenistan | Unknown region | Unknown city",Hayatmix
+http://hayatmix.net/;yayin.mp3/;
+#EXTINF:-1 tvg-id="6e5eaddc-0afa-4e20-817d-3802475d7c07" tvg-logo="https://www.turkuradyo.info/public/default/images/upload/1776181619061079.png" group-title="Turkmenistan | Unknown region | Unknown city",Uğur Öztürk
+https://eu8.fastcast4u.com/proxy/ugur4129?mp=/1
