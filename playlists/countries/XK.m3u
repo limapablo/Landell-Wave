@@ -1,0 +1,121 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="adbc780e-24bd-4c7f-9fc9-d4b02a3f8e33" group-title="Kosovo | Prishtina | Unknown city",Radio Dukagjini
+http://s6.voscast.com:8824/;stream.mp3
+#EXTINF:-1 tvg-id="130200f8-56f8-487b-bcf1-bac2f72e7709" group-title="Kosovo | Pristina | Laplje Selo",KLAN Kosova FM
+http://s4.radio.co/sd1d1904dc/listen
+#EXTINF:-1 tvg-id="89127635-0608-4fdd-9629-fec7b42586ec" group-title="Kosovo | Prizren | Unknown city",Radio Helix 104.4 FM
+https://radyo1.radyo-dinle.tc:8276/stream
+#EXTINF:-1 tvg-id="c79f7984-746a-11ea-b1cf-52543be04c81" group-title="Kosovo | Unknown region | Unknown city",92.1 Capital FM
+http://cfm.albaservers.com:8010/
+#EXTINF:-1 tvg-id="b8b82352-2ba1-4151-9b45-1c7caf69dfa8" tvg-logo="https://www.celsoazevedo.com/files/2026/a-radio-kosovo.png" group-title="Kosovo | Unknown region | Unknown city",A Radio 89.4 (Prishtina)
+https://radio.itprishtina.com/aradio
+#EXTINF:-1 tvg-id="12b6ecd1-7d66-44ad-a355-f5f24ea6a1ee" tvg-logo="https://www.celsoazevedo.com/files/2026/capital-fm-kosovo.png" group-title="Kosovo | Unknown region | Unknown city",Capital FM 92.1 (Kosovo)
+https://cfm.albaservers.com:8012/live.m4a
+#EXTINF:-1 tvg-id="5e65b9c7-9281-486b-8cf0-232d46b0e18c" tvg-logo="https://www.celsoazevedo.com/files/2026/extra-fm-leposavic.png" group-title="Kosovo | Unknown region | Unknown city",Extra FM 96.2 (Leposavić)
+http://uk2freenew.listen2myradio.com:36372/;
+#EXTINF:-1 tvg-id="f69b7893-5022-428a-8589-2b4521551dcb" tvg-logo="https://www.celsoazevedo.com/files/2026/geg-fm.png" group-title="Kosovo | Unknown region | Unknown city",Geg FM 97.9 (Gjilan)
+https://carina.streamerr.co/stream/gegfm
+#EXTINF:-1 tvg-id="15ee7572-de3a-45cc-8603-3e65c4b28849" tvg-logo="https://glamradio.fm/images/Cafe_1637571735.png" group-title="Kosovo | Unknown region | Unknown city",Glam Caffe
+https://stream.glamradio.fm:8443/glamcoffee
+#EXTINF:-1 tvg-id="040ff1ca-4252-4a53-bce5-2cd063194c1e" tvg-logo="https://glamradio.fm/images/Gold_1637571725.png" group-title="Kosovo | Unknown region | Unknown city",Glam Gold
+https://stream.glamradio.fm:8443/rockglam.ogg
+#EXTINF:-1 tvg-id="b7f2d67d-36b8-4fac-ae4e-5e0bf71b0e87" tvg-logo="https://glamradio.fm/images/Cafe_1637571735_1637577445.png" group-title="Kosovo | Unknown region | Unknown city",Glam Radio
+https://stream.glamradio.fm:8443/glamradio
+#EXTINF:-1 tvg-id="b05b4e18-351a-4e1e-9f40-548d8b4ee6ef" tvg-logo="https://images.radio.co/station_logos/sd1d1904dc.20211106013311.jpg" group-title="Kosovo | Unknown region | Unknown city",Klan Kosova FM 95.2
+https://s4.radio.co/sd1d1904dc/listen
+#EXTINF:-1 tvg-id="24b2870d-9a92-4726-b397-58343cbd5aff" tvg-logo="https://kolektivradio.com/wp-content/uploads/2023/11/cropped-Kolektivradio-Logo-cat.png" group-title="Kosovo | Unknown region | Unknown city",Kolektiv Radio (Prizren)
+https://kolektivstudio.com/listen/kolektiv_radio/radio.mp3
+#EXTINF:-1 tvg-id="840f2405-278d-4e38-a22c-2b1aae74b19e" tvg-logo="https://kolektivradio.com/wp-content/uploads/2023/11/cropped-Kolektivradio-Logo-cat.png" group-title="Kosovo | Unknown region | Unknown city",Kolektiv Radio KR2
+https://kolektivstudio.com/listen/kr2/radio.mp3
+#EXTINF:-1 tvg-id="2f17a522-74c9-4122-8007-e482205a5ab0" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-1-peje.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio 1 98.0 FM (Pejë)
+https://ec6.yesstreaming.net:3430/stream
+#EXTINF:-1 tvg-id="e964a4a6-11e5-4a9f-a037-749fe5fdaea8" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-alba-kosovo.png" group-title="Kosovo | Unknown region | Unknown city",Radio Alba 91.2 FM (Klinë)
+https://server.radioalba.eu:8443/stream
+#EXTINF:-1 tvg-id="f3215264-89ae-480a-bd80-cbab46f3a74b" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-alba-folk.png" group-title="Kosovo | Unknown region | Unknown city",Radio Alba Folk (Klinë)
+https://server.radioalba.eu:8443/folk
+#EXTINF:-1 tvg-id="8da444bd-f8d1-4ee9-ae1f-2b1eca572867" tvg-logo="https://arkivaislame.com/wp-content/uploads/2025/02/cropped-Arkiva-Islame.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Arkiva Islame
+https://cast6.asurahosting.com/proxy/radioarkivaislame/
+#EXTINF:-1 tvg-id="4e85b42a-0244-467a-921d-e14f1832736b" group-title="Kosovo | Unknown region | Unknown city",Radio Criteria
+https://www.radiocriteria.com/stream
+#EXTINF:-1 tvg-id="440a7de5-0a05-4e13-adf3-5d4f6d20f515" tvg-logo="https://radiododona.com/wp-content/uploads/2025/04/cropped-Icon_Dodona_Finale.png" group-title="Kosovo | Unknown region | Unknown city",Radio Dodona 2
+https://yayin2.canliyayin.org/8064/stream
+#EXTINF:-1 tvg-id="20c33553-07c4-42fd-8d31-2fb7441d5394" tvg-logo="https://radiododona.com/wp-content/uploads/2025/04/cropped-Icon_Dodona_Finale.png" group-title="Kosovo | Unknown region | Unknown city",Radio Dodona 88.2 FM (Drenas)
+https://yayin2.canliyayin.org/8062/stream
+#EXTINF:-1 tvg-id="2b4bc316-659c-43b1-9bea-dc59c5fac4b6" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-energji-gjilan.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Energji 103.3 FM (Gjilan)
+https://radioenergji.ice.infomaniak.ch/radioenergji-128.aac
+#EXTINF:-1 tvg-id="f75582ae-06fa-4788-9719-519815e640cd" tvg-logo="https://radiofontana.org/logortvfontana.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Fontana 98.8 FM (Istog)
+https://live.radiostreaming.al:8010/stream.mp3
+#EXTINF:-1 tvg-id="b03cbd05-cd31-4c42-8a21-08eae12e7615" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-gora-dragas.png" group-title="Kosovo | Unknown region | Unknown city",Radio Gora 106.3 FM (Dragaš)
+http://uzivo.radiogora.org:8117/stream
+#EXTINF:-1 tvg-id="cfa818ee-d270-47de-b2be-b20279e0a9c6" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-gracanica-kosovo.png" group-title="Kosovo | Unknown region | Unknown city",Radio Gračanica 90.7 FM (Kosovo)
+http://188.40.95.74:8012/stream
+#EXTINF:-1 tvg-id="c06f1fd9-e081-4247-959b-3592691f9d13" tvg-logo="https://hasi-thate.com/assets/icon-512.png" group-title="Kosovo | Unknown region | Unknown city",Radio Hasi Thatë (Prizren)
+https://listen.lspublic.com:8000/stream.mp3
+#EXTINF:-1 tvg-id="e846b461-504e-43c6-a8c1-d43eba00d1dc" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-impuls-leposavic.png" group-title="Kosovo | Unknown region | Unknown city",Radio Impuls 100.3 FM (Leposavić)
+https://srv.mediastriming.com/8050/stream
+#EXTINF:-1 tvg-id="f061f5a2-1fb9-472b-b98e-80c427799984" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-k4-kosovo.png" group-title="Kosovo | Unknown region | Unknown city",Radio K4 90.2 FM (Shqip)
+https://radiokfor.com/1/proxy.php
+#EXTINF:-1 tvg-id="c758c922-5c79-4e68-8043-730d1955ad3d" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-k4-kosovo.png" group-title="Kosovo | Unknown region | Unknown city",Radio K4 96.6 FM (Srpski)
+https://radiokfor.com/2/proxy/proxy.php
+#EXTINF:-1 tvg-id="23745d0a-6d5e-4e98-bc23-a46d50443392" group-title="Kosovo | Unknown region | Unknown city",Radio K4 Shqip
+http://fm.radiokfor.com:8080/;
+#EXTINF:-1 tvg-id="c842be58-f9b6-4936-9434-ec037b908fee" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-kontakt-plus.png" group-title="Kosovo | Unknown region | Unknown city",Radio Kontakt Plus 101.9 FM
+https://radio.dukahosting.com:7005/stream
+#EXTINF:-1 tvg-id="29c5d450-576b-11ea-be63-52543be04c81" group-title="Kosovo | Unknown region | Unknown city",Radio Kosova 1
+http://82.114.72.2:8088/
+#EXTINF:-1 tvg-id="6e4f26d9-576b-11ea-be63-52543be04c81" group-title="Kosovo | Unknown region | Unknown city",Radio Kosova 2
+http://82.114.72.2:8098/
+#EXTINF:-1 tvg-id="86d841af-e9d9-4917-9986-cae25a516087" tvg-logo="https://www.radiokosovaelire.com/wp-content/uploads/RKL_UCK-e1469806643318.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Kosova E Lire
+http://quasar.shoutca.st:8018/
+#EXTINF:-1 tvg-id="ce742ff5-6e70-45cf-bccc-ac6f7154e100" tvg-logo="https://www.radiokosovaelire.com/wp-content/uploads/RKL_UCK-e1469806643318.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Kosova e Lirë 94.2 FM
+https://stream.radiokosovaelire.com/radio
+#EXTINF:-1 tvg-id="60e6772c-3b37-4293-8dcd-4239236c65b3" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-llapi.png" group-title="Kosovo | Unknown region | Unknown city",Radio Llapi 103.2 FM (Podujevë)
+https://radio.1dhe1.com:8555/stream
+#EXTINF:-1 tvg-id="9b532216-e202-463d-bf71-e5519e35a804" tvg-logo="https://www.radiomariakosove.org/wp-content/uploads/2017/10/cropped-per-favicon.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Maria Kosovë
+https://dreamsiteradiocp6.com/proxy/rmkosovo?mp=/stream
+#EXTINF:-1 tvg-id="8ed4272e-8280-4142-9995-689e337d65e1" group-title="Kosovo | Unknown region | Unknown city",Radio Maria Kosovë 107.4
+http://dreamsiteradiocp2.com:8124/stream
+#EXTINF:-1 tvg-id="de0b9bfd-aae0-463a-8203-24d1815e938c" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-mitrovica.png" group-title="Kosovo | Unknown region | Unknown city",Radio Mitrovica 99.0 FM
+https://streaming.pexhost.net:8084/stream
+#EXTINF:-1 tvg-id="73905ab0-b429-407e-994e-723008d9435f" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-peja.png" group-title="Kosovo | Unknown region | Unknown city",Radio Peja 93.0 FM
+http://ns5.albaservers.com:8020/;
+#EXTINF:-1 tvg-id="6eb9edfe-0c7c-4b22-a129-3f667eb6427b" tvg-logo="https://radiopelivan.rs/wp-content/uploads/2025/10/cropped-IMG-ce20a6823d2583bb108f111cc0e7795c-V-2.png" group-title="Kosovo | Unknown region | Unknown city",Radio Pelivan
+https://as1.radioserveri.com:8100/radiopelivan
+#EXTINF:-1 tvg-id="02026a1d-76df-4ff9-9edb-5a056e08a0ae" tvg-logo="https://radiopelivan.rs/wp-content/uploads/2026/12/Retro-radio-logo-PELIVAN-1-300x300.png" group-title="Kosovo | Unknown region | Unknown city",Radio Pelivan Extra
+https://as1.radioserveri.com:8060/radiopelivanextra
+#EXTINF:-1 tvg-id="eb569044-1f18-4aed-905b-67d896ff8c8e" tvg-logo="https://radiopelivan.rs/wp-content/uploads/2025/10/file_000000006d6c61f6903370f180bb8522-1-1-300x300.png" group-title="Kosovo | Unknown region | Unknown city",Radio Pelivan Plus
+https://as1.radioserveri.com:8210/radiopelivanplus
+#EXTINF:-1 tvg-id="7a9f9737-0270-4b28-a681-5cb422325f45" tvg-logo="https://www.radioplus.fm/favicon.ico" group-title="Kosovo | Unknown region | Unknown city",Radio Plus
+https://cast2.my-control-panel.com/proxy/radiopl1/stream
+#EXTINF:-1 tvg-id="e3846716-bc5c-4149-9575-a23227ecfeaa" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-puls-silovo.png" group-title="Kosovo | Unknown region | Unknown city",Radio Puls 104.8 FM (Šilovo)
+http://109.206.96.34:8060/;stream.mp3
+#EXTINF:-1 tvg-id="9389c752-90fc-4ea6-8d90-53748cbcb65d" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-star-gjilan.png" group-title="Kosovo | Unknown region | Unknown city",Radio Star 96.4 FM (Gjilan)
+https://radio.1dhe1.com:9400/stream
+#EXTINF:-1 tvg-id="12acc6b4-12d3-4581-a5ce-ac2d57c20705" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-vala-suhareke.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Vala 98.3 FM (Suharekë)
+https://play.axemedia.al/stream.php
+#EXTINF:-1 tvg-id="af21c249-7290-4fa8-ba4f-549b441a4154" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-vala-rinore.png" group-title="Kosovo | Unknown region | Unknown city",Radio Vala Rinore 94.7 FM
+https://stream.rcast.net/61253
+#EXTINF:-1 tvg-id="c5aeba0b-3ca7-43ee-b7ba-49d2b180f1fc" tvg-logo="https://www.radio-vizioni.com/wp-content/uploads/2026/08/cropped-608920286_1681644476568427_3669674890914810807_n.jpg" group-title="Kosovo | Unknown region | Unknown city",Radio Vizioni 88.1 FM (Podujevë)
+https://stream1.rcast.net/67487
+#EXTINF:-1 tvg-id="5ee3d745-db38-4f32-98a6-c08e41c2733f" group-title="Kosovo | Unknown region | Unknown city",Radio Zëri i Shtimes
+http://radio.1dhe1.com:8090/stream
+#EXTINF:-1 tvg-id="296e1639-3b84-4e79-9427-46a6f34d99e4" group-title="Kosovo | Unknown region | Unknown city",Radio Zëri i Shtimes 89.6 FM
+https://radio.1dhe1.com:8090/stream
+#EXTINF:-1 tvg-id="fe71e5b8-8ec9-483e-a9ba-1b667822b862" tvg-logo="https://www.radyohisar.com/favicon.ico" group-title="Kosovo | Unknown region | Unknown city",Radyo Hisar
+https://a8.asurahosting.com:6920/radio.mp3
+#EXTINF:-1 tvg-id="f753df85-9143-4ca7-9424-43c0f3e446b1" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICw_qSP_wkMCxIOU3RhdGlvblByb2ZpbGUYgICImLTd5QgMogEEemVubw/image/?u=1786456143000" group-title="Kosovo | Unknown region | Unknown city",Rock Fans Kosova
+https://stream.zeno.fm/ybwz7k5gzchvv
+#EXTINF:-1 tvg-id="9637649a-0601-11e8-ae97-52543be04c81" group-title="Kosovo | Unknown region | Unknown city",RTK Radio Kosova 1
+http://82.114.72.2:8088/;.mp3
+#EXTINF:-1 tvg-id="02a455e5-8460-4b22-8cdf-23433f63adde" tvg-logo="https://www.rtklive.com/sq/livestream/radiokosova/images/radio-1.jpg" group-title="Kosovo | Unknown region | Unknown city",RTK Radio Kosova 1
+https://gjirafa-video-live.gjirafa.net/gjvideo-radio/radio-kosova-1/index.m3u8
+#EXTINF:-1 tvg-id="960e664f-0601-11e8-ae97-52543be04c81" group-title="Kosovo | Unknown region | Unknown city",RTK Radio Kosova 2
+http://82.114.72.2:8098/;stream.mp3
+#EXTINF:-1 tvg-id="fd1960d9-3e3f-4f5a-ba0a-b1f0395188df" tvg-logo="https://www.rtklive.com/sq/livestream/radiokosova2/images/radio-2.jpg" group-title="Kosovo | Unknown region | Unknown city",RTK Radio Kosova 2
+https://gjirafa-video-live.gjirafa.net/gjvideo-radio/radio-kosova-2/index.m3u8
+#EXTINF:-1 tvg-id="ed90fa01-d0ac-4390-8ee7-9d2bce1e0b07" tvg-logo="https://www.celsoazevedo.com/files/2026/top-iliria-radio.jpg" group-title="Kosovo | Unknown region | Unknown city",Top Iliria Radio (Deçan)
+https://mars.streamerr.co:8412/;
+#EXTINF:-1 tvg-id="f932c31a-e873-4d8b-9797-ea3cf2fea13f" tvg-logo="https://www.celsoazevedo.com/files/2026/top-radio-gjakove.jpg" group-title="Kosovo | Unknown region | Unknown city",Top Radio 103.3 FM (Gjakovë)
+https://a1.asurahosting.com/listen/top_radio/radio.mp3
+#EXTINF:-1 tvg-id="f27dfcab-4ee7-4cf8-b51b-c556d71bf84c" tvg-logo="https://www.celsoazevedo.com/files/2026/ubt-campus-radio.png" group-title="Kosovo | Unknown region | Unknown city",UBT Campus Radio 100.7 FM
+https://radiostream.ubt-uni.net/live

@@ -1,0 +1,811 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="d00afbb3-a35a-4ed2-9261-5fad5301ea99" tvg-logo="https://www.hauraki.co.nz/content/music/images/interface/icons/hauraki/favicon.ico" group-title="New Zealand | Auckland | Auckland",Radio Hauraki
+https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=12121006026&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=12121006026&stationid=6191&terminalId=162&territory=NZ
+#EXTINF:-1 tvg-id="270fdac5-b50c-4775-ac3f-aa0638d1902e" tvg-logo="https://www.hauraki.co.nz/content/music/images/interface/icons/hauraki/favicon.ico" group-title="New Zealand | Auckland | Auckland",Radio Hauraki
+https://23163.live.streamtheworld.com/NZME_04AAC/HLS/playlist.m3u8
+#EXTINF:-1 tvg-id="26db92f7-6eb5-44f1-a5a6-8e90244e54a4" tvg-logo="https://stream.radiowavenz.com/logo.jpeg" group-title="New Zealand | Auckland | Auckland",Radiowave NZ
+https://stream.radiowavenz.com/stream
+#EXTINF:-1 tvg-id="e06e1aa5-2f61-4238-ab33-3cccdd1752b9" tvg-logo="https://stream.radiowavenz.com/logo.jpeg" group-title="New Zealand | Auckland | Auckland",Radiowave NZ
+https://stream.radiowavenz.com/stream-aac
+#EXTINF:-1 tvg-id="9f252686-bb17-42ab-a87e-2718d26ebadb" tvg-logo="https://stream.radiowavenz.com/logo.jpeg" group-title="New Zealand | Auckland | Auckland",Radiowave NZ
+https://stream.radiowavenz.com/stream-aac-low
+#EXTINF:-1 tvg-id="5451bb53-3965-466e-ad73-9a37716bc1e2" tvg-logo="https://planetsauceradio.com/wp-content/uploads/2025/11/cropped-WhatsApp-Image-2025-11-04-at-11.34.34-AM-192x192.jpeg" group-title="New Zealand | Auckland | Dairy Flat",Planet Sauce
+https://s3.radio.co/s69edb566a/listen
+#EXTINF:-1 tvg-id="89d7bca7-76a0-43ce-8546-7028022b21e9" tvg-logo="https://cdn.onlineradiobox.com/img/favicon-194x194.png" group-title="New Zealand | Auckland | Epsom",Vinyl Radio NZ
+https://s40.myradiostream.com:17794/listen.aac?
+#EXTINF:-1 tvg-id="2e1c8d8a-605a-4b18-bfe2-751a3648713d" group-title="New Zealand | Auckland | Freemans Bay",The Edge
+https://digitalstreams.mediaworks.nz/edge_net/playlist.m3u8
+#EXTINF:-1 tvg-id="f17c2043-dff0-4a74-8be1-099064ae2b81" group-title="New Zealand | Auckland | Freemans Bay",The Rock
+https://digitalstreams.mediaworks.nz/rock_net/playlist.m3u8
+#EXTINF:-1 tvg-id="9c69a400-cc27-4d7f-9c37-389e446b10f0" group-title="New Zealand | Auckland | Grey Lynn",Retro Hit Radio
+https://riphel02.radioca.st/;
+#EXTINF:-1 tvg-id="b5587c5a-f745-45f0-87df-cfcfb845a003" tvg-logo="https://listen.eastfm.nz/logo.png" group-title="New Zealand | Auckland | Howick",East FM
+https://listen.eastfm.nz/stream.aac
+#EXTINF:-1 tvg-id="c3760f66-326b-4b6b-8280-bbdd83e68eaa" tvg-logo="https://listen.eastfm.nz/logo.png" group-title="New Zealand | Auckland | Howick",East FM
+https://listen.eastfm.nz/stream.mp3
+#EXTINF:-1 tvg-id="c7e7b2e0-c99d-45e3-92ca-f709346a071a" tvg-logo="https://listen.eastfm.nz/logo.png" group-title="New Zealand | Auckland | Howick",East FM
+https://listen.eastfm.nz/stream-aac-64
+#EXTINF:-1 tvg-id="0340763e-26ad-4d2c-8cde-8df14c72d6c6" group-title="New Zealand | Auckland | Kaukapakapa",RNZ National
+https://radionz.streamguys1.com/national/national/national/national-mainstream/chunks.m3u8
+#EXTINF:-1 tvg-id="55274882-6130-4c33-bb2b-72012215dca1" group-title="New Zealand | Auckland | Meadowbank",The Sound
+https://digitalstreams.mediaworks.nz/sound_net/playlist.m3u8
+#EXTINF:-1 tvg-id="d7c29592-79f0-4067-9886-90d1915fd52a" tvg-logo="https://www.flava.co.nz/content/music/images/interface/icons/flava/apple-touch-icon.png" group-title="New Zealand | Auckland | Mission Bay",Flava
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_08AAC.aac
+#EXTINF:-1 tvg-id="bc9ac88d-9af6-4564-9cb4-57edf4d36865" group-title="New Zealand | Auckland | Mount Eden",The Rock - NZ's #1 rock radio station
+https://digitalstreams.mediaworks.nz/rock_net_icy
+#EXTINF:-1 tvg-id="6b0dee5f-2288-4b49-a1e2-497959078190" tvg-logo="https://wsradio.net/wp-content/uploads/2016/08/cropped-WanderingsheepRadioLogoSQ-big-192x192.png" group-title="New Zealand | Auckland | Turangi",JAZZ CAFE
+https://radio.wanderingsheep.net:8000/jazzcafe
+#EXTINF:-1 tvg-id="13703216-796a-4724-9c96-d3afb8a9f392" tvg-logo="https://10thousandcity.com/favicon.ico" group-title="New Zealand | Auckland | Unknown city",10 Thousand City Radio
+https://radio.10thousandcity.com/listen/10_thousand_city_radio/radio.mp3
+#EXTINF:-1 tvg-id="4de83f70-0ac9-4630-9786-cab9d4804540" tvg-logo="https://i.iheart.com/v3/re/new_assets/60fded128d281279cae3068e" group-title="New Zealand | Auckland | Unknown city",531pi - AAC
+https://playerservices.streamtheworld.com/api/livestream-redirect/531PIAAC_SC
+#EXTINF:-1 tvg-id="fd69151b-93ad-46cd-9169-796732061ffb" tvg-logo="https://i.iheart.com/v3/re/new_assets/60fded128d281279cae3068e" group-title="New Zealand | Auckland | Unknown city",531pi - MP3
+https://playerservices.streamtheworld.com/api/livestream-redirect/531PI_SC
+#EXTINF:-1 tvg-id="0df7ff35-422f-4599-be5d-b9d84599e0cb" tvg-logo="https://95bfm.com/sites/all/themes/bfm_ui/favicons/favicon-128.png" group-title="New Zealand | Auckland | Unknown city",95bFM - 256Kbps MP3
+https://streams.95bfm.com/stream95
+#EXTINF:-1 tvg-id="45a71a03-bce2-49d8-9314-d8421223fe64" tvg-logo="https://95bfm.com/sites/all/themes/bfm_ui/favicons/favicon-128.png" group-title="New Zealand | Auckland | Unknown city",95bFM - 64kbps AAC+
+https://streams.95bfm.com/stream128
+#EXTINF:-1 tvg-id="59b2ab71-7653-4123-ae84-bdbf56fdab6e" tvg-logo="https://95bfm.com/sites/all/themes/bfm_ui/favicons/favicon-128.png" group-title="New Zealand | Auckland | Unknown city",95bFM - FLAC
+https://streams.95bfm.com/stream112
+#EXTINF:-1 tvg-id="baff57e9-d71e-4045-a097-0f13bdd3249c" tvg-logo="https://www.celsoazevedo.com/files/2026/aotea-fm.png" group-title="New Zealand | Auckland | Unknown city",Aotea FM (Great Barrier Island)
+https://s2.stationplaylist.com:7168/listen.mp3
+#EXTINF:-1 tvg-id="3125ce0f-0919-47e6-8c25-7106ea616fb7" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/46vUrI8FiXVEO5Tf8YVecT/7192320896218c3da76703b436cdebdf/BaseFM-Station-SuiteStation-WithLogo-1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Auckland | Unknown city",Base FM 107.3
+https://stream.basefm.co.nz/Base320MP3
+#EXTINF:-1 tvg-id="be963cd8-af71-4fa6-b87e-0eedddc667a9" tvg-logo="https://s3-ap-southeast-2.amazonaws.com/the-radio-bureau/assets/logos/Channel-X-600-x-600.jpg" group-title="New Zealand | Auckland | Unknown city",Channel X
+https://mediaworks.streamguys1.com/chx_net_icy
+#EXTINF:-1 tvg-id="64a74374-c09a-46e6-a4b5-2fbd29e23576" tvg-logo="https://i.postimg.cc/8k3S3mQP/coast-fm.png" group-title="New Zealand | Auckland | Unknown city",Coast FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_07AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9774168307&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9774168307&stationid=6193&terminalId=162&territory=NZ
+#EXTINF:-1 tvg-id="7268231a-10f3-47d5-a856-5dc495ce65a0" group-title="New Zealand | Auckland | Unknown city",Franklin FM 88
+https://c18.radioboss.fm:8819/stream
+#EXTINF:-1 tvg-id="0f9588db-66d9-411f-800d-de63753e741c" tvg-logo="https://s3-ap-southeast-2.amazonaws.com/the-radio-bureau/assets/22814443_10155347753227013_9008123902810078771_n.jpg" group-title="New Zealand | Auckland | Unknown city",George FM
+https://mediaworks.streamguys1.com/george_net_icy
+#EXTINF:-1 tvg-id="0ff88412-d300-4660-9754-88199aa12e0f" tvg-logo="https://i.postimg.cc/0j3pmL7Z/Untitled.jpg" group-title="New Zealand | Auckland | Unknown city",Gold Sport AM
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_06AAC.m3u8
+#EXTINF:-1 tvg-id="143e3091-129f-44f7-9d9f-615bf19a7896" tvg-logo="https://static.mytuner.mobi/media/tvos_radios/jB7Xr58rYS.jpg" group-title="New Zealand | Auckland | Unknown city",Humm Radio
+https://mediaworks.streamguys1.com/humm_net_icy
+#EXTINF:-1 tvg-id="f244451c-2d6c-4f02-aebb-3b985d362aac" tvg-logo="https://i.iheart.com/v3/re/assets.streams/6812fd4982aae621b8b5867c" group-title="New Zealand | Auckland | Unknown city",iHeartCountry New Zealand
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_09AAC.m3u8
+#EXTINF:-1 tvg-id="95c4307a-baf8-47e8-8a86-5d135644d7b8" tvg-logo="https://player.streamguys.com/rhema-lifefm/sgplayer/include/assets/img/logo-lifefm.jpg" group-title="New Zealand | Auckland | Unknown city",Life FM - AAC
+https://rhema-radio.streamguys1.com/rhema-lifefm.aac
+#EXTINF:-1 tvg-id="70e66e79-c288-4690-a4f3-a1359cd72d63" tvg-logo="https://player.streamguys.com/rhema-lifefm/sgplayer/include/assets/img/logo-lifefm.jpg" group-title="New Zealand | Auckland | Unknown city",Life FM - MP3
+https://rhema-radio.streamguys1.com/rhema-lifefm.mp3
+#EXTINF:-1 tvg-id="b2aee15e-79bb-472a-b6f9-36b7f1452eab" tvg-logo="https://www.celsoazevedo.com/files/2026/love-fm-994-auckland.png" group-title="New Zealand | Auckland | Unknown city",Love FM 99.4 (Auckland)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_239AAC.aac
+#EXTINF:-1 tvg-id="b92c342d-a349-4e4e-b49d-e89a88cadc5c" tvg-logo="https://www.madfm.net/favicon.ico" group-title="New Zealand | Auckland | Unknown city",MAD FM Auckland 106.7
+https://madfm-gecko.radioca.st/stream
+#EXTINF:-1 tvg-id="69b26bba-7b57-46c8-91f2-032febb52473" group-title="New Zealand | Auckland | Unknown city",Magic
+https://digitalstreams.mediaworks.nz/mmusic_net/playlist.m3u8
+#EXTINF:-1 tvg-id="1bd2a096-3167-43b3-a030-69b43780577d" tvg-logo="https://static-media.streema.com/media/cache/c7/c1/c7c1117b7e50c5b753703c52b2dc1a16.jpg" group-title="New Zealand | Auckland | Unknown city",Magic FM
+https://mediaworks.streamguys1.com/magic_net_icy
+#EXTINF:-1 tvg-id="6f5ab635-8e49-43e7-b3f8-43cd44e4516e" group-title="New Zealand | Auckland | Unknown city",Mai FM
+https://ais-sa1.streamon.fm/7102_128k.aac
+#EXTINF:-1 tvg-id="89440784-a9c3-46b2-9474-1ed2c8baac72" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/76/Mai_FM_logo.svg/1200px-Mai_FM_logo.svg.png" group-title="New Zealand | Auckland | Unknown city",Mai FM
+https://mediaworks.streamguys1.com/mai_net_icy
+#EXTINF:-1 tvg-id="3ecd7208-23a7-4a3a-8029-ada81303ab76" group-title="New Zealand | Auckland | Unknown city",Manukau Indian FM
+https://manukauindianfm.nz/live.ashx
+#EXTINF:-1 tvg-id="6e71f2a7-a557-483d-94c2-43819bb64027" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Auckland | Unknown city",More FM Auckland
+https://mediaworks.streamguys1.com/more-akl-high_icy
+#EXTINF:-1 tvg-id="4f6794f1-e1cf-4777-866c-2be23a41ad08" group-title="New Zealand | Auckland | Unknown city",Mountainside FM
+http://stream.nrgkits.co.nz:5000/mountainside
+#EXTINF:-1 tvg-id="97048e99-0fba-43f6-b3cd-99477d10bd1e" group-title="New Zealand | Auckland | Unknown city",Newstalk ZB
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_41AAC.aac
+#EXTINF:-1 tvg-id="1b049302-56fa-4a89-9b72-76bc65f9c115" tvg-logo="https://www.newstalkzb.co.nz/content/news/images/interface/icons/newstalkzb/apple-touch-icon.png" group-title="New Zealand | Auckland | Unknown city",Newstalk ZB Auckland
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_11AAC.aac
+#EXTINF:-1 tvg-id="b5be29e8-1d3c-4402-823a-cf1c941f8884" tvg-logo="https://i.iheart.com/v3/re/new_assets/60fdf21e8d281279cae30692" group-title="New Zealand | Auckland | Unknown city",Niu FM - AAC
+https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFMAAC_SC
+#EXTINF:-1 tvg-id="53d584e7-c657-49a1-bd66-bc2b2069ac7f" tvg-logo="https://i.iheart.com/v3/re/new_assets/60fdf21e8d281279cae30692" group-title="New Zealand | Auckland | Unknown city",Niu FM - MP3
+https://playerservices.streamtheworld.com/api/livestream-redirect/NIUFM_SC
+#EXTINF:-1 tvg-id="1395ac52-7f1b-4454-b9e5-e8215e4b2ba2" tvg-logo="https://images.accessmedia.nz/StationFolder/planetfm/Images/PlanetLogoSquare02.jpg" group-title="New Zealand | Auckland | Unknown city",Planet FM 104.6 - AAC
+https://live.accessmedia.nz/PlanetFM.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="344464db-120c-4605-9773-9782ddfe8842" tvg-logo="https://images.accessmedia.nz/StationFolder/planetfm/Images/PlanetLogoSquare02.jpg" group-title="New Zealand | Auckland | Unknown city",Planet FM 104.6 - MP3
+https://live.accessmedia.nz/PlanetFM.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="e704dace-70f2-4da0-8320-451850b71ee7" tvg-logo="https://i.postimg.cc/RZGGCbqz/Aotearoa.jpg" group-title="New Zealand | Auckland | Unknown city",Radio Aotearoa
+https://stream.radioaotearoa.com/Aotearoa-MP3
+#EXTINF:-1 tvg-id="2e9c47de-fb0c-4aad-927d-0ada957c1507" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-apna-990.png" group-title="New Zealand | Auckland | Unknown city",Radio Apna 990 AM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_236AAC.aac
+#EXTINF:-1 tvg-id="a511378d-c216-424a-ab9a-732529b2c164" tvg-logo="https://images.radio.co/station_logos/s9909bd65f.20200505033228.jpg" group-title="New Zealand | Auckland | Unknown city",Radio BurgerFuel
+https://s3.radio.co/s9909bd65f/listen
+#EXTINF:-1 tvg-id="54316866-201d-461d-b35e-2411c36fbebc" group-title="New Zealand | Auckland | Unknown city",RADIO PANJABI
+https://s20.reliastream.com/stream/8134
+#EXTINF:-1 tvg-id="e228dae5-a6c4-4da2-8268-2d75713d0289" group-title="New Zealand | Auckland | Unknown city",Radio Samoa 1593 AM
+https://radiosamoa.stream.broadcast.co.nz:8000/rsamoa48k
+#EXTINF:-1 tvg-id="b3b0caf4-43e2-4e47-a6d2-478e873c4cf3" group-title="New Zealand | Auckland | Unknown city",Radio Samoa 1593am
+http://radiosamoa.stream.broadcast.co.nz:8000/rsamoa48k
+#EXTINF:-1 tvg-id="c4223d51-f8ec-4512-905d-c47e8d7b529a" group-title="New Zealand | Auckland | Unknown city",Radio Spice (Auckland)
+https://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3
+#EXTINF:-1 tvg-id="4a0c4611-69ad-11e8-b15b-52543be04c81" tvg-logo="https://cdn.webrad.io/images/brand/icon_192x192.png" group-title="New Zealand | Auckland | Unknown city",Radio Spice (Auckland, New Zealand)
+http://stream9.broadcast.co.nz:8000/radiospicewebsiteaudio.mp3
+#EXTINF:-1 tvg-id="289a62ea-b6a2-459f-a214-c595460fe11b" tvg-logo="https://waateanews.com/wp-content/uploads/2025/03/cropped-Full-Colour-Inverted-Logo-Symbol-S-192x192.png" group-title="New Zealand | Auckland | Unknown city",Radio Waatea 603 AM
+https://icast1.streamcom.net/Waatea
+#EXTINF:-1 tvg-id="fb02ee16-e123-40fa-88a0-355b3d38382a" group-title="New Zealand | Auckland | Unknown city",Radiowave NZ
+https://listen.radioking.com/radio/106324/stream/145267
+#EXTINF:-1 tvg-id="a21473af-0d70-4fce-acba-a56c5e6ea249" group-title="New Zealand | Auckland | Unknown city",Retro Hit Radio
+https://riphel02.radioca.st/stream
+#EXTINF:-1 tvg-id="8d4ba01d-4bc6-411a-9a8e-4fbc51c5cd10" tvg-logo="https://origin-player.streamguys.com/rhema/sgplayer/include/assets/img/logo-rhema.jpg" group-title="New Zealand | Auckland | Unknown city",Rhema - AAC
+https://rhema-radio.streamguys1.com/rhema.aac
+#EXTINF:-1 tvg-id="96134f5a-0601-11e8-ae97-52543be04c81" tvg-logo="https://origin-player.streamguys.com/rhema/sgplayer/include/assets/img/logo-rhema.jpg" group-title="New Zealand | Auckland | Unknown city",Rhema - MP3
+https://rhema-radio.streamguys1.com/rhema.mp3
+#EXTINF:-1 tvg-id="d0af46a6-6292-11e9-a622-52543be04c81" tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="New Zealand | Auckland | Unknown city",RNZ Concert AAC (128kbps)
+http://radionz-ice.streamguys.com/Concert_aac128
+#EXTINF:-1 tvg-id="73e4fccd-77cf-11e9-aa30-52543be04c81" tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="New Zealand | Auckland | Unknown city",RNZ Concert MP3
+http://radionz-ice.streamguys.com/concert.mp3
+#EXTINF:-1 tvg-id="2ef52514-f78f-483e-94b6-7b7a11d8808a" tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="New Zealand | Auckland | Unknown city",RNZ National AAC (128kbps)
+http://radionz-ice.streamguys.com/National_aac128
+#EXTINF:-1 tvg-id="960b1670-0601-11e8-ae97-52543be04c81" tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="New Zealand | Auckland | Unknown city",RNZ National MP3
+http://radionz-ice.streamguys.com/national.mp3
+#EXTINF:-1 tvg-id="8a4a8c95-6a4f-11e9-af37-52543be04c81" tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="New Zealand | Auckland | Unknown city",RNZ Pacific AAC (64kbps)
+http://radionz-ice.streamguys.com/international_aac64
+#EXTINF:-1 tvg-id="b4ed66ec-77cf-11e9-aa30-52543be04c81" tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="New Zealand | Auckland | Unknown city",RNZ Pacific MP3
+http://radionz-ice.streamguys.com/international.mp3
+#EXTINF:-1 tvg-id="c6723382-d7b8-45e2-99ad-40a4b2b3a009" tvg-logo="https://yoursanctuary.nz/_ipx/_/images/cover.jpg" group-title="New Zealand | Auckland | Unknown city",Sanctuary - AAC
+https://rhema-radio.streamguys1.com/rhema-sanctuary.aac
+#EXTINF:-1 tvg-id="96222109-0601-11e8-ae97-52543be04c81" tvg-logo="https://yoursanctuary.nz/_ipx/_/images/cover.jpg" group-title="New Zealand | Auckland | Unknown city",Sanctuary - MP3
+https://rhema-radio.streamguys1.com/rhema-sanctuary.mp3
+#EXTINF:-1 tvg-id="b61e2d85-286e-4510-b6af-a7549cfeb13d" tvg-logo="https://sportnation.nz/radio.png" group-title="New Zealand | Auckland | Unknown city",Sport Nation - AAC
+https://sen.streamguys1.com/SENZ-AAC/playlist.m3u8
+#EXTINF:-1 tvg-id="c9374bf5-15bc-4673-851b-69e4952d81a4" tvg-logo="https://www.celsoazevedo.com/files/2026/tbc-radio-auckland.png" group-title="New Zealand | Auckland | Unknown city",TBC Radio (Auckland)
+https://stream.tbc.radio:8000/radio.mp3
+#EXTINF:-1 tvg-id="74ee4b8c-1c55-4a2f-8fa6-2d6136e6fb8f" tvg-logo="https://cdn-profiles.tunein.com/s17930/images/logod.png?t=638017388010000000" group-title="New Zealand | Auckland | Unknown city",The Breeze 93.4
+https://mediaworks.streamguys1.com/breeze-akl-high_icy
+#EXTINF:-1 tvg-id="2fa6da4e-e494-4a5f-a29a-bf94bd77c864" tvg-logo="https://i.postimg.cc/gkQ2VPks/the-hits-c99846c6.png" group-title="New Zealand | Auckland | Unknown city",The Hits
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_71AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9774168307&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9774168307&stationid=6204&terminalId=162&territory=NZ
+#EXTINF:-1 tvg-id="736b55ff-913e-4c7a-8c1b-624f29f942c0" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Auckland | Unknown city",The Hits Auckland
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_12AAC.aac
+#EXTINF:-1 tvg-id="0bf0f31b-dff2-4e42-a18e-f1b44c7c029e" tvg-logo="https://i.postimg.cc/RVdL50ZZ/Tiri-2.jpg" group-title="New Zealand | Auckland | Unknown city",Tiri 2
+https://servidor34-4.brlogic.com:7138/live?source=website
+#EXTINF:-1 tvg-id="48a88c41-f9cb-4a15-b504-97c48af247fc" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2013/09/Up-FM.jpg" group-title="New Zealand | Auckland | Unknown city",UP FM 107.5
+https://stream.upfm.live/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="08b9ad98-6a3c-4bab-bc77-12025ec32391" tvg-logo="https://media.waihekeradio.org.nz/Website/Waiheke-Radio-logo-transparent_sek3qp.png" group-title="New Zealand | Auckland | Unknown city",Waiheke Radio
+https://s47.myradiostream.com:9962/listen
+#EXTINF:-1 tvg-id="9ab63b85-2242-4f44-a7a1-6cc8c7af05ff" tvg-logo="https://media.waihekeradio.org.nz/Website/Waiheke-Radio-logo-transparent_sek3qp.png" group-title="New Zealand | Auckland | Unknown city",Waiheke Radio - 100% Pure Waiheke
+https://s27.myradiostream.com:17343/stream
+#EXTINF:-1 tvg-id="963b06d6-0601-11e8-ae97-52543be04c81" group-title="New Zealand | Auckland | Unknown city",Wandering Sheep Radio - Christian Smooth Jazz
+http://radio.wanderingsheep.tv:8021/christianjazz
+#EXTINF:-1 tvg-id="964193a0-0601-11e8-ae97-52543be04c81" group-title="New Zealand | Auckland | Unknown city",Wandering Sheep Radio - Hope Alive
+http://radio.wanderingsheep.tv:8012/hopealive
+#EXTINF:-1 tvg-id="4d561c49-3b86-4f38-914c-527bcdf9ee7a" tvg-logo="https://static-media.streema.com/media/cache/e5/70/e57010a75d567bdc3e4152a4a5cfa42b.jpg" group-title="New Zealand | Auckland | Unknown city",WCR 87.6 FM
+http://stream2.nrgkits.co.nz:5000/wcrfm
+#EXTINF:-1 tvg-id="0d61ab6a-5d38-4cbb-aa37-efaf7fae9823" tvg-logo="https://i.postimg.cc/VNjvHX2V/West-FM.jpg" group-title="New Zealand | Auckland | Unknown city",West FM Swing Radio
+http://westfm.freeddns.org:8000/westfm
+#EXTINF:-1 tvg-id="6beed16e-b2db-4c47-befd-03788443a8e8" group-title="New Zealand | Auckland | Unknown city",ZFM Global
+http://nebula.shoutca.st:8545/stream/1/
+#EXTINF:-1 tvg-id="cc9c0708-d100-43cc-a76b-e1fef63d2e43" group-title="New Zealand | Auckland | Unknown city",新西兰中文广播电台 FM90.6 Radio Chinese
+https://s26.myradiostream.com:20274/listen.mp3
+#EXTINF:-1 tvg-id="202d25e7-1c11-4598-9585-c13e75165e5b" tvg-logo="https://public-rf-upload.minhawebradio.net/247629/logo/9c88caf1c58bcb1ec3598e400cb23e47.jpg" group-title="New Zealand | Auckland | Unsworth Heights",Auckland 80's
+https://servidor34.brlogic.com:7138/live
+#EXTINF:-1 tvg-id="8fb48975-d64f-4d36-b2b8-d27b877cb317" tvg-logo="https://gaiafm.stationplaylist.com/logo.gif" group-title="New Zealand | Bay of Plenty | Judea",Gaia FM (New Zealand)
+https://s2.stationplaylist.com:9000/gaiafm.aac
+#EXTINF:-1 tvg-id="37c0ef87-6e7f-4a80-89e4-51822225a746" tvg-logo="https://s3-ap-southeast-2.amazonaws.com/the-radio-bureau/assets/more-fm-icon.png" group-title="New Zealand | Bay of Plenty | Tauranga",More FM - Bay of Plenty
+https://mediaworks.streamguys1.com/more-tga-high_icy
+#EXTINF:-1 tvg-id="b137875b-c271-4d5d-b235-4759a750f7ec" group-title="New Zealand | Bay of Plenty | Unknown city",Galaxy 107 FM (Kawerau)
+https://s39.myradiostream.com:14858/;listen.mp3
+#EXTINF:-1 tvg-id="e67dc890-f08c-4ada-a58b-77ab5e2e83fa" tvg-logo="https://www.celsoazevedo.com/files/2026/moana-radio.png" group-title="New Zealand | Bay of Plenty | Unknown city",Moana Radio
+https://icast1.streamcom.net/Moana
+#EXTINF:-1 tvg-id="b4a4f36c-62b4-4a13-b6b0-c831ece26011" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Bay of Plenty | Unknown city",More FM Rotorua
+https://mediaworks.streamguys1.com/more-rot-high_icy
+#EXTINF:-1 tvg-id="0c347b8b-50ab-404e-9a4a-e485abce717d" tvg-logo="https://www.newstalkzb.co.nz/content/news/images/interface/icons/newstalkzb/apple-touch-icon.png" group-title="New Zealand | Bay of Plenty | Unknown city",Newstalk ZB Tauranga
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_51AAC.aac
+#EXTINF:-1 tvg-id="768ba43e-022a-4e17-96ae-9d6bc4a34262" tvg-logo="https://www.celsoazevedo.com/files/2026/q97-beats.png" group-title="New Zealand | Bay of Plenty | Unknown city",Q97 Beats
+https://stream.aiir.com/eqkfscvlsfotv
+#EXTINF:-1 tvg-id="5bdb3e70-0b4f-45e3-b002-fb3e42ab837b" tvg-logo="https://i.postimg.cc/3JX2jxvZ/Radi-Johan.jpg" group-title="New Zealand | Bay of Plenty | Unknown city",RadiJohan
+http://69.30.214.54:13740/;?type=http&nocache=1708209708?0.5747864581171453
+#EXTINF:-1 tvg-id="270a3bee-247e-4398-b31f-9ce35f71d247" tvg-logo="https://www.sub.fm/wp-content/uploads/2017/07/cropped-black-sub-180x180.png" group-title="New Zealand | Bay of Plenty | Unknown city",Sub FM
+https://fmsub.radioca.st/stream?type=http&nocache=140
+#EXTINF:-1 tvg-id="5abb5a91-7f02-44b7-8486-5c7ab584ff34" tvg-logo="https://www.celsoazevedo.com/files/2026/sun-fm-whakatane.png" group-title="New Zealand | Bay of Plenty | Unknown city",Sun FM 106.5 (Whakatāne)
+https://icast1.streamcom.net/sunfm2.aac
+#EXTINF:-1 tvg-id="a00199c6-b197-4880-9060-4aa3069cffd8" tvg-logo="https://www.celsoazevedo.com/files/2026/te-arawa-fm.png" group-title="New Zealand | Bay of Plenty | Unknown city",Te Arawa FM 88.7
+https://icast1.streamcom.net/TeArawa
+#EXTINF:-1 tvg-id="8a24e3d7-181e-4d16-b2c2-5ec09ae8380c" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Bay of Plenty | Unknown city",The Breeze Rotorua
+https://mediaworks.streamguys1.com/breeze-rot-high_icy
+#EXTINF:-1 tvg-id="3b26eab0-0bcb-4958-b23c-bd6a8bdf5bb1" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Bay of Plenty | Unknown city",The Breeze Tauranga
+https://mediaworks.streamguys1.com/breeze-tga-high_icy
+#EXTINF:-1 tvg-id="ea75b749-3df9-42d6-bc20-0c28b794ea99" tvg-logo="https://www.celsoazevedo.com/files/2026/the-heat-nz.png" group-title="New Zealand | Bay of Plenty | Unknown city",The Heat
+https://icast1.streamcom.net/The_Heat.aac
+#EXTINF:-1 tvg-id="1271a5bc-2ac5-4e35-b37f-342717545391" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Bay of Plenty | Unknown city",The Hits Bay of Plenty
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_52AAC.aac
+#EXTINF:-1 tvg-id="1751bedc-0d2d-4596-b1e1-106e53fa82f9" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Bay of Plenty | Unknown city",The Hits Rotorua
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_75AAC.aac
+#EXTINF:-1 tvg-id="4abeeca0-8730-4846-84bd-508b72b5ddfb" group-title="New Zealand | Bay of Plenty | Unknown city",The Rhythm 89FM
+http://stream.zeno.fm/7v9aaqeqhs8uv
+#EXTINF:-1 tvg-id="ebd140e2-24de-4f03-ac0b-0969f6d1470b" tvg-logo="https://www.celsoazevedo.com/files/2026/tumeke-fm.png" group-title="New Zealand | Bay of Plenty | Unknown city",Tumeke FM 96.9
+https://icast1.streamcom.net/Tumeke
+#EXTINF:-1 tvg-id="bb35748f-3cf8-4916-99a1-fa289b6cc7a9" tvg-logo="https://s3-ap-southeast-2.amazonaws.com/the-radio-bureau/assets/more-fm-icon.png" group-title="New Zealand | Canterbury | Addington",More FM Canterbury
+https://mediaworks.streamguys1.com/more-chc-high_icy
+#EXTINF:-1 tvg-id="ffe72800-6dbb-4db0-bede-a9c3790e0745" tvg-logo="https://mydeejayradio.com/logo-512.png" group-title="New Zealand | Canterbury | Christchurch",My Dee Jay Radio
+https://radio.mydeejayradio.com/listen/my_dee_jay_radio/radio.mp3
+#EXTINF:-1 tvg-id="209eeeef-33b4-4080-b1b0-1a38f7d07fa7" group-title="New Zealand | Canterbury | Christchurch",Power Hit FM 87.8 - Christchurch, NZ
+http://listen.powerhitfm.co.nz:16100/stream
+#EXTINF:-1 tvg-id="9e220835-ca65-4570-94f6-f31f70d6542f" group-title="New Zealand | Canterbury | Unknown city",100,3FM South Canterbury
+http://uk4-vn.mixstream.net:8066/stream/1/
+#EXTINF:-1 tvg-id="49ff01fa-5a99-49c3-b59a-1d7907b05412" tvg-logo="https://www.celsoazevedo.com/files/2026/100-3-fm-south-canterbury.png" group-title="New Zealand | Canterbury | Unknown city",100.3 FM South Canterbury
+https://uk4-vn.mixstream.net/8066/listen.mp3
+#EXTINF:-1 tvg-id="30a4dac6-90e4-4fd5-a422-4fb818779c07" tvg-logo="https://cdn-profiles.tunein.com/s86464/images/logod.jpg?t=152329" group-title="New Zealand | Canterbury | Unknown city",Akaroa World Radio
+https://n07.radiojar.com/k0t12bsns1duv?rj-ttl=5&rj-tok=AAABf7nGP10A7NK4A0_6v63i4w
+#EXTINF:-1 tvg-id="f559ba5e-020c-4389-919f-3f2f79f8b0f4" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/70j1jCRUfurYX5pXlaGoc1/fffb74f2f59a1a4b400e50f06d81d30d/anthemz-workdays-1x1.jpg?fm=webp&w=1536&q=75&f=center&h=1536&fit=fill" group-title="New Zealand | Canterbury | Unknown city",Anthemz
+https://mediaworks.streamguys1.com/anthemz-chc-high_icy
+#EXTINF:-1 tvg-id="c1dc1070-a5e8-4ee0-9d20-881e5b2e468c" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2abb" group-title="New Zealand | Canterbury | Unknown city",Brian FM 105.3 Christchurch
+https://ais-sa1.streamon.fm/7409_128k.aac
+#EXTINF:-1 tvg-id="b44fc033-1692-49ca-9d91-6ccb29069710" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2ac5" group-title="New Zealand | Canterbury | Unknown city",Brian FM 93.9 Timaru
+https://ais-sa1.streamon.fm/7656_128k.aac
+#EXTINF:-1 tvg-id="0f5d4fbd-96e2-4ced-aa18-51593054b08c" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2aba" group-title="New Zealand | Canterbury | Unknown city",Brian FM 99.7 Ashburton
+https://ais-sa1.streamon.fm/7653_128k.aac
+#EXTINF:-1 tvg-id="dfcaad65-a6bb-4f64-b55e-a8150a089ae3" group-title="New Zealand | Canterbury | Unknown city",Choice FM Otematata
+https://stream-15.aiir.com/oa48kzux9mmuv
+#EXTINF:-1 tvg-id="6178568a-4b5c-4680-963f-870ca211e43a" tvg-logo="https://www.facebook.com/favicon.ico" group-title="New Zealand | Canterbury | Unknown city",Dave FM
+http://davefmradio.no-ip.org:8000/stream
+#EXTINF:-1 tvg-id="e0e5b5d3-3852-4225-8048-861218756a06" tvg-logo="https://www.celsoazevedo.com/files/2026/hokonui.png" group-title="New Zealand | Canterbury | Unknown city",Hokonui Mid Canterbury
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_81AAC.aac
+#EXTINF:-1 tvg-id="790d5406-2d5f-4c91-8fd3-21c78558ae7f" tvg-logo="https://www.justfm.co.nz/wp-content/uploads/2025/10/cropped-Just-FM-2.jpg" group-title="New Zealand | Canterbury | Unknown city",Just FM 107.2 (Kaiapoi)
+http://stream.justfm.co.nz:88/broadwave.mp3
+#EXTINF:-1 tvg-id="962ab2c1-16f3-44f2-a6a4-87349c7e34cf" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Canterbury | Unknown city",More FM South Canterbury
+https://mediaworks.streamguys1.com/more-tiu-high_icy
+#EXTINF:-1 tvg-id="2ce0bd70-16d6-4378-85ae-52130d3a0f34" group-title="New Zealand | Canterbury | Unknown city",RDU
+https://rdu985fm-gecko.radioca.st/stream
+#EXTINF:-1 tvg-id="e4f33891-069a-4066-8143-0e34d9387bca" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Canterbury | Unknown city",The Breeze Canterbury
+https://mediaworks.streamguys1.com/breeze-chc-high_icy
+#EXTINF:-1 tvg-id="f1423f61-d0f2-4946-971d-da8ba66c1b5a" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Canterbury | Unknown city",The Breeze Timaru
+https://mediaworks.streamguys1.com/breeze-tiu-high_icy
+#EXTINF:-1 tvg-id="0019a146-ea87-492d-b9cb-e45d3e2f4842" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/1HgaclZFMlNedTLBtOPwVy/7505a1767f76735ee7a5c9a781343dea/1080x1080__1_.png?w=600&fm=jpg&q=85" group-title="New Zealand | Canterbury | Unknown city",The Sauce 96.1 (Christchurch)
+https://mediaworks.streamguys1.com/nzbs1_icy
+#EXTINF:-1 tvg-id="441d7702-b003-4668-ab26-589f3a4c4934" tvg-logo="https://xs80s.com/img/XS80s-PP.png" group-title="New Zealand | Canterbury | Unknown city",XS80s
+http://s1.myradiostream.com:12508/listen.mp3
+#EXTINF:-1 tvg-id="0e4288b8-e6af-407e-ab05-7720f53b1e46" tvg-logo="https://xs80s.com/img/XS80s-PP.png" group-title="New Zealand | Canterbury | Unknown city",XS80s
+https://s1.myradiostream.com:12508/listen.mp3
+#EXTINF:-1 tvg-id="837e3bcc-2445-4a1b-ac5a-b694a4ba7675" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Gisborne | Unknown city",More FM Gisborne
+https://mediaworks.streamguys1.com/more-gis-high_icy
+#EXTINF:-1 tvg-id="8063e501-383f-4996-82d5-1ca4625fa27b" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-ngati-porou.png" group-title="New Zealand | Gisborne | Unknown city",Radio Ngāti Porou
+https://icast1.streamcom.net/NgatiPorou
+#EXTINF:-1 tvg-id="0c3ff4cb-50ba-49fa-90e8-638852a9dbd8" group-title="New Zealand | Gisborne | Unknown city",Switch FM Gisborne
+https://s8.myradiostream.com:56886/listen.m4a
+#EXTINF:-1 tvg-id="e7131e18-420c-4fb6-a56c-36afe763a263" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/74836.v5.png" group-title="New Zealand | Gisborne | Unknown city",Switch FM Gisborne
+http://s8.myradiostream.com:56886/listen.m4a
+#EXTINF:-1 tvg-id="77b51b08-363d-4986-bb62-c929b526f781" tvg-logo="https://www.celsoazevedo.com/files/2026/turanga-fm.jpg" group-title="New Zealand | Gisborne | Unknown city",Tūranga FM
+https://icast1.streamcom.net/Turanga
+#EXTINF:-1 tvg-id="00956d94-5d2b-461a-b007-52b0e73b5c01" tvg-logo="https://www.beachfm.co.nz/favicon.ico" group-title="New Zealand | Greater Wellington | Raumati Beach",BeachFM 106.3
+http://s8.myradiostream.com:58408/
+#EXTINF:-1 tvg-id="05bf4e4e-8755-418a-83fd-ec7a786b1334" group-title="New Zealand | Greater Wellington | Unknown city",Arrow FM 92.7
+https://live.accessmedia.nz/ArrowFM.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="5860ee3f-9736-4353-9fca-dadec2a121f5" tvg-logo="https://www.celsoazevedo.com/files/2026/atiawa-toa-fm.png" group-title="New Zealand | Greater Wellington | Unknown city",Atiawa Toa FM
+https://icast1.streamcom.net/Q_Atiawa_Toa.aac
+#EXTINF:-1 tvg-id="4904ad2c-1b44-475f-96a7-0b3f7e79d123" tvg-logo="https://www.celsoazevedo.com/files/2026/beach-fm-1063.png" group-title="New Zealand | Greater Wellington | Unknown city",Beach FM 106.3 (AAC)
+https://stream.rcs.revma.com/qcsubrqu0mpwv
+#EXTINF:-1 tvg-id="a842b87a-d82c-48b4-8e13-ce69e3147205" group-title="New Zealand | Greater Wellington | Unknown city",Beach FM 106.3 Kapiti Coast
+https://n04-us1.rcs.revma.com/mut029dysrcwv.m4a
+#EXTINF:-1 tvg-id="78099fde-de65-4998-b38a-c3001ad027d6" tvg-logo="https://www.celsoazevedo.com/files/2026/hutt-radio.png" group-title="New Zealand | Greater Wellington | Unknown city",Hutt Radio 88.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_209AAC.aac
+#EXTINF:-1 tvg-id="923172ab-a20d-4612-99f7-7696c07b0017" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Greater Wellington | Unknown city",More FM Wairarapa
+https://mediaworks.streamguys1.com/more-mst-high_icy
+#EXTINF:-1 tvg-id="e01669d8-f1c8-4758-be23-a51a8e4f699c" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Greater Wellington | Unknown city",More FM Wellington
+https://mediaworks.streamguys1.com/more-wtn-high_icy
+#EXTINF:-1 tvg-id="4cdfc847-8d43-4a80-8e62-16f00148d072" group-title="New Zealand | Greater Wellington | Unknown city",Mushroom FM
+http://listen.mushroomfm.com/live-plain
+#EXTINF:-1 tvg-id="39fa3b06-2fc2-4b57-a64b-c5b9afa3099a" tvg-logo="https://www.newstalkzb.co.nz/content/news/images/interface/icons/newstalkzb/apple-touch-icon.png" group-title="New Zealand | Greater Wellington | Unknown city",Newstalk ZB Wellington
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_31AAC.aac
+#EXTINF:-1 tvg-id="aac62510-997b-4565-b22f-85d637564a68" tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.radio.net%2Fimages%2Fbroadcasts%2Fe3%2F9b%2F126709%2F1%2Fc300.png&f=1&nofb=1" group-title="New Zealand | Greater Wellington | Unknown city",Paekakariki 88.2FM
+https://icecast.groundtruth.co.nz/paekakfm.aac
+#EXTINF:-1 tvg-id="5f98d68a-be85-4e00-aad8-5d8cb66d75fc" tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="New Zealand | Greater Wellington | Unknown city",RNZ Parliament MP3 (Sanctuary outside Parliament hours)
+http://radionz-ice.streamguys.com/parliament.mp3
+#EXTINF:-1 tvg-id="abb8e278-6adb-49e5-bb93-bb19468a47d4" tvg-logo="https://www.celsoazevedo.com/files/2026/te-upoko-o-te-ika.png" group-title="New Zealand | Greater Wellington | Unknown city",Te Upoko o Te Ika
+https://icast1.streamcom.net/TeUpoko
+#EXTINF:-1 tvg-id="b3f7efe0-6830-4a77-81ff-f41f621898f1" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Greater Wellington | Unknown city",The Breeze Wairarapa
+https://mediaworks.streamguys1.com/breeze-mst-high_icy
+#EXTINF:-1 tvg-id="59d3d762-77b1-434c-acdf-3dff88927d20" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Greater Wellington | Unknown city",The Breeze Wellington
+https://mediaworks.streamguys1.com/breeze-wtn-high_icy
+#EXTINF:-1 tvg-id="6e96419f-0d2a-481c-a918-0b67644a71db" tvg-logo="https://nz.radio.net/300/884thecheese.png?version=d3bd97b7c4aadd62cf9c17dfe894f8f9" group-title="New Zealand | Greater Wellington | Unknown city",The Cheese
+https://station.thecheese.co.nz/listen/the_cheese/128.mp3
+#EXTINF:-1 tvg-id="6ae715b5-a29d-4efb-85e4-af9ffe2c22e0" tvg-logo="https://www.celsoazevedo.com/files/2026/the-cheese-nz.png" group-title="New Zealand | Greater Wellington | Unknown city",The Cheese (AAC 192)
+https://station.thecheese.co.nz/listen/the_cheese/aac
+#EXTINF:-1 tvg-id="e5297c4d-6ec7-44f1-ae78-ee2a73e455fd" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Greater Wellington | Unknown city",The Hits Wellington
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_32AAC.aac
+#EXTINF:-1 tvg-id="b7ba83ed-44d3-4eaa-86b1-a326bec9b338" group-title="New Zealand | Greater Wellington | Unknown city",Wellington Access Radio
+https://live.accessmedia.nz/Wellington.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="70c841e4-6c60-457b-a24f-dc798ab2ac6b" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4OWQeNGlHGcbThJ9ILAwXB/a678b5b564a65cce20096756bde771f7/WellingtonAccessRadio-Station-SuiteStation-WithLogo-1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Greater Wellington | Unknown city",Wellington Access Radio (AAC)
+https://live.accessmedia.nz/Wellington.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="18efd9d8-6f3a-4e02-bad4-8a200cc83a3c" group-title="New Zealand | Greater Wellington | Unknown city",World FM (Tawa)
+https://worldfm.nz:8884/worldfmstereo.mp3
+#EXTINF:-1 tvg-id="adb2d678-5e99-4d24-b789-fb4836895887" group-title="New Zealand | Greater Wellington | Unknown city",World FM Tawa 88.2
+http://www.worldfm.co.nz:8882/worldfm.aac
+#EXTINF:-1 tvg-id="0cb5cd0c-acdd-41c6-988e-8367d7176dca" tvg-logo="https://cdn3.firecrestsystems.com/FC_Coast/Images/coastlogo.png" group-title="New Zealand | Greater Wellington | Waikanae",Coast Access Radio MP3
+https://live.accessmedia.nz/Coast.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="ecd25517-406f-4a06-baee-3d332b0e57bb" group-title="New Zealand | Greater Wellington | Wellington Central",George Fm Club Classics
+https://mediaworks.streamguys1.com/george_net/playlist.m3u8
+#EXTINF:-1 tvg-id="41d382eb-a54f-4685-81fb-408ed235eec0" tvg-logo="https://www.celsoazevedo.com/files/2026/central-fm-nz.png" group-title="New Zealand | Hawke's Bay | Unknown city",Central FM (New Zealand)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_210AAC.aac
+#EXTINF:-1 tvg-id="b35e26d9-1962-4dd5-9c5c-e931eceff1c4" tvg-logo="https://cdn3.firecrestsystems.com/FC_Kidnappers/Images/RadioHawkesBay-Logo-NB.png" group-title="New Zealand | Hawke's Bay | Unknown city",Radio Hawkes Bay
+https://live.accessmedia.nz/Kidnappers.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="df044319-da83-48fa-b09d-1ef15464fb10" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-kahungunu.jpg" group-title="New Zealand | Hawke's Bay | Unknown city",Radio Kahungunu
+https://icast1.streamcom.net/Kahungunu
+#EXTINF:-1 tvg-id="3c5bb36b-dc71-4fc1-b1d7-77fd78281499" group-title="New Zealand | Hawke's Bay | Unknown city",Radio Kidnappers
+https://live.accessmedia.nz/Kidnappers.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="b46e530f-2068-46b6-92ab-ce32897ad0d3" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Hawke's Bay | Unknown city",The Hits Hawke's Bay
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_71AAC.aac
+#EXTINF:-1 tvg-id="73a6f6f6-871e-4d27-97ec-92ec2793f093" group-title="New Zealand | Manawatu-Wanganui | Bulls",The Platform Kiwi
+https://streaming.shoutcast.com/the-platformlive
+#EXTINF:-1 tvg-id="af6c48a0-3051-401c-97da-f84b4171c7d6" group-title="New Zealand | Manawatū-Whanganui | Palmerston North",2XS FM Palmerston North
+http://125.236.204.178:8001/listen.mp3
+#EXTINF:-1 tvg-id="47922634-e328-4eac-8078-174c379d9b85" tvg-logo="https://www.celsoazevedo.com/files/2026/awa-fm.png" group-title="New Zealand | Manawatū-Whanganui | Unknown city",Awa FM
+https://icast1.streamcom.net/Awa
+#EXTINF:-1 tvg-id="551f1c36-9ca7-45cb-98b3-c5fd0abba85c" tvg-logo="https://cdn-profiles.tunein.com/s206528/images/logod.png?t=638120163900000000" group-title="New Zealand | Manawatū-Whanganui | Unknown city",Gone Country
+https://usa10.fastcast4u.com:6010/;?type=http&nocache=1676417570
+#EXTINF:-1 tvg-id="4cc4f539-b9f8-4f34-b25d-c3c18d7a79c0" tvg-logo="https://www.celsoazevedo.com/files/2026/kia-ora-fm.png" group-title="New Zealand | Manawatū-Whanganui | Unknown city",Kia Ora FM 89.8
+https://icast1.streamcom.net/KiaOra
+#EXTINF:-1 tvg-id="ab66f865-20ac-425b-bff9-43ae4b395d5b" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Manawatū-Whanganui | Unknown city",More FM Manawatū
+https://mediaworks.streamguys1.com/more-pmr-high_icy
+#EXTINF:-1 tvg-id="0d8da890-b6dd-4c28-acf6-a862b0902bba" group-title="New Zealand | Manawatū-Whanganui | Unknown city",MPR Manawatu People's Radio
+https://live.accessmedia.nz/MPR.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="2e279aac-c629-434d-8422-2370547e381e" tvg-logo="https://www.celsoazevedo.com/files/2026/peak-fm-ruapehu.png" group-title="New Zealand | Manawatū-Whanganui | Unknown city",Peak FM Ruapehu
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_247AAC.aac
+#EXTINF:-1 tvg-id="bd602340-5019-475e-b931-8619c1f2b615" tvg-logo="https://www.celsoazevedo.com/files/2026/radio-control.jpg" group-title="New Zealand | Manawatū-Whanganui | Unknown city",Radio Control 99.4
+https://michae14-gecko.radioca.st/stream
+#EXTINF:-1 tvg-id="841ca1e1-7e57-45e2-a783-8db17e43c3b2" tvg-logo="https://www.celsoazevedo.com/files/2026/te-patu-manawa.jpg" group-title="New Zealand | Manawatū-Whanganui | Unknown city",Te Patu Manawa 107.5
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_214AAC.aac
+#EXTINF:-1 tvg-id="a07f26b5-03bd-40c2-9c6b-7bee966d27cf" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Manawatū-Whanganui | Unknown city",The Breeze Manawatū
+https://mediaworks.streamguys1.com/breeze-pmr-high_icy
+#EXTINF:-1 tvg-id="59f3ffd6-0a1d-4ee5-ae9c-3cfc5c47862b" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Manawatū-Whanganui | Unknown city",The Hits Manawatū
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_72AAC.aac
+#EXTINF:-1 tvg-id="8382df2b-8317-4ad1-b0b9-f1241e3fec88" tvg-logo="https://truelightfm.co.nz/images/TLFM-Logo.png" group-title="New Zealand | Manawatū-Whanganui | Unknown city",True Light FM (MP3)
+https://stream.truelightfm.co.nz/mp3
+#EXTINF:-1 tvg-id="1adf99ff-0e13-4277-995c-4911e73eb50f" group-title="New Zealand | Manawatū-Whanganui | Whanganui",Brian FM 91.2 Wanganui NZ
+https://ais-sa1.streamon.fm/7100_128k.aac
+#EXTINF:-1 tvg-id="78e776ea-cbfd-420c-8333-00dd847607fb" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2abc" group-title="New Zealand | Marlborough | Unknown city",Brian FM 100.9 Marlborough
+https://ais-sa1.streamon.fm/7103_128k.aac
+#EXTINF:-1 tvg-id="9319c0fb-c47a-45ae-9a32-57cbf099f7f7" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Marlborough | Unknown city",More FM Marlborough
+https://mediaworks.streamguys1.com/more-blm-high_icy
+#EXTINF:-1 tvg-id="d714b8c3-9a52-4e17-aa62-a971f17f9462" tvg-logo="https://s3.amazonaws.com/streaming-player-assets/BrianFMNel/custom/images/brianfmnel-logo-20190225094751.png" group-title="New Zealand | Nelson | Enner Glynn",Brian FM 105.6 Nelson NZ
+https://ais-sa1.streamon.fm/7358_128k.aac/playlist.m3u8
+#EXTINF:-1 tvg-id="0c144adf-06dd-481e-b425-be47c76cc0be" tvg-logo="https://s3-ap-southeast-2.amazonaws.com/the-radio-bureau/assets/more-fm-icon.png" group-title="New Zealand | Nelson | Nelson",More FM - Nelson
+https://mediaworks.streamguys1.com/more-nsn-high_icy
+#EXTINF:-1 tvg-id="94849e09-82db-4d33-b8ec-a041e8be516f" group-title="New Zealand | Nelson | Stoke",Brian FM 105.6 Nelson NZ
+https://ais-sa1.streamon.fm/7358_128k.aac/playlist.m3u8?
+#EXTINF:-1 tvg-id="7dc366d8-4a6f-4822-9ee7-0d32436b1082" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Nelson | Unknown city",The Breeze Nelson
+https://mediaworks.streamguys1.com/breeze-nsn-high_icy
+#EXTINF:-1 tvg-id="b05581d7-55c8-44d4-ac1c-eba6d34abb61" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Nelson | Unknown city",The Hits Nelson
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_73AAC.aac
+#EXTINF:-1 tvg-id="5c7eccdb-3b30-46a2-9810-e5d7a54e6378" tvg-logo="https://www.headsfm.co.nz/wp-content/uploads/2017/06/heads_logo_1064.png" group-title="New Zealand | Northland | Unknown city",Heads FM Mangawhai 106.4
+https://headsfm.radioca.st/stream
+#EXTINF:-1 tvg-id="2041b479-f848-41e7-9f68-c2b61a528b6e" group-title="New Zealand | Northland | Unknown city",Magic Music FM (Whangārei)
+https://live.magicmusicfm.co.nz/;
+#EXTINF:-1 tvg-id="2a856cf0-c19b-4b7c-8aba-90cbbfe2d477" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Northland | Unknown city",More FM Northland
+https://mediaworks.streamguys1.com/more-whg-high_icy
+#EXTINF:-1 tvg-id="9a94b4e6-70c9-4750-9bcb-4640cbf3914c" tvg-logo="https://static.wixstatic.com/media/8004fd_2ac96c248c054e52a134b6e127347116~mv2.png" group-title="New Zealand | Northland | Unknown city",Ngāti Hine FM
+https://icast1.streamcom.net/NgatiHine
+#EXTINF:-1 tvg-id="34b19004-b9c6-4204-a8b3-ef61a38077af" tvg-logo="https://i.postimg.cc/C1wKgw1w/Smooth.jpg" group-title="New Zealand | Northland | Unknown city",Smooth 105.6FM
+https://servidor26.brlogic.com:7110/live
+#EXTINF:-1 tvg-id="5294c704-97f3-44e8-b170-824e7c4394f8" group-title="New Zealand | Northland | Unknown city",Te Hiku Radio (AAC)
+https://icast1.streamcom.net/B_Te_Hiku_O_Te_Ika.aac
+#EXTINF:-1 tvg-id="0aac313f-0d0e-416b-b23b-201bac63ad08" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Northland | Unknown city",The Hits Northland
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_74AAC.aac
+#EXTINF:-1 tvg-id="ff28755c-b8d2-49d2-aaad-760c9f867a2a" tvg-logo="https://www.celsoazevedo.com/files/2026/the-wireless-904.jpg" group-title="New Zealand | Northland | Unknown city",The Wireless 90.4FM (Mangawhai)
+https://thewireless.radioca.st/stream
+#EXTINF:-1 tvg-id="8379b0ee-0a14-437d-adfa-e43d5f501113" group-title="New Zealand | Northland | Unknown city",TLC Radio Northland
+http://203.118.136.79:88/broadwave.mp3
+#EXTINF:-1 tvg-id="68e137ca-07f4-45ab-bb1a-cfa5ca388d36" tvg-logo="https://www.celsoazevedo.com/files/2026/whananaki-fm.png" group-title="New Zealand | Northland | Unknown city",Whananaki FM 88.2
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_245AAC.aac
+#EXTINF:-1 tvg-id="a655afd8-6a7e-4e57-8563-630af9c64541" tvg-logo="https://rockitfm.co.nz/wp-content/uploads/2024/11/cropped-1c850928-28d7-4fe3-acf3-023be50163c2-1.jpg" group-title="New Zealand | Otago | Sawyers Bay",Rock It FM Porrt Calmers
+https://listen.streamaudio.co/proxy/rockitfm/stream
+#EXTINF:-1 tvg-id="8f9080cd-a56a-4bf8-8102-4e7929148cb8" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2ac0" group-title="New Zealand | Otago | Unknown city",Brian FM 105.8 Otago
+https://ais-sa1.streamon.fm/7928_128k.aac
+#EXTINF:-1 tvg-id="0221fd62-da64-4b80-ae72-b19345a6745c" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2abf" group-title="New Zealand | Otago | Unknown city",Brian FM 88.8 Oamaru
+https://ais-sa1.streamon.fm/7654_128k.aac
+#EXTINF:-1 tvg-id="3cdedf9c-733b-4ec2-9dc4-c6be654762bf" group-title="New Zealand | Otago | Unknown city",Brian FM 91.4 Wanaka
+https://ais-sa1.streamon.fm/7657_128k.aac?playerid=esPlayer&cb=481952.m4ahttps://brianfm.com
+#EXTINF:-1 tvg-id="8f7a8b56-22ab-44ad-a409-59a0af697049" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2ac1" group-title="New Zealand | Otago | Unknown city",Brian FM 96.0 Queenstown
+https://ais-sa1.streamon.fm/7655_128k.aac
+#EXTINF:-1 tvg-id="178837fa-8850-434e-9c25-065c9450ec50" group-title="New Zealand | Otago | Unknown city",Burn 729
+https://23093.live.streamtheworld.com/NZME_226AAC/HLS/playlist.m3u8
+#EXTINF:-1 tvg-id="e5c509ad-aa7e-4910-8dc3-05f26d75081e" group-title="New Zealand | Otago | Unknown city",Drop FM
+https://s2.radio.co/s7649837db/listen
+#EXTINF:-1 tvg-id="5705e8c2-6208-41c9-8ad1-3fb780405548" tvg-logo="https://i.postimg.cc/pLDxX33r/Kiwi-Folk.jpg" group-title="New Zealand | Otago | Unknown city",Kiwi Folk Radio
+https://streamer.radio.co/sde527a41e/listen
+#EXTINF:-1 tvg-id="382c9ff1-e0ad-402e-b3dd-298fb0132ea2" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Otago | Unknown city",More FM Dunedin
+https://mediaworks.streamguys1.com/more-dun-high_icy
+#EXTINF:-1 tvg-id="4075448b-be1c-4064-80a7-4205fffba1af" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Otago | Unknown city",More FM Queenstown
+https://mediaworks.streamguys1.com/more-qtn-high_icy
+#EXTINF:-1 tvg-id="120fae4d-9918-48c4-a537-05e0b0dc9b12" tvg-logo="https://www.newstalkzb.co.nz/content/news/images/interface/icons/newstalkzb/apple-touch-icon.png" group-title="New Zealand | Otago | Unknown city",Newstalk ZB Dunedin
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_61AAC.aac
+#EXTINF:-1 tvg-id="ff3a3778-cd32-46cc-8461-193d2d56b766" tvg-logo="https://liveonlineradio.net/wp-content/uploads/2017/05/Otago-Access-Radio-220x108.jpg" group-title="New Zealand | Otago | Unknown city",OAR 105.4FM Dunedin
+https://live.accessmedia.nz/Otago.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="c7e32893-dc87-48df-8b0d-04c1fb721a16" group-title="New Zealand | Otago | Unknown city",Puketapu Radio
+https://a.tunzilla.com/http://usa3.fastcast4u.com:1892/;
+#EXTINF:-1 tvg-id="4ee4247e-ab15-4521-b837-8375d74816e3" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/F1JRYI2mAN8D67uJxchcj/78edd8c72d4360d0a03e07a12f4c6a10/Radio-Dunedin-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Otago | Unknown city",Radio Dunedin
+https://mediaworks.streamguys1.com/radio-dunedin_icy
+#EXTINF:-1 tvg-id="7ec7a4c5-29d0-4c37-9e81-eb1d159092e7" group-title="New Zealand | Otago | Unknown city",Radio Wanaka
+https://27273.live.streamtheworld.com/NZME_83AAC/HLS/playlist.m3u8
+#EXTINF:-1 tvg-id="83f06d97-7528-43ba-a992-170a1401b863" group-title="New Zealand | Otago | Unknown city",Real Radio Oamaru
+https://stream4.themediasite.co.uk:8016/stream
+#EXTINF:-1 tvg-id="111bfea4-f0f6-4907-8b80-2db48e5d57f6" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Otago | Unknown city",The Breeze Dunedin
+https://mediaworks.streamguys1.com/breeze-dun-high_icy
+#EXTINF:-1 tvg-id="9c0a69e6-c2be-47b8-bd25-818b6227f49b" group-title="New Zealand | Otago | Unknown city",The Hawk NZ
+https://cast5.asurahosting.com/proxy/thehawkf/stream
+#EXTINF:-1 tvg-id="665d2ce2-c42c-4dcd-905d-e3e98bfe9c4a" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Otago | Unknown city",The Hits Dunedin
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_62AAC.aac
+#EXTINF:-1 tvg-id="9565e285-4fc3-4271-a3b1-53eaa20b5891" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Otago | Unknown city",The Hits Southern Lakes
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_76AAC.aac
+#EXTINF:-1 tvg-id="a9539209-8062-48f9-ac2f-2531add023cb" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2ac2" group-title="New Zealand | Southland | Unknown city",Brian FM 104.0 Southland
+https://ais-sa1.streamon.fm/7756_128k.aac
+#EXTINF:-1 tvg-id="440973ef-aa99-4946-9083-08bce4bd73b5" tvg-logo="https://www.facebook.com/favicon.ico" group-title="New Zealand | Southland | Unknown city",Country Radio Invercargilll
+http://countryradio2.no-ip.org:8000/;
+#EXTINF:-1 tvg-id="2d7ced47-5cd6-47fd-b448-4859b8492cbd" tvg-logo="https://www.celsoazevedo.com/files/2026/hokonui.png" group-title="New Zealand | Southland | Unknown city",Hokonui Southland
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_82AAC.aac
+#EXTINF:-1 tvg-id="1b9c301e-826c-4ae4-9ecd-e22747b864b4" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Southland | Unknown city",More FM Southland
+https://mediaworks.streamguys1.com/more-ivc-high_icy
+#EXTINF:-1 tvg-id="6d1d0246-6c5e-4f00-ae57-3f483bd82e98" group-title="New Zealand | Southland | Unknown city",Radio Southland
+https://live.accessmedia.nz/Southland.stream/chunklist_w1501837953.m3u8
+#EXTINF:-1 tvg-id="92fc1ccc-d6ac-4c0b-812b-deb3cbe5076d" group-title="New Zealand | Southland | Unknown city",Radio Southland 96.4
+https://live.accessmedia.nz/Southland.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="97ef41c7-f8dd-42b4-bdab-481326964ec2" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Southland | Unknown city",The Hits Southland
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_77AAC.aac
+#EXTINF:-1 tvg-id="b3b1d2d4-0245-43c9-9fa5-e3c2cab9e4cb" tvg-logo="https://brianfm.com/wp-content/uploads/brian-fm-logo.png" group-title="New Zealand | Taranaki | New Plymouth",Brian FM 105.2 Taranaki
+http://ais-sa1.streamon.fm/7759_128k.aac
+#EXTINF:-1 tvg-id="bfb9a5f6-0d68-4895-a8ff-eb397e42f493" tvg-logo="https://cdn.prod.website-files.com/6600ba7b2bf4dc146691b611/679a92e0f7ea62c1e78e5d3a_favicon-32x32.png" group-title="New Zealand | Taranaki | Unknown city",Access Radio Taranaki 104.4FM
+https://live.accessmedia.nz/Taranaki.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="7db8abc0-ca56-4a22-a807-a2c22991013d" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Taranaki | Unknown city",More FM Taranaki
+https://mediaworks.streamguys1.com/more-npl-high_icy
+#EXTINF:-1 tvg-id="2eeef74a-0fc6-412d-a8c1-4e0386d94070" group-title="New Zealand | Taranaki | Unknown city",One Christian Radio
+https://radio.wanderingsheep.net:33001/onechristianradio
+#EXTINF:-1 tvg-id="bd4c9df4-1438-472f-a699-6364f6f60f8d" tvg-logo="https://www.celsoazevedo.com/files/2026/te-korimako-o-taranaki.png" group-title="New Zealand | Taranaki | Unknown city",Te Korimako o Taranaki
+https://icast1.streamcom.net/Korimako
+#EXTINF:-1 tvg-id="810533d0-11ca-4615-a129-3d07adda0af6" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Taranaki | Unknown city",The Hits Taranaki
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_78AAC.aac
+#EXTINF:-1 tvg-id="c4afe142-04d0-4482-847c-c59aceba9e75" group-title="New Zealand | Taranaki | Unknown city",The Machine FM 87.6 (New Plymouth)
+https://stream.themachine.co.nz:8443/default
+#EXTINF:-1 tvg-id="961280ef-0601-11e8-ae97-52543be04c81" group-title="New Zealand | Taranaki | Unknown city",The Most Fm
+http://gordon.mostfm.com:8000/high
+#EXTINF:-1 tvg-id="4c4d2d7b-cab3-4003-bd39-a6225252b055" group-title="New Zealand | Taranaki | Unknown city",The Most FM 104.4
+http://gordon.mostfm.com:8000/high
+#EXTINF:-1 tvg-id="f1044606-4489-48c8-835f-1a186ef43e82" group-title="New Zealand | Taranaki Region | New Plymouth",Cruize.fm
+http://cruizefm.out.airtime.pro:8000/cruizefm_b
+#EXTINF:-1 tvg-id="a5cafde1-44e4-438e-ba98-e224acd75fb7" tvg-logo="https://www.freshfm.net/favicon.ico" group-title="New Zealand | Tasman | Unknown city",FreshFM
+https://live.accessmedia.nz/Fresh.stream_aac/chunklist_w1462567576.m3u8
+#EXTINF:-1 tvg-id="26153ad5-d5ee-4224-a66f-0dde8fd36728" group-title="New Zealand | Unknown region | Unknown city",3ZE
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_42AAC.aac
+#EXTINF:-1 tvg-id="c93a5edc-9952-45af-bbd9-6540853bbf41" tvg-logo="https://s3-ap-southeast-2.amazonaws.com/the-radio-bureau/assets/logos/OamaruFM_2021-03-22-203549.jpg" group-title="New Zealand | Unknown region | Unknown city",91.2 Oamaru FM
+https://usa1-vn.mixstream.net/8096/listen.mp3
+#EXTINF:-1 tvg-id="d9f8700c-33b8-487d-a931-38b24a5cae5f" tvg-logo="https://www.celsoazevedo.com/files/2026/absolute-live-fm.png" group-title="New Zealand | Unknown region | Unknown city",Absolute Live FM
+https://stream.nexstream.nz/cp5ub552j0jhz/hls.m3u8
+#EXTINF:-1 tvg-id="7cf44aa3-8ab6-4b91-b80a-e3321118e2bd" tvg-logo="https://i.iheart.com/v3/re/assets.streams/673e67a6187fe084a5d16020" group-title="New Zealand | Unknown region | Unknown city",Alternative Commentary Collective
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_111AAC.aac
+#EXTINF:-1 tvg-id="7dbe287d-b2d9-4fd1-b5e1-34f049b90ebe" group-title="New Zealand | Unknown region | Unknown city",Arrow FM
+https://live.accessmedia.nz/ArrowFM.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="98d8ab1e-729a-42ea-b397-4505b159a69c" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/602/bandwagon-radio.8250a334.jpg" group-title="New Zealand | Unknown region | Unknown city",Bandwagon Radio
+https://streaming.radio.co/scfae3b30e/listen
+#EXTINF:-1 tvg-id="1e3bed93-a6a3-454d-b8ab-fead7d526812" tvg-logo="https://static.wixstatic.com/media/2997c4_b380cf8662944f00b372e715be70b53a~mv2.png/v1/fill/w_745,h_238,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Bayrock%20Main%20Logo.png" group-title="New Zealand | Unknown region | Unknown city",BayRock
+https://stream-15.aiir.com/okom9fklptitv
+#EXTINF:-1 tvg-id="b9d42ae3-7b57-4e5e-a037-e3ead4f4018b" tvg-logo="https://www.beagleradio.co.nz/wp-content/uploads/2025/02/beagle-dog-logo-100.png" group-title="New Zealand | Unknown region | Unknown city",Beagle Radio
+https://stream.beagleradio.co.nz/stream
+#EXTINF:-1 tvg-id="df08ebf9-5759-4fa6-8aef-716dd4367e86" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/1PNz0CB6177Psgw3rHHHP7/ad345b04a5bbc769c3337bb360d85d15/BRZ-Classic-1080x1080.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Breeze Classic
+https://mediaworks.streamguys1.com/breeze_classic_net_icy
+#EXTINF:-1 tvg-id="5b6d4b02-5048-4402-8eeb-07f857e35f9e" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/5V79s4M0VpebIReSsVXg7o/b0a8f393f64356fc492773a034e0ee59/breeze_relax_sqaure__1_.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Breeze Relax
+https://playerservices.streamtheworld.com/api/livestream-redirect/BREEZE_RELAX_S01.aac
+#EXTINF:-1 tvg-id="c0ca5aea-fab6-497e-83cc-5eb3d64d4fc7" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/59HtdYcg5qax6RQEIdiUvc/f2f0267117002209c7bdfe69e52b0216/breeze_sleep_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Breeze Sleep
+https://playerservices.streamtheworld.com/api/livestream-redirect/BREEZESLEEP_S01AAC.aac
+#EXTINF:-1 tvg-id="bee54b49-73b7-470f-afe5-22403d124871" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/MTzCcE2Wp8BuTax9f5Ix6/2c12cfafa6f50b3d7e2ee1689dbc46f7/totally_80s_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Breeze Totally 80s
+https://playerservices.streamtheworld.com/api/livestream-redirect/BREEZE80S_S01.aac
+#EXTINF:-1 tvg-id="569ce1ba-8304-49b3-9842-18332d36780f" group-title="New Zealand | Unknown region | Unknown city",Cave FM Southland
+https://stream.velocitynet.co.nz:8000/stream
+#EXTINF:-1 tvg-id="4bb92563-a274-4dcb-8733-c1c47a54e6a2" tvg-logo="https://www.celsoazevedo.com/files/2026/classic-gold-nz.jpg" group-title="New Zealand | Unknown region | Unknown city",Classic Gold Radio (New Zealand)
+https://hls.webpage.nz/classicgold/stream.m3u8
+#EXTINF:-1 tvg-id="627796d0-bf7f-11e9-8502-52543be04c81" group-title="New Zealand | Unknown region | Unknown city",Classic1027
+http://edge.iono.fm/xice/49_high.aac
+#EXTINF:-1 tvg-id="96227653-0601-11e8-ae97-52543be04c81" group-title="New Zealand | Unknown region | Unknown city",Coast
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_07AAC.m3u8
+#EXTINF:-1 tvg-id="de11ceb8-6ef9-11ea-b1cf-52543be04c81" group-title="New Zealand | Unknown region | Unknown city",Coast Access Radio
+https://live.accessmedia.nz/Coast.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="5f0ea206-2389-4559-b369-111bcda464f4" tvg-logo="https://www.celsoazevedo.com/files/2026/coast-feel-good-500.jpg" group-title="New Zealand | Unknown region | Unknown city",Coast Feel Good 500
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_115AAC.aac
+#EXTINF:-1 tvg-id="6b4459eb-a696-45d9-a044-0655190d4adc" group-title="New Zealand | Unknown region | Unknown city",Compass FM
+http://stream.compassfm.org.nz:8000/Compass_FM_104.9
+#EXTINF:-1 tvg-id="d74e946d-d7da-4a3a-b86a-1d96f80d8209" group-title="New Zealand | Unknown region | Unknown city",Cruize.fm
+https://cruizefm.out.airtime.pro:8000/cruizefm_b
+#EXTINF:-1 tvg-id="4889d4ef-a405-11e8-abb8-52543be04c81" tvg-logo="https://cdn-profiles.tunein.com/s302357/images/logoq.png" group-title="New Zealand | Unknown region | Unknown city",Easy 80s
+http://procyon.shoutca.st:8032/;
+#EXTINF:-1 tvg-id="1f2d1257-f626-4dce-8048-14ba22d6587a" group-title="New Zealand | Unknown region | Unknown city",ER HEART
+https://streaming.exclusive.radio/er/heart/icecast.audio
+#EXTINF:-1 tvg-id="17511172-b58d-49dc-b1fb-2b510d76d9bf" tvg-logo="https://eil.net/eiLimages/favicon.ico" group-title="New Zealand | Unknown region | Unknown city",ER THE WHO
+https://streaming.exclusive.radio/er/thewho/icecast.audio
+#EXTINF:-1 tvg-id="964c54ec-0601-11e8-ae97-52543be04c81" group-title="New Zealand | Unknown region | Unknown city",Gaia FM New Zealand
+http://s2.stationplaylist.com:9000/gaiafm.aac
+#EXTINF:-1 tvg-id="963533f2-0601-11e8-ae97-52543be04c81" group-title="New Zealand | Unknown region | Unknown city",Galaxy 107 FM Kawerau
+http://s39.myradiostream.com:14858/;listen.mp3
+#EXTINF:-1 tvg-id="4d1ade94-77b2-40f3-8667-63b97af47aec" group-title="New Zealand | Unknown region | Unknown city",George FM
+https://digitalstreams.mediaworks.nz/george_net/playlist.m3u8
+#EXTINF:-1 tvg-id="b836f4e5-19c2-454f-ad63-67da218e8358" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6fBl7Yr0fvCSKEDkPOFJT7/346791405202f33f8316c8d0001f9659/chillsville_boby_armor_sqaure.png?fm=png&w=200&q=95&f=center" group-title="New Zealand | Unknown region | Unknown city",George FM - Chillsville
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHILLSVILLE_S01.aac
+#EXTINF:-1 tvg-id="acd1ebf1-84e3-4983-bf6a-329af607cfeb" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/1hs2ejFCmf8irHi0j8KmZn/1c10053daace384f82288a7b85c22095/Club_Classics_1080x1080.png?fm=png&w=200&q=95&f=center" group-title="New Zealand | Unknown region | Unknown city",George FM - Club Classics
+https://playerservices.streamtheworld.com/api/livestream-redirect/GEORGEFM_CC_S01.aac
+#EXTINF:-1 tvg-id="d831d32a-365a-465e-aec2-82c83cd04abb" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/308P6uWsXoijQkQbMBTsGV/8a6cca4fc65e97c504a99a8ec44536bb/GRG_RVA_CocktailHour_600x600_1_.png?fm=png&w=200&q=95&f=center" group-title="New Zealand | Unknown region | Unknown city",George FM - Cocktail Hour
+https://playerservices.streamtheworld.com/api/livestream-redirect/COCKTAILHOUR_S01AAC.aac
+#EXTINF:-1 tvg-id="27d7c6f3-d1dd-4cab-b4c7-ca9ffdd21434" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/2CBBxwPWsAwKU0bjzHM8y1/76fd3e4bab34449b2dff2d2adc719e1d/GRG_George_FM_DnB_Hundy_600x600px.png?fm=png&w=200&q=95&f=center" group-title="New Zealand | Unknown region | Unknown city",George FM - DnB
+https://playerservices.streamtheworld.com/api/livestream-redirect/GEORGE_DNB_S01.aac
+#EXTINF:-1 tvg-id="0e9bb734-b0da-427e-900f-bdf87bce0650" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6kYCr49AIFrqBnXRbmHo5M/d8f64b4efeb114d188ce0599d44257c1/lates_bangers_new_new.png?fm=png&w=200&q=95&f=center" group-title="New Zealand | Unknown region | Unknown city",George FM - Latest Bangers
+https://playerservices.streamtheworld.com/api/livestream-redirect/GEORGEFRESHHITS_S01.aac
+#EXTINF:-1 tvg-id="bde2d877-4651-4b7b-9567-afb110371416" tvg-logo="https://www.celsoazevedo.com/files/2026/gold-nz.png" group-title="New Zealand | Unknown region | Unknown city",Gold (New Zealand)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_05AAC.aac
+#EXTINF:-1 tvg-id="97ecfd87-6e7f-4055-8282-f0121db9322f" group-title="New Zealand | Unknown region | Unknown city",https://badradio.nz/ - 24/7 PHONK
+https://s2.radio.co/s2b2b68744/listen
+#EXTINF:-1 tvg-id="9ac56793-3587-4777-848f-6d16cc94ae20" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6eNJjfz7sWcEYvbiOC60Ss/a4c2bf884843341f1a0e593564a0044a/jukebox_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Humm 80s Jukebox
+https://playerservices.streamtheworld.com/api/livestream-redirect/HUMMJUKEBOX_S01AAC.aac
+#EXTINF:-1 tvg-id="c5fbff38-4c9b-4da2-8434-f282a3b69183" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/1Obn2FNvpEz8aG50Vy9lDI/efacf9be61ea8b0be2fc81390646acd5/humm_rewind_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Humm Rewind
+https://playerservices.streamtheworld.com/api/livestream-redirect/EDGE40_S01.aac
+#EXTINF:-1 tvg-id="f982c773-528f-428c-90a2-217deb9d303c" group-title="New Zealand | Unknown region | Unknown city",Hutt City FM 106.7
+http://125.236.233.220:8000/stream
+#EXTINF:-1 tvg-id="e1bd4a00-7c0f-4c50-abc6-91fff1f53f21" group-title="New Zealand | Unknown region | Unknown city",Jazz Cafe
+http://radio.wanderingsheep.tv:8000/jazzcafe
+#EXTINF:-1 tvg-id="4db39f80-ac48-4db2-b20f-343a0397bb9b" tvg-logo="https://jazzgroove.org/favicon.ico" group-title="New Zealand | Unknown region | Unknown city",JAZZGROOVE.org - Smooth Jazz (64k)
+http://streams.radiomast.io/4fdf004c-c2f3-49c1-bdb1-22e208d48780
+#EXTINF:-1 tvg-id="c27205ef-d4ff-40df-bdb6-507df2b37d07" group-title="New Zealand | Unknown region | Unknown city",Kaos FM NZ
+https://s17.ssl-stream.com/proxy/soak78?mp=/stream
+#EXTINF:-1 tvg-id="343467aa-9c72-43ea-8a8f-53d89acefebe" group-title="New Zealand | Unknown region | Unknown city",Keep Laughing Forever Radio
+https://la-ssd.myautodj.com:1160/stream?_=1790929716573
+#EXTINF:-1 tvg-id="0ea0404e-ca9b-496e-aa06-c58fb5a5573d" tvg-logo="https://images.zoogletools.com/s:bzglfiles/u/229498/eef277b2d896bd2a30ca6d9cf7d45c696c3a73a2/original/kiwilogonewjul2022.png" group-title="New Zealand | Unknown region | Unknown city",Kiwiradio.nz
+http://s3.voscast.com:10748/stream
+#EXTINF:-1 tvg-id="04d99a72-50cc-4f75-90c1-3403c0a7e005" group-title="New Zealand | Unknown region | Unknown city",LibertyNZ on The Wireless
+https://stream.zeno.fm/lamr6x1fxrruv
+#EXTINF:-1 tvg-id="e0a888d2-6b6d-4872-92d6-e1283c1bd2db" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/01kJ3r6MmtZ9GLNYfikQCD/581e75a132a62579a2ab2e06b7a9fe7f/RVA_MAG_ESSENTIAL_70s_600x600.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Magic's Essential 70s
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOSEQUAVO_S01.aac
+#EXTINF:-1 tvg-id="d3d5486b-405a-4e1c-af2d-c528f2d6952b" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/7Do44KF5Wm7WXFL9lb3nlm/773ba86ff3e36b676c04a88612c6baa1/backyard_beats.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Mai Backyard Beats
+https://playerservices.streamtheworld.com/api/livestream-redirect/MAIDJ09_S01.aac
+#EXTINF:-1 tvg-id="454baa32-a629-44a2-adc0-48daf6f0cb51" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/3FNDYcQUdccxxHFJxUK88H/178cc063a6c4cbca873d47438cf625fc/ssir_vere_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Mai FM - DJ Sir-Vere Mixes
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROVA_SPARE_3_S01.aac
+#EXTINF:-1 tvg-id="0c255e97-f212-45eb-8ef2-fd613e9242c2" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6yfQNpJDkwRP1038eBBtKV/8be610f7d33b63f51ed852439d78ad3c/jordan_lee_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Mai FM - Jordan Lee in the Mix
+https://playerservices.streamtheworld.com/api/livestream-redirect/MAIJORDANLEE_S01.aac
+#EXTINF:-1 tvg-id="b375ee24-6c22-410b-bb36-ed13810abad1" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/1or8xgTOAqhn6bTM0Xx0Vq/8191276fae0b6b83a59ff195e9b62bd0/shed_party_saure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Mai Shed Party
+https://playerservices.streamtheworld.com/api/livestream-redirect/UNCLE_TERRYS_SHED_S01AAC128.aac
+#EXTINF:-1 tvg-id="1eabcf58-a118-4658-8062-55395328875b" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/RvZlPEfI9ufmM9fj7o8pD/3b4f8f2cba17f7e3f83329f1aa94f3bc/throwbacks_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",Mai Throwbacks
+https://playerservices.streamtheworld.com/api/livestream-redirect/MAILTHROWBACKS_S01AAC.aac
+#EXTINF:-1 tvg-id="a13f9a34-e6ca-459a-a6f1-26439858cc21" group-title="New Zealand | Unknown region | Unknown city",Maunganui FM
+https://radio.mmc.school.nz/listen/mmc_radio/radio.mp3
+#EXTINF:-1 tvg-id="0189c6f6-3880-4381-8511-a4b694753ccf" group-title="New Zealand | Unknown region | Unknown city",metalradio.co.nz
+http://curiosity.shoutca.st:9073/stream
+#EXTINF:-1 tvg-id="9cbf430d-5fe4-4ecd-a99e-9c27f7c33d45" tvg-logo="https://mixfm.nz/footer-partner-live-radio-co-nz.png" group-title="New Zealand | Unknown region | Unknown city",Mix FM 87.9, Wellington, New Zealand
+https://stream.mixfm.nz/
+#EXTINF:-1 tvg-id="903bad58-6ccb-4789-9b32-98a1b7b456f7" group-title="New Zealand | Unknown region | Unknown city",MIX FM Wellington
+https://stream.mixfm.nz/
+#EXTINF:-1 tvg-id="ee7ee8b7-d577-4da3-8b53-48f240673f88" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/21QlwY2nKYVaZgEmU7E7Sk/89734b526da99c623c84edb4180c2581/more_90s_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",More FM 90's
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOTHINGBUT90_S01AAC.aac
+#EXTINF:-1 tvg-id="0763795b-cdad-48bf-9783-29f5fab81353" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/7cGvwlnUkKXB15oPREX0eK/d539f8fc3ef6cfc1c56da65effe82c6f/shs_hits_swaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",More FM High School Hits
+https://mediaworks.streamguys1.com/high_school_high_icy
+#EXTINF:-1 tvg-id="7c5541f9-6c0d-4096-a0d7-dda33e3b31dc" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/3WluHiobALDkoXVEowZgg/c0479a1652b8bd246d222446809d873a/More_FM_Website_Logo.svg" group-title="New Zealand | Unknown region | Unknown city",MoreFM
+https://mediaworks.streamguys1.com/more_net_icy
+#EXTINF:-1 tvg-id="de0f20c2-a5b9-41fd-91e0-8b419acf52da" group-title="New Zealand | Unknown region | Unknown city",Mouthfull Radio
+https://mouthfull-radio.radiocult.fm/stream
+#EXTINF:-1 tvg-id="8975f7b6-adfb-46e7-bdd5-2a9f36a332cc" group-title="New Zealand | Unknown region | Unknown city",Mushroom Escape
+http://listen.mushroomfm.com/escape-plain
+#EXTINF:-1 tvg-id="8fcf0980-e6e2-4ab6-a815-0a655274e63f" tvg-logo="https://i0.wp.com/www.nznetradio.net.nz/wp-content/uploads/2025/08/cropped-NZ-Net-Radio-logo-2025-2048-600.jpg?resize=768%2C401&ssl=1" group-title="New Zealand | Unknown region | Unknown city",New Zealand Net Radio
+https://radio.nznetradio.net.nz/stream3
+#EXTINF:-1 tvg-id="dbc8afb2-b62d-4e2f-8620-b81fab471288" tvg-logo="https://imgs.search.brave.com/QjtEBTpORhVUY18YIpMVH0rjS2nn2AgtIe7sK-Hak4U/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9pLmlo/ZWFydC5jb20vdjMv/cmUvbmV3X2Fzc2V0/cy81ZmRiYTRlN2M1/MDYxN2Q0MDhiNjAx/YTI_b3BzPWZpdCg5/NjAsOTYwKSxyZXNp/emUoMCwzOTAp.jpeg" group-title="New Zealand | Unknown region | Unknown city",Newstalk ZB
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_01AAC.m3u8?aw_0_1st.playerid=iHeartRadioWebPlayer&aw_0_1st.skey=9631949606&clientType=web&companionAds=false&deviceName=web-desktop&dist=iheart&host=webapp.NZ&listenerId=&playedFrom=157&pname=live_profile&profileId=9631949606&stationid=6187&terminalId=162&territory=NZ
+#EXTINF:-1 tvg-id="9fbd3446-dc82-11e8-a9cc-52543be04c81" tvg-logo="https://www.newstalkzb.co.nz/content/news/images/interface/icons/newstalkzb/apple-touch-icon.png" group-title="New Zealand | Unknown region | Unknown city",Newstalk ZB Christchurch
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_41AAC.m3u8
+#EXTINF:-1 tvg-id="4104c729-7ad7-4342-87c9-126739fb243f" tvg-logo="https://i.iheart.com/v3/re/assets.streams/69f6fc0e7931b4f2a8f3afbe" group-title="New Zealand | Unknown region | Unknown city",Newstalk ZB Sport
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_06AAC.aac
+#EXTINF:-1 tvg-id="ceedb798-dc82-11e8-a9cc-52543be04c81" tvg-logo="https://www.newstalkzb.co.nz/content/news/images/interface/icons/newstalkzb/apple-touch-icon.png" group-title="New Zealand | Unknown region | Unknown city",Newstalk ZB Wellington
+http://playerservices.streamtheworld.com/api/livestream-redirect/NZME_31AAC.m3u8
+#EXTINF:-1 tvg-id="6d4bc33b-000d-4c36-9a24-d1283a4aa63e" group-title="New Zealand | Unknown region | Unknown city",Noor Al Quran NZ
+https://nooralquran.org.nz/noor.aac
+#EXTINF:-1 tvg-id="3057fa67-a52a-426e-8d38-6da5b36ffedd" tvg-logo="https://www.celsoazevedo.com/files/2026/nz-top-40.png" group-title="New Zealand | Unknown region | Unknown city",NZ Top 40
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_119AAC.aac
+#EXTINF:-1 tvg-id="47975fb9-40bf-4597-bbf5-019e21983171" group-title="New Zealand | Unknown region | Unknown city",Oamaru Heritage Radio
+http://202.9.116.204:8000/ohrweb
+#EXTINF:-1 tvg-id="c6253fc0-c45b-474b-926c-4f35727004fd" tvg-logo="https://oar.org.nz/wp-content/uploads/2024/09/cropped-favicon-180x180.png" group-title="New Zealand | Unknown region | Unknown city",OAR FM - Otago Access Radio
+https://live.accessmedia.nz/Otago.stream_aac/chunklist_w1332745084.m3u8
+#EXTINF:-1 tvg-id="f5617a33-517c-4c41-887f-75485aba2257" tvg-logo="https://www.celsoazevedo.com/files/2026/nz-top-20.png" group-title="New Zealand | Unknown region | Unknown city",Official NZ Top 20
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_118AAC.aac
+#EXTINF:-1 tvg-id="96169329-0601-11e8-ae97-52543be04c81" group-title="New Zealand | Unknown region | Unknown city",Paekakariki
+http://icecast.groundtruth.co.nz:8000/paekakfm.mp3
+#EXTINF:-1 tvg-id="9513a5a0-481a-4250-b136-ef97b0fa01d4" group-title="New Zealand | Unknown region | Unknown city",Plains FM 96.9
+http://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="dffadd21-01f9-4c8a-b10d-69fe370a7874" tvg-logo="https://cdn3.firecrestsystems.com/FC_Plains/Images/ApplePodcastChannelCoverImage%20co%20(1).jpg" group-title="New Zealand | Unknown region | Unknown city",Plains FM 96.9
+https://live.accessmedia.nz/plains.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="865c53d0-896e-48d7-aaac-4037dac1a5d8" group-title="New Zealand | Unknown region | Unknown city",Radio 1XX
+https://stream.aiir.com/iu5tpfba6awtv
+#EXTINF:-1 tvg-id="9c5ec747-98d0-4380-a1ed-33de2531b2d4" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/784/radio-a-new-zealand.13435436.jpg" group-title="New Zealand | Unknown region | Unknown city",Radio A
+https://play.radioking.io/radio-a-music
+#EXTINF:-1 tvg-id="104485ee-7fd6-4bbc-9027-f968358f4065" group-title="New Zealand | Unknown region | Unknown city",Radio Bolly Bop
+http://s3.radio.co/s2f19d44d0/listen
+#EXTINF:-1 tvg-id="5799d3ff-4115-4da4-b8c0-17de590a6c92" group-title="New Zealand | Unknown region | Unknown city",Radio Bollybop
+https://s3.radio.co/s2f19d44d0/listen
+#EXTINF:-1 tvg-id="7156f7c4-1b9d-4c2b-a446-5ac5d6607f49" tvg-logo="https://fm906.co.nz/images/logo-h.png" group-title="New Zealand | Unknown region | Unknown city",Radio Chinese FM90.6
+https://s26.myradiostream.com/:20274/listen.mp3?nocache=1628504081
+#EXTINF:-1 tvg-id="fdf25d0a-1227-4cf5-9e55-b2f791f67578" group-title="New Zealand | Unknown region | Unknown city",Radio Ferrymead 1413 AM
+https://s2.stationplaylist.com:9440/listen.aac?1780841789005
+#EXTINF:-1 tvg-id="91828462-6d40-4ca4-b71a-a0d3246e65a3" tvg-logo="https://www.hauraki.co.nz/content/music/images/interface/icons/hauraki/apple-touch-icon.png" group-title="New Zealand | Unknown region | Unknown city",Radio Hauraki
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_04AAC_SC
+#EXTINF:-1 tvg-id="a75ab902-2c4e-49f7-8cf9-1a5d37397a7d" tvg-logo="https://www.r1.co.nz/images/favicons/apple-touch-icon-120x120.png" group-title="New Zealand | Unknown region | Unknown city",Radio one 91 fm
+https://play.r1.co.nz/live
+#EXTINF:-1 tvg-id="14928631-8213-42aa-bfc1-aad43f604154" group-title="New Zealand | Unknown region | Unknown city",Radio Sangeet Masti
+https://servidor19-4.brlogic.com:7304/live?source=website
+#EXTINF:-1 tvg-id="e7aa06ad-2f82-4ad5-b2b9-b04b280c4f1e" tvg-logo="https://static.wixstatic.com/media/997731_6db60f6e7a53483b81213fa9eac4da43~mv2.jpg/v1/fill/w_250,h_116,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/a%20logo.jpg" group-title="New Zealand | Unknown region | Unknown city",Radio Universo FM
+https://stationplaylist.com:7140/listen.aac
+#EXTINF:-1 tvg-id="3082ddda-a057-40d9-86eb-f57fa2c76c1a" group-title="New Zealand | Unknown region | Unknown city",RDU 98.5FM
+http://rdu985fm-gecko.radioca.st:8247/stream
+#EXTINF:-1 tvg-id="946bf577-3d05-4c10-a790-3fc105922af4" group-title="New Zealand | Unknown region | Unknown city",Retro Hit Radio
+http://riphel02.radioca.st/stream
+#EXTINF:-1 tvg-id="b3e2ac00-fc68-4631-a1e4-bb17e6ce6b2a" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/2OBuLwq50F8zF7OyByh5KP/4f388ac258266a369166edd75ea7cb73/RNZ-Concert-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",RNZ Concert (HLS)
+https://radionz.streamguys1.com/concert/concert/playlist.m3u8
+#EXTINF:-1 tvg-id="17029b0f-dfd8-4113-86fc-98aa3cf149cd" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/7w5sSsIiAnSj2Wriu8yFfJ/417f5186b8c6b41eed84264b009f63e6/RNZ-National-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",RNZ National (HLS)
+https://radionz.streamguys1.com/national/national/playlist.m3u8
+#EXTINF:-1 tvg-id="45b7300f-8fa1-414a-8fe6-187312eb980b" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/zDJhyKxynASyN4An3GnHo/5a73a9462e9e60ce21f4e1a4bc2323b2/RNZ-Pacific-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",RNZ Pacific (HLS)
+https://radionz.streamguys1.com/pacific/pacific/playlist.m3u8
+#EXTINF:-1 tvg-id="07c440bf-17fa-4d91-9c75-be3d2df6ddf7" group-title="New Zealand | Unknown region | Unknown city",Robot Radio
+http://148.113.168.115:9001/
+#EXTINF:-1 tvg-id="d542ab08-3a8e-424c-8196-d3de43c8592c" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/3HvxFBhbOuj5qkX3291q0O/a2935dac5feae140fc940d834a7f4356/key_changes_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Best Ever Key Changes
+https://playerservices.streamtheworld.com/api/livestream-redirect/CHILL_ISLAND_S01AAC128.aac
+#EXTINF:-1 tvg-id="d1235874-3054-4c23-bc04-fe00b491fb34" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/mtKCm7yI9gc2hBYTwhybF/484d61980de2fa298d376bc853cacc9e/big_country_new.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Big Country
+https://playerservices.streamtheworld.com/api/livestream-redirect/BIGCOUNTRY_S01.aac
+#EXTINF:-1 tvg-id="436c5b1e-5e64-4a7e-80c8-c9900a9aa65d" group-title="New Zealand | Unknown region | Unknown city",ROVA CHILL HOP
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROVA_CHILLHOP_S01AAC.aac?dist=?n=de33099414fdd83859df
+#EXTINF:-1 tvg-id="d38b42ac-9ee4-4576-a96f-b7a850695674" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/5lWeYp9unSd4IiDaevoAif/02f642a846d64fef8037765b78388219/bhajarns_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Fiji Bhajans
+https://playerservices.streamtheworld.com/api/livestream-redirect/KIWIROADIE2_S01.aac
+#EXTINF:-1 tvg-id="867ab059-3352-4f22-9aca-2851bd3702d9" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/1l8P3PaJt4XKaIH9kfzwql/327067e5c7b90ccbf2b31059bff309ea/fiji_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Fiji Kirtan Sangrah
+https://playerservices.streamtheworld.com/api/livestream-redirect/EDGELOVESONGS_S01.aac
+#EXTINF:-1 tvg-id="5c104073-317f-4492-a89d-07ebbad31328" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6RNNNcgbEL1vqSg7aN5nIQ/bc818401a0baaab50166efad1c79cf89/fresh_hits_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Fresh Hits
+https://playerservices.streamtheworld.com/api/livestream-redirect/EDGEFRESHHITS_S01.aac
+#EXTINF:-1 tvg-id="9793caac-6aa0-4693-84cf-3352cf8a60f2" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/wS7SMpz22uvbqwMKM64ul/832b4b8441aabe05c110c9d708089127/MAI-IRIE-ANTHEMS-SQ-600x600.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Irie Anthems
+https://playerservices.streamtheworld.com/api/livestream-redirect/IRIEANTHEMS_S01AAC.aac
+#EXTINF:-1 tvg-id="d552c425-b7c7-4a67-8f33-69abb6818e5b" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/3jcbYZjHsTo0qSi7PZZDtn/74b8cb06e14fd0abc5721041ff52668d/kiwi_discovery_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Kiwi Discovery
+https://playerservices.streamtheworld.com/api/livestream-redirect/KIWIDISCOVERY_S01AAC.aac
+#EXTINF:-1 tvg-id="bd18e35c-2998-407e-b96a-5059e4b0a3af" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/7EhgOB5TF6H7GEggC4u21Y/a8fdc2ec8e782a2aa336a126ab70045f/SND-Yacht_weekend-1080-x-1080-__1_.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",rova Yacht Rock
+https://playerservices.streamtheworld.com/api/livestream-redirect/RAP_GODS_S01AAC128.aac
+#EXTINF:-1 tvg-id="6ef99996-450b-487a-b900-cb9e7bdf8897" group-title="New Zealand | Unknown region | Unknown city",Ski FM
+https://s2.radio.co/s6436891bc/listen
+#EXTINF:-1 tvg-id="a8fa8771-648a-4b70-8ee6-5994b8b2a315" tvg-logo="https://static.wixstatic.com/media/02acb2_6cce978449504683b9d9a5b6861b25e3.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/02acb2_6cce978449504683b9d9a5b6861b25e3.png" group-title="New Zealand | Unknown region | Unknown city",Sleep Radio
+https://cast4.my-control-panel.com/proxy/sleeprad/stream?1721309187745
+#EXTINF:-1 tvg-id="1808aee1-b1b0-4034-a110-7f28607cdf11" tvg-logo="https://static.wixstatic.com/media/02acb2_6cce978449504683b9d9a5b6861b25e3.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/02acb2_6cce978449504683b9d9a5b6861b25e3.png" group-title="New Zealand | Unknown region | Unknown city",sleep radio
+http://65.109.81.84:9851/stream
+#EXTINF:-1 tvg-id="92ff577b-9ab5-49c6-b6c9-d7fe93495607" tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/97/65/31354/c175.png" group-title="New Zealand | Unknown region | Unknown city",Sleep Radio
+http://65.109.81.84:9851/stream
+#EXTINF:-1 tvg-id="e6298dbd-b32f-4e77-b33a-1dc5f432b7df" tvg-logo="https://www.celsoazevedo.com/files/2026/sounds-vagrant.png" group-title="New Zealand | Unknown region | Unknown city",Sounds Vagrant
+https://admin.soundsvagrant.live/listen/sounds_vagrant/high.mp3
+#EXTINF:-1 tvg-id="d6688b24-9013-4cf3-99ea-ab212aeaae17" tvg-logo="https://tahufm.online/_resources/themes/tahufm/images/logo.svg?m=1742941472" group-title="New Zealand | Unknown region | Unknown city",Tahu FM
+https://icast1.streamcom.net/TahuFM
+#EXTINF:-1 tvg-id="c047eb95-f043-4b06-a20d-4e9ddbbf67d9" tvg-logo="https://tautokofm.com/wp-content/uploads/2021/08/cropped-Logo2021T-300x134.png" group-title="New Zealand | Unknown region | Unknown city",Tautoko FM
+https://icast1.streamcom.net/J_Tautoko.aac
+#EXTINF:-1 tvg-id="52f4370e-0d95-4db2-96b3-7e541d21bc2d" tvg-logo="https://tehiku.radio/favicon.ico" group-title="New Zealand | Unknown region | Unknown city",Te Hiku Radio
+http://libreice.tehiku.radio:8000/tehikufm_ogg
+#EXTINF:-1 tvg-id="92b9bbdd-7165-4249-b5f5-ca8f0d96bca6" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",The Breeze (New Zealand)
+https://mediaworks.streamguys1.com/breeze_net_icy
+#EXTINF:-1 tvg-id="9d17a168-6f90-41e4-a9fd-a55af86e868b" tvg-logo="https://station.thecheese.co.nz/static/uploads/the_cheese/album_art.1716808937.png" group-title="New Zealand | Unknown region | Unknown city",The Cheese
+https://station.thecheese.co.nz/hls/the_cheese/live.m3u8
+#EXTINF:-1 tvg-id="5dc4b7a8-128d-4b13-b555-27973025caca" group-title="New Zealand | Unknown region | Unknown city",The Cheese FLAC
+https://station.thecheese.co.nz/listen/the_cheese/flac
+#EXTINF:-1 tvg-id="22a8686c-b26b-464e-a0b6-0ae74888ded8" tvg-logo="https://i.iheart.com/v3/re/new_assets/31360291-08eb-450f-9eb0-c9df96a068e5" group-title="New Zealand | Unknown region | Unknown city",The Country (New Zealand)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_121AAC.aac
+#EXTINF:-1 tvg-id="678c8e2e-992d-48d7-8540-d70b1e6a5e7e" tvg-logo="https://www.celsoazevedo.com/files/2026/the-crush-nz.jpg" group-title="New Zealand | Unknown region | Unknown city",The Crush (New Zealand)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_122AAC.aac
+#EXTINF:-1 tvg-id="8378f17d-1299-412d-b555-32c563faf3b7" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6Yyj389j6yiqRG6G2rEzt/1c51872bf791d926095d43d0c3fbd846/rewind_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",The Edge Rewind
+https://playerservices.streamtheworld.com/api/livestream-redirect/EDGEREWIND_S01AAC.aac
+#EXTINF:-1 tvg-id="f62e8f22-89a7-4fbe-86ce-a7e07df12a00" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6buLC8BNjhTCT27j5Dhuvl/addeea736093730388d740213bb7b44f/edge_top_40_sqaure.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",The Edge Top 40
+https://playerservices.streamtheworld.com/api/livestream-redirect/THESOUNDLIVE_S01.aac
+#EXTINF:-1 tvg-id="ad37b092-f582-4841-8022-bd70b7592067" group-title="New Zealand | Unknown region | Unknown city",The Generator
+https://s1.myradiostream.com/:14268/;?type=http&nocache=1608640718?0.7458407789862892
+#EXTINF:-1 tvg-id="5eb16e09-548b-46a1-9fba-4dc5fc998ab6" group-title="New Zealand | Unknown region | Unknown city",The Generator FM
+https://s1.myradiostream.com/14268/stream/1/
+#EXTINF:-1 tvg-id="2776c947-1825-4969-b2b6-22b940e8e093" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Unknown region | Unknown city",The Hits (New Zealand)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_02AAC.aac
+#EXTINF:-1 tvg-id="73661f64-fd47-41a7-ab60-ecb7e3ee91d9" group-title="New Zealand | Unknown region | Unknown city",The Platform Kiwi
+https://hls.exiledkiwi.nz/theplatform.m3u8
+#EXTINF:-1 tvg-id="6b0dfe57-d032-4a9d-9beb-6788d20ff1dd" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/1Yscu0ovqk5xpj8sx8wurX/3b12a349f648bd992f1c99c29292a5a0/SND-60s-PLAYLIST-1080-x-1080.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",The Sound 60s
+https://playerservices.streamtheworld.com/api/livestream-redirect/BILLYJOEL_S01AAC.aac
+#EXTINF:-1 tvg-id="247ca66d-e4e5-412a-bf4d-9fbfc5fe6fd9" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/3Bg1uNvGmn2gZEWZUTM5wZ/32f0c94c229b5103a3969d087b589da8/sound_70s_new.png?w=600&fm=jpg&q=85" group-title="New Zealand | Unknown region | Unknown city",The Sound 70s
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAMSMITH_S01AAC.aac
+#EXTINF:-1 tvg-id="2670cbc0-8aaf-4ddc-b085-65faf884a6ac" group-title="New Zealand | Unknown region | Unknown city",The Wireless (Today's Best Country)
+https://stream.zeno.fm/lamr6x1fxrruv
+#EXTINF:-1 tvg-id="db8f9628-e31b-44d3-bb53-0e0dc26ed7d6" tvg-logo="https://truelightfm.co.nz/images/TLFM-Logo.png" group-title="New Zealand | Unknown region | Unknown city",True Light FM
+http://stream.truelightfm.co.nz:8000/stream
+#EXTINF:-1 tvg-id="afb2f2c0-6af7-4fbd-8be8-699f3007acce" tvg-logo="https://viper-oceania.com/wp-content/uploads/2020/06/cropped-Viper-Oceania-Sound-Revolution-180x180.jpg" group-title="New Zealand | Unknown region | Unknown city",Viper House & Techno
+https://centova11.instainternet.com/proxy/arggizrs/cast
+#EXTINF:-1 tvg-id="bf9eac59-93e9-49be-9d79-9f600ffed40e" tvg-logo="https://viperfm.net/wp-content/uploads/2022/12/cropped-Official-Viperfm.net-Logo-1.jpg" group-title="New Zealand | Unknown region | Unknown city",Viperfm
+https://viperfm-gecko.radioca.st/viperfmlive
+#EXTINF:-1 tvg-id="60ff1a83-8a28-465b-9344-bbcc091c5f38" tvg-logo="https://vipermix.com/wp-content/uploads/2026/05/cropped-vipermix-loggo-2026.png" group-title="New Zealand | Unknown region | Unknown city",Vipermix
+https://mastermusic-gecko.radioca.st/beatslive
+#EXTINF:-1 tvg-id="b0d14fe3-348d-48d3-8d1f-3b09ef479171" tvg-logo="https://www.celsoazevedo.com/files/2026/voxlee.png" group-title="New Zealand | Unknown region | Unknown city",Voxlee
+https://stream.voxlee.co.nz:8000/radio.mp3
+#EXTINF:-1 tvg-id="8e6eec11-a08f-4e1a-a2f4-62070234710f" group-title="New Zealand | Unknown region | Unknown city",ZFM Non-Stop
+https://zfm0.radioca.st/;
+#EXTINF:-1 tvg-id="7976a95b-5b32-4a0d-90d9-439a88dc2d2b" tvg-logo="https://www.celsoazevedo.com/files/2026/zm-nz.png" group-title="New Zealand | Unknown region | Unknown city",ZM (New Zealand)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_03AAC.aac
+#EXTINF:-1 tvg-id="926f6d2e-ab87-4a38-a52d-f04e662bc377" tvg-logo="https://www.celsoazevedo.com/files/2026/zm-friday-jams.png" group-title="New Zealand | Unknown region | Unknown city",ZM's Friday Jams
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_124AAC.aac
+#EXTINF:-1 tvg-id="2d3117b8-16c4-479d-abe0-143c5655605a" tvg-logo="https://radio.anymk.app/icon.png" group-title="New Zealand | Unknown region | Unknown city",余烬台 · 营地广播 (Last Embers Radio)
+https://radio.anymk.app/live.m3u8
+#EXTINF:-1 tvg-id="80cf7a66-748f-4538-8de4-893e57827d8c" tvg-logo="https://cdn3.firecrestsystems.com/FC_RaglanCR/Images/RaglanICO.png" group-title="New Zealand | Waikato | Raglan",Raglan Communtiy Radio
+https://s36.myradiostream.com/20712/;?type=http&nocache=1738237956
+#EXTINF:-1 tvg-id="b1c7b0d5-cee7-4a68-baf2-dfe84f211b06" tvg-logo="https://i.iheart.com/v3/re/assets.streams/68d46e421ba13f12ad8e2ac4" group-title="New Zealand | Waikato | Unknown city",Brian FM 106.4 Taupō
+https://ais-sa1.streamon.fm/7976_96k.aac
+#EXTINF:-1 tvg-id="ccce596d-1af3-49de-900b-b4aa4e1eeb0d" tvg-logo="https://i.postimg.cc/6qgdcWxL/CFM.jpg" group-title="New Zealand | Waikato | Unknown city",CFM Coromandel
+https://stream.cfm.co.nz/low
+#EXTINF:-1 tvg-id="ce9c7133-b671-4e03-89ad-106a9022dd13" tvg-logo="https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png" group-title="New Zealand | Waikato | Unknown city",Chill-Radio
+https://media-sov.musicradio.com/Chill
+#EXTINF:-1 tvg-id="5f576844-10bc-4431-9219-6ee7f38f8dbd" tvg-logo="https://i.postimg.cc/gj8FfPzw/cool-Blue.jpg" group-title="New Zealand | Waikato | Unknown city",Cool Blue Taupo
+https://a.tunzilla.com/http://falcon.shoutca.st:8166/stream
+#EXTINF:-1 tvg-id="5ce3ba73-b9c1-4642-8b6d-20f90fb83168" group-title="New Zealand | Waikato | Unknown city",Free FM 89 Hamilton
+https://live.accessmedia.nz/FreeFM.stream_aac/chunklist_w1448621681.m3u8
+#EXTINF:-1 tvg-id="73dc6778-c8fc-41f6-bad5-84feca5d81b6" group-title="New Zealand | Waikato | Unknown city",Free FM 89.0 (Hamilton)
+https://live.accessmedia.nz/FreeFM.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="8770f960-1dff-4fa0-a3dd-7e6d5103f2b3" tvg-logo="https://www.celsoazevedo.com/files/2026/maniapoto-fm.jpg" group-title="New Zealand | Waikato | Unknown city",Maniapoto FM
+https://icast1.streamcom.net/MFM
+#EXTINF:-1 tvg-id="0f75c449-b85f-436d-a938-5e075adae9fa" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/6sgQjrNmLBJ1nyB0S9N4Kk/235e9c2fdd03eb764338a0467c25a6c8/More-FM-1x1.png?w=600&fm=jpg&q=85" group-title="New Zealand | Waikato | Unknown city",More FM Taupō
+https://mediaworks.streamguys1.com/more-tpo-high_icy
+#EXTINF:-1 tvg-id="abc9ce87-7e7b-4dff-8332-fc447af5a1a0" group-title="New Zealand | Waikato | Unknown city",More FM Waikato
+https://mediaworks.streamguys1.com/more-ham-high_icy
+#EXTINF:-1 tvg-id="2938432f-d8d0-480c-be91-69741215a594" tvg-logo="https://www.newstalkzb.co.nz/content/news/images/interface/icons/newstalkzb/apple-touch-icon.png" group-title="New Zealand | Waikato | Unknown city",Newstalk ZB Waikato
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_21AAC.aac
+#EXTINF:-1 tvg-id="0e74ba33-ba47-4438-b485-a7c413ee8a2c" group-title="New Zealand | Waikato | Unknown city",Ngā Iwi FM
+https://icast1.streamcom.net/D_Nga_Iwi.aac
+#EXTINF:-1 tvg-id="74cf3ba5-6899-43d2-b57d-f8cc5f73c512" tvg-logo="https://www.wix.com/favicon.ico" group-title="New Zealand | Waikato | Unknown city",Positively Morrinsville 87.7FM
+https://c16.radioboss.fm:8262/stream?1652324863134
+#EXTINF:-1 tvg-id="ea6f468b-9416-4128-ac7d-1c8cddb91607" group-title="New Zealand | Waikato | Unknown city",Radio - X
+https://playerservices.streamtheworld.com/api/livestream-redirect/SAM02AAC65_SC?dist=onlineradiobox
+#EXTINF:-1 tvg-id="95c328e9-49a3-46e7-ae10-2e0c54715fab" tvg-logo="https://static.wixstatic.com/media/3e4049_c61d1cbe9d9f4edd919ee7b6376b0f9b~mv2.jpg/v1/fill/w_97,h_97,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/RR_blueonblack-1.jpg" group-title="New Zealand | Waikato | Unknown city",Radio Robotic
+https://stream.zeno.fm/x4hneey2vwzuv
+#EXTINF:-1 tvg-id="8d5a16cc-b77d-41e9-9257-21cb894beaba" tvg-logo="https://static.wixstatic.com/media/3e4049_7800f3b666694fbfab646b89828ce32d%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/3e4049_7800f3b666694fbfab646b89828ce32d%7emv2.png" group-title="New Zealand | Waikato | Unknown city",Radio Robotic
+https://stream.zeno.fm/rhscse2a41zuv
+#EXTINF:-1 tvg-id="dcc1f1e3-6168-4be4-b848-3026cfd4842f" group-title="New Zealand | Waikato | Unknown city",Radio Te Aroha 88FM
+https://c2.radioboss.fm:18440/stream
+#EXTINF:-1 tvg-id="6bccda6d-4c9f-4501-a3bf-0f01699282d8" tvg-logo="https://i.postimg.cc/br29f0dX/RAG-FM.jpg" group-title="New Zealand | Waikato | Unknown city",RAG-FM 107.7FM
+https://cast6.asurahosting.com/proxy/ragfmcom/stream
+#EXTINF:-1 tvg-id="76b3e96b-4ac6-403f-afbb-6a98e07c5609" group-title="New Zealand | Waikato | Unknown city",Raukawa FM
+https://icast1.streamcom.net/Raukawa
+#EXTINF:-1 tvg-id="d8776d6a-cf02-45dc-a444-8eda1a0233b9" tvg-logo="https://www.celsoazevedo.com/files/2026/tainui-live.png" group-title="New Zealand | Waikato | Unknown city",Tainui Live 95.4
+https://icast1.streamcom.net/Tainui
+#EXTINF:-1 tvg-id="52690167-bfef-4421-972d-ad31cae9f659" tvg-logo="https://images.ctfassets.net/r65x6q43xsmv/4tGFE3HSBg5yjD7xPgJFEn/a862df5dee0a1ec0cc73761feb53e22f/Breeze_tile_1080x1080.jpg?w=600&fm=jpg&q=85" group-title="New Zealand | Waikato | Unknown city",The Breeze Waikato
+https://mediaworks.streamguys1.com/breeze-ham-high_icy
+#EXTINF:-1 tvg-id="80ec6e50-c271-42fd-9760-95394926b925" tvg-logo="https://www.celsoazevedo.com/files/2026/the-hits-nz.png" group-title="New Zealand | Waikato | Unknown city",The Hits Waikato
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_22AAC.aac
+#EXTINF:-1 tvg-id="d5bffd39-ebaa-4198-8c3e-5736e78f0842" tvg-logo="https://timelesstaupo.co.nz/assets/logo-navy-white.jpg" group-title="New Zealand | Waikato | Unknown city",Timeless Taupō 106.7
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_246AAC.aac
+#EXTINF:-1 tvg-id="3f181faa-02c2-45f4-9119-6f819e7c6916" group-title="New Zealand | Waikato | Unknown city",Tūwharetoa FM
+https://icast1.streamcom.net/Tuwharetoa
+#EXTINF:-1 tvg-id="d15001ac-a87c-49d0-9537-52a73e8c29e6" tvg-logo="https://ui-avatars.com/api/?name=100.3+FM+South+Canterbury&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",100.3 FM South Canterbury
+http://uk4-vn.mixstream.net:8066/
+#EXTINF:-1 tvg-id="bdfe3555-a94f-4bed-b40a-fa073527d928" tvg-logo="https://ui-avatars.com/api/?name=Atiawa+Toa+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Atiawa Toa FM
+http://apple.irirangi.net:8000/Q_Atiawa_Toa.aac
+#EXTINF:-1 tvg-id="9cb35bca-dbdd-43ed-adfa-f31cee558e93" tvg-logo="https://ui-avatars.com/api/?name=Brian+FM+Whanganui&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Brian FM Whanganui
+https://ais-sa1.streamon.fm/7100_128k.aac/playlist.m3u8
+#EXTINF:-1 tvg-id="b65c7f89-b053-4057-a152-c47d83807872" tvg-logo="https://ui-avatars.com/api/?name=FLEET+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",FLEET FM
+https://audio.fleetfm.co.nz/shows/jimmy_210115.mp3
+#EXTINF:-1 tvg-id="20ef20d8-ad49-469f-bd22-0214b3869536" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faccessmedia.nz&size=128" group-title="New Zealand | Wellington Region | Raumati Beach",Fresh FM
+https://live.accessmedia.nz/Fresh.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="59fdbe6f-3c78-48c2-a804-4ac1b41fb102" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.co&size=128" group-title="New Zealand | Wellington Region | Raumati Beach",Jeewan Dhaara
+https://stream.radio.co/s82f023bab/listen
+#EXTINF:-1 tvg-id="6e4933d0-1c30-4a49-a461-db5a5b980e0f" tvg-logo="https://ui-avatars.com/api/?name=Kaos+FM+NZ&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Kaos FM NZ
+http://74.91.125.187:8068/stream
+#EXTINF:-1 tvg-id="623cc5fb-d5d9-48ab-90d6-5d1df938b34d" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faccessmedia.nz&size=128" group-title="New Zealand | Wellington Region | Raumati Beach",Manawatu People's
+https://live.accessmedia.nz/MPR.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="d047104d-da41-463c-80da-ca4df3d2b164" tvg-logo="https://ui-avatars.com/api/?name=Moana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Moana
+http://apple.irirangi.net:8000/C_Moana.aac
+#EXTINF:-1 tvg-id="4d15a708-e360-488d-ade0-9d28f1f79b43" tvg-logo="https://ui-avatars.com/api/?name=New+Zealand+Chinese&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",New Zealand Chinese
+https://s26.myradiostream.com/:20274/listen.mp3
+#EXTINF:-1 tvg-id="009fb25d-8c37-4477-a983-a5fcbcad1e8c" tvg-logo="https://ui-avatars.com/api/?name=Nga+Iwi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Nga Iwi FM
+http://apple.irirangi.net:8000/D_Nga_Iwi.aac
+#EXTINF:-1 tvg-id="fa7fcb92-2425-4ec8-a97f-e6d99994d63d" tvg-logo="https://ui-avatars.com/api/?name=NOW%21&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",NOW!
+https://broadcast.airwaven.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="ec8e74b7-988e-4c00-bcff-23cd6319658d" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Faccessmedia.nz&size=128" group-title="New Zealand | Wellington Region | Raumati Beach",Plains FM
+https://live.accessmedia.nz/plains.stream_aac/playlist.m3u8
+#EXTINF:-1 tvg-id="1bd84a4d-f99c-4a10-b7b2-98b627af996a" tvg-logo="https://ui-avatars.com/api/?name=Power+Hit+FM+87.8&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Power Hit FM 87.8
+https://pstnet1.shoutcastnet.com:16104/stream
+#EXTINF:-1 tvg-id="70beebba-85fc-43fe-9d90-7164edf34e13" tvg-logo="https://ui-avatars.com/api/?name=Radio+Waatea&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Radio Waatea
+http://apple.irirangi.net:8000/I_Waatea.aac
+#EXTINF:-1 tvg-id="2ca9f500-8ba9-41c1-9a1b-989394212cf4" tvg-logo="https://ui-avatars.com/api/?name=Raukawa+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Raukawa FM
+http://apple.irirangi.net:8000/W_Raukava.aac
+#EXTINF:-1 tvg-id="fb2eaa4d-d2d0-433d-a80e-d6b3a1452f69" tvg-logo="https://ui-avatars.com/api/?name=ROVA+-+Acoustic+Chill&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",ROVA - Acoustic Chill
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROVA_ACOUSTICCHILL_S01.aac
+#EXTINF:-1 tvg-id="56b1acaf-61ae-43b7-b38a-97906d2dda3f" tvg-logo="https://ui-avatars.com/api/?name=SANZLive&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",SANZLive
+https://s3.radio.co/s47a56becc/listen
+#EXTINF:-1 tvg-id="d586147d-2967-49f5-9bfc-7177acd7c30b" tvg-logo="https://ui-avatars.com/api/?name=Tamil+Panpalai+ANZ&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",Tamil Panpalai ANZ
+https://tamilpanpalai.radioca.st/stream
+#EXTINF:-1 tvg-id="01673bb2-ed62-4771-b9b0-7091c399873f" tvg-logo="https://ui-avatars.com/api/?name=The+Heat&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",The Heat
+http://apple2.irirangi.net:8000/The_Heat.aac
+#EXTINF:-1 tvg-id="de656abd-9242-460a-a033-146770666627" tvg-logo="https://ui-avatars.com/api/?name=ZFM+Non-Stop&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="New Zealand | Wellington Region | Raumati Beach",ZFM Non-Stop
+http://nebula.shoutca.st:8545/stream.nsv
+#EXTINF:-1 tvg-id="2467841a-260b-499a-b2e3-48f7c370ef46" tvg-logo="https://kixfm.co.nz/images/cover.png" group-title="New Zealand | Wellington Region | Strathmore Park",KIX FM
+https://stream.kixfm.co.nz:8178/stream
+#EXTINF:-1 tvg-id="a4289fab-f9dd-4fa5-80d6-f196d708b0a9" tvg-logo="https://www.radioactive.fm/wp-content/uploads/RadioActive886_Stack@_pos.jpg" group-title="New Zealand | Wellington Region | Te Aro",RadioActive.FM | 88.6FM
+https://radio123-gecko.radioca.st/radioactivefm
+#EXTINF:-1 tvg-id="8f9c58ba-8526-4bdd-b145-02fabe40e635" tvg-logo="https://i.iheart.com/v3/re/assets.streams/66cd032848755edc76e696f3" group-title="New Zealand | Wellington Region | Thorndon",ZM Wellington (new)
+https://playerservices.streamtheworld.com/api/livestream-redirect/NZME_33AAC.m3u8
+#EXTINF:-1 tvg-id="5d52c09b-4963-498e-ac52-6228dd3a6360" tvg-logo="https://i.iheart.com/v3/re/assets.streams/69f2b9661d630fc360c1fcf2" group-title="New Zealand | West Coast | Unknown city",Brian FM West Coast
+https://ais-sa1.streamon.fm/10682_96k.aac
+#EXTINF:-1 tvg-id="3bfb5bb4-68af-4ae2-8603-20b0aa0c9963" tvg-logo="https://www.celsoazevedo.com/files/2026/west-coast-fm-nz.png" group-title="New Zealand | West Coast | Unknown city",West Coast FM 99.5
+https://ais-sa1.streamon.fm/10683_96k.aac

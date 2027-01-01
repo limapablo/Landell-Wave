@@ -1,0 +1,29 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="33ecd479-837a-4e5b-bf3a-1d9d00f53e0d" tvg-logo="https://coldstar.online/static/assets/android-chrome-512x512.png" group-title="Kyrgyzstan | Bishkek Shaary | Bishkek",Coldstar Radio (high quality)
+https://ice.coldstar.online/high.mp3
+#EXTINF:-1 tvg-id="4fea1367-c881-4e25-b50b-64591ba7b1b8" tvg-logo="https://coldstar.online/static/assets/android-chrome-512x512.png" group-title="Kyrgyzstan | Bishkek Shaary | Bishkek",Coldstar Radio (low quality)
+https://ice.coldstar.online/low.mp3
+#EXTINF:-1 tvg-id="9d81788e-5a14-40c9-95e0-b358a3552c5e" group-title="Kyrgyzstan | Bishkek Shaary | Unknown city",Europa Plus Kyrgyzstan
+https://cdn.radioplayer.kg:8443/europa64
+#EXTINF:-1 tvg-id="c187a0be-b365-4b29-ac68-0ec1d6037b14" tvg-logo="https://ui-avatars.com/api/?name=Hit+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kyrgyzstan | Naryn Region | Baetovo",Hit FM
+https://cdn.radioplayer.kg:8443/hitfm64
+#EXTINF:-1 tvg-id="24af435e-ca7c-492c-9234-1a30b6101b8f" group-title="Kyrgyzstan | Unknown region | Unknown city",Aura FM
+https://cdn.radioplayer.kg:8443/new64
+#EXTINF:-1 tvg-id="936cbe85-b29f-4b73-8a7d-7db18775a463" group-title="Kyrgyzstan | Unknown region | Unknown city",iRadio
+http://212.112.123.200:8000/stream.ogg
+#EXTINF:-1 tvg-id="ed4614e6-7d6a-47d7-a8e2-e82312127544" group-title="Kyrgyzstan | Unknown region | Unknown city",Radio Manas 102.9
+http://live.mediamanas.kg:8000/online
+#EXTINF:-1 tvg-id="fb60e03d-93bc-4e38-bfdc-bc0eef195f4d" group-title="Kyrgyzstan | Unknown region | Unknown city",Retro FM Kyrgyzstan
+https://cdn.radioplayer.kg:8443/retro64
+#EXTINF:-1 tvg-id="43f5812f-3431-4e82-b58f-ddd17d83a9b8" group-title="Kyrgyzstan | Unknown region | Unknown city",Биринчи Radio
+https://liveradio.utrk.kg/1radio
+#EXTINF:-1 tvg-id="01d60203-d360-4695-9496-97ee1300aead" tvg-logo="https://obondoru.kg/wp-content/uploads/2022/08/cropped-logo_png-600-180x180.png" group-title="Kyrgyzstan | Unknown region | Unknown city",Кыргызстан Обондору (Kyrgyzstan Obondoru)
+https://cdn.radioplayer.kg:8443/obondoru64
+#EXTINF:-1 tvg-id="d364151c-6238-45c4-9b65-72d7b08355a3" group-title="Kyrgyzstan | Unknown region | Unknown city",Миң Кыял FM (Min Kyal FM) 103.7
+https://liveradio.utrk.kg/1000kiyal
+#EXTINF:-1 tvg-id="7576f174-f13e-434d-8a91-9537cd8df0b7" group-title="Kyrgyzstan | Unknown region | Unknown city",Радио Тумар FM (Radio Tumar FM)
+https://radio.tumar.fm:8005/stream
+#EXTINF:-1 tvg-id="2b1eacd5-9a48-493a-809e-8472164fb1c8" tvg-logo="https://archive.org/download/radiostationlogos/Kyrgyzstan/retro-fm-kyrgyzstan-104-5.png" group-title="Kyrgyzstan | Unknown region | Unknown city",Ретро FM Кыргызстан 104.5
+https://cdn.radioplayer.kg:8443/retro192
+#EXTINF:-1 tvg-id="f73925ef-f89f-4959-a924-0b0f37e74e12" group-title="Kyrgyzstan | Unknown region | Unknown city",Сүйүнчү FM (Suiunchu FM)
+https://cdn.radioplayer.kg:8443/suiunchu64

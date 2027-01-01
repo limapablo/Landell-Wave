@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="c800eacd-c6e4-46f6-860e-71e975200882" group-title="French Guiana | Guyane | Cayenne",Nostalgie
+http://2stream.dyndns.org:8000/nostalgieguy
+#EXTINF:-1 tvg-id="2bdf5d11-cf73-4595-a891-f6093f52ffd8" group-title="French Guiana | Unknown region | Unknown city",Chérie FM
+http://cheriefmguyane.ice.infomaniak.ch/cheriefmguyane-64.aac
+#EXTINF:-1 tvg-id="2bd4cf82-d195-11e9-a861-52543be04c81" group-title="French Guiana | Unknown region | Unknown city",Guyane 1ère
+https://guyane.ice.infomaniak.ch/guyane-128.mp3
+#EXTINF:-1 tvg-id="975e0a32-aee2-4aa4-9474-93867cb80f09" group-title="French Guiana | Unknown region | Unknown city",Métis FM
+https://str0.creacast.com/metisfm.mp3
+#EXTINF:-1 tvg-id="1724b096-fc14-4457-87b6-59f2b53aeacf" group-title="French Guiana | Unknown region | Unknown city",Radio Classica 106.8
+http://france16.coollabel-productions.com:8280/stream
+#EXTINF:-1 tvg-id="fba440b0-c368-4051-bb6b-08a5eb5a4fe6" tvg-logo="https://radiolumiereguyane.fr/uploads/690b58c55b8e1/site/1762357181_b1129e1f44aa2229b413.jpg" group-title="French Guiana | Unknown region | Unknown city",Radio Lumiere Guyane
+https://listen.radioking.com/radio/762866/stream/829913
+#EXTINF:-1 tvg-id="d450bce1-9ff0-4dcb-8189-93403ebd8d5c" group-title="French Guiana | Unknown region | Unknown city",Radio Péyi
+http://radiopeyiguyane.ice.infomaniak.ch/radiopeyiguyane-64.aac
+#EXTINF:-1 tvg-id="9d3b3508-a452-4ae7-8b4d-cb1881143e01" tvg-logo="https://yanasalam.fr/upload/players/686ae149961c19.75349642.png" group-title="French Guiana | Unknown region | Unknown city",yanasalam
+https://listen.radioking.com/radio/213058/stream/256153

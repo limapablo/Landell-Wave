@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="b0df59ad-6b5e-43d0-9d3d-7a4f0ad8ce1e" group-title="Mayotte | Haut-Vallon | Mamoudzou",Mayotte La 1ère
+http://mayotte.ice.infomaniak.ch/mayotte-128.mp3
+#EXTINF:-1 tvg-id="e237b7c7-6e8d-4591-9e7e-3e0453ce1371" group-title="Mayotte | Pamandzi | Pamandzi",Radio Dziani
+https://www.radioking.com/play/radio-dziani-la-voix-du-lac/63166
+#EXTINF:-1 tvg-id="585c7d94-2531-4b2c-b6a5-7d39a6c0c65a" group-title="Mayotte | Unknown region | Unknown city",Kwezi FM 106.9
+http://kwezifm.ice.infomaniak.ch/kwezifm-128.mp3
+#EXTINF:-1 tvg-id="acb6af8a-c8e3-4bdb-ae7d-ceedab23e4b7" group-title="Mayotte | Unknown region | Unknown city",Mayotte La 1ère
+https://mayotte.ice.infomaniak.ch/mayotte-128.mp3

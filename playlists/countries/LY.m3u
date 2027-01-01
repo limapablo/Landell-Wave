@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="702da7ed-b420-46ee-a962-6e59348fbe6e" tvg-logo="https://zeno.fm/static/icons/apple-icon-120x120.png" group-title="Libya | Az Zāwiyah | Unknown city",Hala Sabratha
+http://stream.zeno.fm/1dy2395z3k8uv
+#EXTINF:-1 tvg-id="2b1ad85e-2a5b-4c83-9a98-62e84d188cd8" tvg-logo="https://munir.ly/wp-content/uploads/2023/08/munir-favicon-svg.svg" group-title="Libya | Banghāzī | Benghazi",Almunir Radio – Benghazi
+https://live.munir.ly/proxy/almunir/stream
+#EXTINF:-1 tvg-id="2c82c815-59af-4eb3-80b6-43e4ad80bea2" tvg-logo="https://munir.ly/wp-content/uploads/2023/08/munir-favicon-svg.svg" group-title="Libya | Tripoli | Tripoli",Almunir Radio – Tripoli
+https://live.munir.ly/proxy/almunirtip/stream
+#EXTINF:-1 tvg-id="bd31171c-26ef-4ae0-abe2-c14b3d140486" tvg-logo="https://awwabradio.com/icon-512.png" group-title="Libya | Tripoli | Tripoli",Awwab Quran Radio Tripoli - إذاعة أوّاب (أواب، اواب، اوّاب) - القرآن الكريم - طرابلس
+https://awwabradio.com/tripoli
+#EXTINF:-1 tvg-id="08630ae6-4716-4ed7-8907-fe74ee8e769e" tvg-logo="https://awwabradio.com/icon-zaman.png" group-title="Libya | Tripoli | Tripoli",أوّاب زمان طرابلس - مشايخ الإذاعة القديمة: عبد الباسط والمنشاوي والحصري (أوّاب زمان، أواب زمان، اواب زمان، اوّاب زمان) - Awwab Classic Quran Tripoli
+https://awwabradio.com/tripoli-z
+#EXTINF:-1 tvg-id="e6a4c133-dff1-4948-a097-d62d244f9735" group-title="Libya | Unknown region | Unknown city",DO FM 100.7
+http://135.181.36.154:8000/stream.mp3
+#EXTINF:-1 tvg-id="549e1853-109f-4ff5-9cb3-c5c5a43d0933" group-title="Libya | Unknown region | Unknown city",Libya Tamazight 95.1 FM
+https://eu10.fastcast4u.com:15060/;
+#EXTINF:-1 tvg-id="d42cb646-0c16-11e9-a80b-52543be04c81" group-title="Libya | Unknown region | Unknown city",Libyana Hits FM
+http://proxima.shoutca.st:8946/stream
+#EXTINF:-1 tvg-id="f4760997-5989-4730-a6f8-e416a9da18f8" group-title="Libya | Unknown region | Unknown city",Radio Alwasat
+https://streams.radio.co/sd0daa78c9/listen
+#EXTINF:-1 tvg-id="bd69af69-d7ab-40c6-8af5-85f8d0e54975" group-title="Libya | Unknown region | Unknown city",Sahab 88.9 FM
+https://stream.zeno.fm/szbokjt2r9ouv
+#EXTINF:-1 tvg-id="95b77d14-e304-44fc-a0c3-9ec18989cd6d" tvg-logo="https://archive.org/download/radiostationlogos/Libya/the-salaf-way-fm-100-3.png" group-title="Libya | Unknown region | Unknown city",The Salaf Way FM 100.3
+https://c14.radioboss.fm:8384/stream
+#EXTINF:-1 tvg-id="b90c0167-61a7-4719-ba42-4993eaff4858" group-title="Libya | Unknown region | Unknown city",إذاعة نور الإيمان المسموعة 105.7 FM
+https://stream.zeno.fm/r6eprdta6nhvv
+#EXTINF:-1 tvg-id="e5619870-9002-4b2c-9f0f-a6e6664a40dd" tvg-logo="https://abs.twimg.com/favicons/twitter.2.ico" group-title="Libya | Unknown region | Unknown city",راديو فنون طرابلس - Radio Arts Tripoli
+https://stream.zeno.fm/z9wfrdpmgg0uv

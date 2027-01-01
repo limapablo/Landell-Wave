@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="b84ffeeb-29ba-4fa2-ba93-73f11a1c00c9" group-title="Myanmar | Ayeyarwady | Unknown city",Cherry FM
+https://cherry.akiyaresearch.com:444/stream/89/
+#EXTINF:-1 tvg-id="01a2ce04-7881-74c0-99c4-cf29bbe9abe4" group-title="Myanmar | Mon | Unknown city",Living Word Radio
+https://stream.zeno.fm/vvv2h7asn18uv
+#EXTINF:-1 tvg-id="b7b3fbc1-890e-4392-a4ed-779d47e4499b" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Myanmar | Sagaing Region | Sagaing",Bluegrass Radio
+https://listen.radioking.com/radio/681745/stream/746185
+#EXTINF:-1 tvg-id="fe3b1ab3-d9eb-4329-9d24-bcc02b1ad170" tvg-logo="https://ui-avatars.com/api/?name=DWG+Radio+Burmese&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Myanmar | Sagaing Region | Sagaing",DWG Radio Burmese
+https://server32349.streamplus.de/?type=http&nocache=227
+#EXTINF:-1 tvg-id="01a2ce04-89b6-71ea-b356-313e393e8030" group-title="Myanmar | Unknown region | Unknown city",Arakan FM
+https://stream.zeno.fm/p9k212xkp2zuv
+#EXTINF:-1 tvg-id="01a2ce04-8113-775c-a54f-0dae652ef341" group-title="Myanmar | Unknown region | Unknown city",Burma Revolution Radio
+https://stream.zeno.fm/00m4g8wr1p8uv
+#EXTINF:-1 tvg-id="01a2ce04-8173-7305-95ab-eb75a9535b24" group-title="Myanmar | Unknown region | Unknown city",Dhamma
+https://stream.zeno.fm/v3awsfmhnchvv
+#EXTINF:-1 tvg-id="84cb575d-42bb-42e0-bed7-b1190bb9a8b6" tvg-logo="https://www.streamplus.de/img/favico.ico" group-title="Myanmar | Unknown region | Unknown city",DWG Radio Bumese
+http://server32349.streamplus.de/;?type=http&#038;nocache=227
+#EXTINF:-1 tvg-id="01a2ce04-7924-74fe-9587-4b27f801fa25" group-title="Myanmar | Unknown region | Unknown city",friends FM
+https://stream.zeno.fm/rtt1xsez338uv
+#EXTINF:-1 tvg-id="01a2ce04-78df-715b-ba81-c67ef978f45d" group-title="Myanmar | Unknown region | Unknown city",Karen Gospel Radio
+https://stream.zeno.fm/17ke6qyhtp8uv
+#EXTINF:-1 tvg-id="01a2ce04-6895-7408-9927-bdb3a2f32610" group-title="Myanmar | Unknown region | Unknown city",m.CDM Radio
+https://n13.radiojar.com/mpg5fm68z72vv
+#EXTINF:-1 tvg-id="bb5714c1-ca84-46fe-8a2d-c784738eb5fc" tvg-logo="https://cdn.raddio.net/img/icons/apple-icon-120x120.png" group-title="Myanmar | Unknown region | Unknown city",MandalayFM
+https://edge.mixlr.com/channel/nmtev
+#EXTINF:-1 tvg-id="a47a4545-4af2-4e27-ba03-c254519a5fd7" tvg-logo="https://padamyarfm.com.mm/favicon-32x32.png" group-title="Myanmar | Unknown region | Unknown city",Padamyar FM
+https://stream.zeno.fm/og9btsnj00tuv
+#EXTINF:-1 tvg-id="01a2ce04-789c-756e-b468-89579ce81b92" group-title="Myanmar | Unknown region | Unknown city",Shwe Ayeyar FM
+https://stream.zeno.fm/gvyz1utf4uhvv
+#EXTINF:-1 tvg-id="01a2ce04-80b5-7006-8915-f6a8e0c7ac92" group-title="Myanmar | Unknown region | Unknown city",Sri Ksetra
+https://stream.zeno.fm/pdrht65hgdtuv
+#EXTINF:-1 tvg-id="ca124aec-0174-49c2-abd8-8ffa8e7017b3" group-title="Myanmar | Yangon | Mahlwagon",SarOak Radio
+https://radio.saroak.app/stream

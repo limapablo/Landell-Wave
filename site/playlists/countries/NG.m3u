@@ -1,0 +1,739 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="e312d32e-59b5-4430-9357-6496283a9fe4" group-title="Nigeria | Abia | Ebem Ohafia",Bourdex 97.9 FM Abiriba
+https://a8.asurahosting.com:9080/radio.mp3
+#EXTINF:-1 tvg-id="136df879-9acd-4281-9723-36c73ccbe738" group-title="Nigeria | Abuja Federal Capital Territory | Unknown city",KCity Radio
+https://radio.gotright.net/radio/8010/radio.mp3
+#EXTINF:-1 tvg-id="0bed2842-34a8-44aa-b6e2-2c08cd4a16e3" tvg-logo="https://forwardmystream.com/stations/300/afrofusiongospelradio-5804.jpg" group-title="Nigeria | Akwa Ibom | Abak",Afrofusion Gospel Radio
+https://a10.asurahosting.com:7120/radio.mp3
+#EXTINF:-1 tvg-id="79da1764-c67b-4b3d-816a-3d2df144e372" tvg-logo="https://www.forwardmystream.com/stations/300/obongradio-7110.jpg" group-title="Nigeria | Akwa Ibom | Ikot Akpa Nkuk",Obong University Radio
+https://a10.asurahosting.com:7150/radio.mp3
+#EXTINF:-1 tvg-id="c5201f1c-12f4-4e60-b53c-38591914ed49" group-title="Nigeria | Akwa Ibom | Ikot Ekpene",Afrobeats Rising Radio
+https://radio.nitro-server.uk/listen/frobeatsisingadio/radio.mp3
+#EXTINF:-1 tvg-id="4f54b171-b1bd-4ae8-b819-00d078cc2bca" tvg-logo="https://forwardmystream.com/stations/300/afrobeatsgospelradio-7819.jpg" group-title="Nigeria | Akwa Ibom | Uyo",Afrobeats Gospel Radio
+https://a6.asurahosting.com:8880/radio.mp3
+#EXTINF:-1 tvg-id="e31778fd-6e9b-4f18-9c55-e17068fa7b27" tvg-logo="https://forwardmystream.com/stations/300/softlifeafrofusionradio-6653.jpg" group-title="Nigeria | Akwa Ibom | Uyo",Softlife Afrofusion Radio
+https://a10.asurahosting.com:7540/radio.mp3
+#EXTINF:-1 tvg-id="6b6d9e3b-25d0-46f0-b162-a7625fe0f6a3" tvg-logo="https://techfaculty.ng/radio-icons/icon-192.png" group-title="Nigeria | Anambra | Unknown city",TF Radio
+https://techfaculty.ng/api/public/radio-live.m3u8
+#EXTINF:-1 tvg-id="bbc214d6-207d-4977-a2c0-d3a88df159e1" tvg-logo="https://esanbinoculars.com/wp-content/uploads/2020/11/cropped-esanbinoculars_reallogo1.png" group-title="Nigeria | Edo | Umunede",Esan binoculars
+https://fm.imediaport.com/ebradio
+#EXTINF:-1 tvg-id="619071c3-ee44-4d44-9f19-a7f7b400d78e" group-title="Nigeria | Edo | Unknown city",HOD RADIO
+https://servidor21.brlogic.com:7766/live
+#EXTINF:-1 tvg-id="cdd20cd2-2871-4bd7-9e0f-cd0720064865" group-title="Nigeria | Edo | Unknown city",Inform Me Radio
+http://stream.zeno.fm/ta1fke6sz1zuv
+#EXTINF:-1 tvg-id="4494646d-b2f4-4243-b4ff-8aa14f24b885" group-title="Nigeria | Enugu | Unknown city",Godfrey Okoye University Radio 106.9fm
+https://us5new.listen2myradio.com:2199/stream.php?port=8178
+#EXTINF:-1 tvg-id="0c72b256-d28a-4933-ab35-0257cff2d403" group-title="Nigeria | Enugu | Unknown city",URBAN RADIO ENUGU
+https://edge.mixlr.com/channel/cfldr
+#EXTINF:-1 tvg-id="22f4b96f-a5a9-46b3-bc69-ee60f7cd8f4b" tvg-logo="https://cdn.webtrend.com.ng/files/69cea73b6c0c82.60598310.png" group-title="Nigeria | Imo | Unknown city",1Radio Oguta - Community
+https://fm.imediaport.com/1radio.oguta
+#EXTINF:-1 tvg-id="04185e68-7262-42c3-9956-482574f141b8" tvg-logo="https://on.voha-radio.com.ng/logo.png" group-title="Nigeria | Imo | Unknown city",Voice of Hope Africa
+https://fm.imediaport.com/voha
+#EXTINF:-1 tvg-id="01a2ce93-b61f-7004-88b8-c9b6fff4a6da" tvg-logo="https://abokiyarnishadi.com/storage/branding/logo.jpg" group-title="Nigeria | Kano | Unknown city",Abokiya Nishadi Radio
+https://radio.abokiyarnishadi.com/listen/abokiyar-nishadi/radio.mp3
+#EXTINF:-1 tvg-id="6ac45ba4-971d-4ff5-9616-eb1426f79d7a" group-title="Nigeria | Lagos | Alimosho",Netfirms Radio Live
+https://stream.zeno.fm/varmm92p7x8uv
+#EXTINF:-1 tvg-id="1da93dc5-365a-49b9-8fa8-67a8ce5668f8" tvg-logo="https://zeno.fm/favicon.ico" group-title="Nigeria | Lagos | Makoko",MajorFM
+http://stream.zeno.fm/pkza99xshkhvv
+#EXTINF:-1 tvg-id="40507470-ace1-4637-8548-8173d9aaa3df" group-title="Nigeria | Lagos | Unknown city",Air Gospel
+https://stream.zeno.fm/qkgrhugy908uv
+#EXTINF:-1 tvg-id="f4599800-804a-430d-b47a-534c54b79008" group-title="Nigeria | Lagos | Unknown city",Air Radio
+https://stream.zeno.fm/xu7hp12tzv8uv
+#EXTINF:-1 tvg-id="339d029a-7d9f-480a-ab95-74aea05647d2" tvg-logo="https://bantz.tv/icon-512.png" group-title="Nigeria | Lagos | Unknown city",Bantz Radio
+https://radio.bantz.tv/live.mp3
+#EXTINF:-1 tvg-id="0fd61826-e1b0-4a76-bc31-23f2ec06ac0d" tvg-logo="https://thebeat99.com/wp-content/uploads/2025/11/cropped-BEAT-LOGO-192x192.png" group-title="Nigeria | Lagos | Unknown city",Beat FM Lagos 99.9
+https://beatfmlagos-atunwadigital.streamguys1.com/beatfmlagos/playlist.m3u8
+#EXTINF:-1 tvg-id="fdfd32c3-7612-4d83-acf1-5f7f0bc887db" tvg-logo="https://cdn-radiotime-logos.tunein.com/s297865q.png" group-title="Nigeria | Lagos | Unknown city",Bond 92.9 FM
+https://go.webgateready.com/bondfm
+#EXTINF:-1 tvg-id="057cbae7-dcec-410f-9223-e115314328a4" group-title="Nigeria | Lagos | Unknown city",GoRadio
+https://online.goradio.com.ng/listen/gr/radio.mp3
+#EXTINF:-1 tvg-id="5a084337-ce5d-447c-90e7-c37b049632f9" tvg-logo="https://ugc.production.linktr.ee/d7bdacea-0cb9-4c41-8b78-aaf0a12ef2be_LOKAL-FM-LOGO-1--2-.png?io=true&size=avatar-v3_0" group-title="Nigeria | Lagos | Unknown city",LokalFM - Faith+Afrobeats
+https://lokalfm.radioca.st/stream
+#EXTINF:-1 tvg-id="050bccf6-2ca8-41f9-ad89-66d035c8b779" group-title="Nigeria | Lagos | Unknown city",Metro 97.7 FM
+https://go.webgateready.com/metrofm
+#EXTINF:-1 tvg-id="7567690a-2467-482b-8f72-4029c92df4ec" tvg-logo="https://naija102.com/wp-content/uploads/2022/02/Naija_logo.png" group-title="Nigeria | Lagos | Unknown city",Naija FM 102.7 Lagos
+https://naijafmlagos-atunwadigital.streamguys1.com/naijafmlagos/playlist.m3u8
+#EXTINF:-1 tvg-id="f8d499d5-e223-4a0c-b712-2fb374628e35" tvg-logo="https://nigeriangospelmusic.com.ng/wp-content/uploads/2022/09/NGM-icon.png" group-title="Nigeria | Lagos | Unknown city",Nigerian Gospel Music Radio (MP3)
+http://stream.zeno.fm/3fmqr74a7f8uv
+#EXTINF:-1 tvg-id="fbb6eeb9-e895-4c69-ba15-9442b21dfb4d" tvg-logo="https://rhythm937.com/wp-content/uploads/2023/02/logo-1.png" group-title="Nigeria | Lagos | Unknown city",Rhythm 93.7 FM Lagos
+https://rhythmfmlagos-atunwadigital.streamguys1.com/rhythmfmlagos
+#EXTINF:-1 tvg-id="b1527446-8cab-4e48-aa25-45487b7d90f4" group-title="Nigeria | Lagos | Unknown city",Riseroom FM
+https://riseroom-radio.deerecords001.workers.dev/live.mp3
+#EXTINF:-1 tvg-id="e0d33ffd-b708-42a5-af97-f4d983bc31ae" tvg-logo="https://cdn.shopify.com/s/files/1/0986/9210/4474/files/file_00000000d194824690594d9cdbd1e7d2.png?v=1798231043" group-title="Nigeria | Lagos | Unknown city",Sunshine Empire Radio
+https://region-eu1.tunio.ai/stream/radio-00f9a518-8ff9-451a-87f4-7fbe1954ea22.aac
+#EXTINF:-1 tvg-id="1dfcc339-6292-4bf1-8b21-5c4a099ecd7e" tvg-logo="https://cdn.onlineradiobox.com/img/l/4/6654.v11.png" group-title="Nigeria | Lagos | Unknown city",Wazobia FM: Lagos
+https://wazobiafmlagos951-atunwadigital.streamguys1.com/wazobiafmlagos951
+#EXTINF:-1 tvg-id="be2a77e5-901d-4839-bd91-d5cd1f3f25c0" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Nigeria | Nasarawa State | Wamba",9ja French Radio
+https://listen.radioking.com/radio/639160/stream/702133
+#EXTINF:-1 tvg-id="f6bf96dc-1a4e-484e-b4e9-ef16417c1e5a" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fvoltsradio.com&size=128" group-title="Nigeria | Nasarawa State | Wamba",Apostle Archive Radio
+https://stream.voltsradio.com/listen/the_apostles_archives_radio/radio.mp3
+#EXTINF:-1 tvg-id="7eec030b-a8de-4ba5-a1ce-f53ff30f7fbf" tvg-logo="https://ui-avatars.com/api/?name=BMC+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",BMC Radio
+https://stream.zeno.fm/nbryaaxbdm0uv
+#EXTINF:-1 tvg-id="33a61ed2-3b00-4ab7-9d49-4127aecf7809" tvg-logo="https://ui-avatars.com/api/?name=Complete+Impact+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Complete Impact Radio
+https://stream.zeno.fm/5bde964swk8uv
+#EXTINF:-1 tvg-id="213579b9-d148-4a68-a717-2221e163d904" tvg-logo="https://ui-avatars.com/api/?name=DLWYC+%28Anglican+Communion%29&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",DLWYC (Anglican Communion)
+https://stream.zeno.fm/zh0n3yc6b48uv
+#EXTINF:-1 tvg-id="650cead0-73a6-44b0-a548-931de2651029" tvg-logo="https://ui-avatars.com/api/?name=Eagle+102.5+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Eagle 102.5 FM
+https://stream.zeno.fm/ung8s3rznv8uv
+#EXTINF:-1 tvg-id="ff004bf8-9793-4b92-88f5-5286a18732f5" tvg-logo="https://ui-avatars.com/api/?name=Eagle+Radio+Bauchi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Eagle Radio Bauchi
+https://usa14.fastcast4u.com/proxy/eaglefmbau?mp=%2F1
+#EXTINF:-1 tvg-id="736d84b8-5fff-4d28-a0af-c8587d91e74a" tvg-logo="https://ui-avatars.com/api/?name=Ejigbomekun+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Ejigbomekun Radio
+https://stream.zeno.fm/lfkmyqauslmuv
+#EXTINF:-1 tvg-id="bb5a96a6-1862-4faa-8213-c6aed6a22587" tvg-logo="https://ui-avatars.com/api/?name=FaithLife+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",FaithLife Radio
+https://stream.zeno.fm/ekfhk4jbfvauv
+#EXTINF:-1 tvg-id="3cefac46-0be6-4336-9176-6d6f8f891d76" tvg-logo="https://ui-avatars.com/api/?name=Gelede+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Gelede Radio
+https://s20.reliastream.com/stream/8018
+#EXTINF:-1 tvg-id="b8a13df0-6817-4b93-b946-c7b0c43c7378" tvg-logo="https://ui-avatars.com/api/?name=Gerin+FM+95.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Gerin FM 95.5
+https://stream.zeno.fm/s52ufwun738uv
+#EXTINF:-1 tvg-id="d7a521e8-3e47-4551-bfb8-2479291a191c" tvg-logo="https://ui-avatars.com/api/?name=Gingerh+Theengs+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Gingerh Theengs FM
+https://stream.zeno.fm/w9izpwb62v2vv
+#EXTINF:-1 tvg-id="53e6f0f8-b862-4209-a3f8-eb3d6117acd5" tvg-logo="https://ui-avatars.com/api/?name=Great+Light+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Great Light Radio
+https://stream.zeno.fm/n7dcphg4i0quv
+#EXTINF:-1 tvg-id="177037a7-c782-4a01-be5e-3be9fbf79991" tvg-logo="https://ui-avatars.com/api/?name=Hit+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Hit Fm
+https://stream2.voltsradio.com/listen/hit_95.9fm/radio.mp3
+#EXTINF:-1 tvg-id="6e847f38-e1e8-4ded-bfe6-2637fc5d2044" tvg-logo="https://ui-avatars.com/api/?name=Innword+Revival+Now+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Innword Revival Now Radio
+https://edge.mixlr.com/channel/peweq
+#EXTINF:-1 tvg-id="96b4c38c-c741-4090-b1a6-eb15d9b78a4f" tvg-logo="https://ui-avatars.com/api/?name=J+Fm+Radio+95.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",J Fm Radio 95.5
+https://stream.zeno.fm/z699c90knxhvv
+#EXTINF:-1 tvg-id="fb7150a9-ecd1-4ce9-be6d-db6e4e2601b4" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Nigeria | Nasarawa State | Wamba",KAM Radio
+https://listen.radioking.com/radio/587294/stream/647783
+#EXTINF:-1 tvg-id="9b4bb606-8cda-49c7-b50a-c8302a8ec8c5" tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fvisual.shoutca.st&size=128" group-title="Nigeria | Nasarawa State | Wamba",Karis Radio
+https://visual.shoutca.st/stream/karis/stream
+#EXTINF:-1 tvg-id="7a9e20f7-4f71-4477-bbf7-504f5b54341f" tvg-logo="https://ui-avatars.com/api/?name=LeadershipRadio+Africa&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",LeadershipRadio Africa
+https://stream.zeno.fm/mph9pn11af1tv
+#EXTINF:-1 tvg-id="7961813b-c2c4-4261-b693-ae320cc6562a" tvg-logo="https://ui-avatars.com/api/?name=Lsbnetwork&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Lsbnetwork
+https://stream.zeno.fm/nv1zxtbruy8uv
+#EXTINF:-1 tvg-id="5abc4b1b-b2a3-4d2a-a1ef-e8670a634ff5" tvg-logo="https://ui-avatars.com/api/?name=Sobi+101.9+fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Sobi 101.9 fm
+https://stream.zeno.fm/si0ecanwsm4vv
+#EXTINF:-1 tvg-id="c0bb11e6-702a-48be-8d09-545433a7c15f" tvg-logo="https://ui-avatars.com/api/?name=Spicy+Sauce+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Spicy Sauce Radio
+https://stream.zeno.fm/kuduzuopabitv
+#EXTINF:-1 tvg-id="da060c55-8724-41fa-b4bd-55c46b342561" tvg-logo="https://ui-avatars.com/api/?name=Star+Fm+101.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Star Fm 101.5
+https://s2.free-shoutcast.com/stream/18112
+#EXTINF:-1 tvg-id="b2b9511f-20e8-423d-bfce-3154c5fd024f" tvg-logo="https://ui-avatars.com/api/?name=Sunshine+FM+Yola&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Sunshine FM Yola
+https://eu1.fastcast4u.com/proxy/sunshineyola?mp=%2F1
+#EXTINF:-1 tvg-id="ab0ce884-9a9f-4254-881b-780706776b01" tvg-logo="https://ui-avatars.com/api/?name=Super+96.3+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Super 96.3 FM
+https://radio.superfm963.com/proxy/superfmijebu/stream
+#EXTINF:-1 tvg-id="bf9fa487-8b57-47f3-9efe-540f8f5279a8" tvg-logo="https://ui-avatars.com/api/?name=The+Coded+Radio+Station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",The Coded Radio Station
+https://stream.zeno.fm/6ukexvkz6k0uv
+#EXTINF:-1 tvg-id="0f5c0cbf-580b-4179-ad33-257da71e1920" tvg-logo="https://ui-avatars.com/api/?name=The+Thresh+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",The Thresh Online
+https://mars.streamerr.co/8036/stream
+#EXTINF:-1 tvg-id="68e728cc-aa80-4d63-9880-8f9369375217" tvg-logo="https://ui-avatars.com/api/?name=ThrowbackRadio9ja&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",ThrowbackRadio9ja
+https://stream.zeno.fm/568yfwna2rhvv
+#EXTINF:-1 tvg-id="fab55e38-42db-452c-b9d2-36fe922f879e" tvg-logo="https://ui-avatars.com/api/?name=TMC+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",TMC Radio
+https://stream.zeno.fm/ywf2an9go2cvv
+#EXTINF:-1 tvg-id="019c91a3-899f-4c1c-916d-d3efcaee8515" tvg-logo="https://ui-avatars.com/api/?name=Vogue+Play+NG&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Vogue Play NG
+https://stream.zeno.fm/1bec6eab508uv
+#EXTINF:-1 tvg-id="7614fcf2-9167-456a-bfd6-cf49e4fa0866" tvg-logo="https://ui-avatars.com/api/?name=WeradionLineStudio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",WeradionLineStudio
+https://stream.zeno.fm/d2r3s47k1wzuv
+#EXTINF:-1 tvg-id="6d5dfb82-fccc-4e64-9d62-9d88328b247a" tvg-logo="https://ui-avatars.com/api/?name=Zed+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Nigeria | Nasarawa State | Wamba",Zed Radio
+https://stream.zeno.fm/pk0hlxe7b3vuv
+#EXTINF:-1 tvg-id="cc6525f6-7b80-45b4-a964-37d432b92ca4" group-title="Nigeria | Ogun | Itori",EAGLE 7 SPORTS RADIO 103.7 FM
+https://eagle7fm-atunwadigital.streamguys1.com/eagle7fm
+#EXTINF:-1 tvg-id="d07ddfa8-c966-4ab7-8eec-fcec1aaeb798" group-title="Nigeria | Ogun | Unknown city",Tatafo FM
+https://pro06.caster.fm:8050/radio
+#EXTINF:-1 tvg-id="6f8b706b-866c-4d14-ac07-b752d2e38b2d" tvg-logo="https://od.lk/s/NjJfNTI0Mjg3NDVf/TroveRadioGif2.gif" group-title="Nigeria | Osun | Unknown city",Trove Radio Station
+https://stream.zeno.fm/c4ghegiwnkcvv
+#EXTINF:-1 tvg-id="01a2d024-8d46-74a9-9a0f-df92b33cc28e" tvg-logo="https://zenoimages.s3.us-west-001.backblazeb2.com/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICghfrJ9QsMCxIOU3RhdGlvblByb2ZpbGUYgICgpcuLqQsMogEEemVubw/images/logo" group-title="Nigeria | Osun State | Osogbo",Rave FM Osogbo
+https://stream.zeno.fm/uuk8dubhg6quv
+#EXTINF:-1 tvg-id="d9a0de1e-a4cb-481f-a414-556d02b7838d" group-title="Nigeria | Oyo | Ibadan",Crest 91.1 FM Ibadan
+https://stream.zeno.fm/qvudrrg5tasvv
+#EXTINF:-1 tvg-id="452583ed-c5e2-42d3-a1a1-f93096652e41" tvg-logo="https://diamondfm.net/favicon.ico" group-title="Nigeria | Oyo | Ibadan",Diamond 101.1 FM
+https://cast1.asurahosting.com/proxy/brightb1/stream
+#EXTINF:-1 tvg-id="55ab608a-ecda-40bb-8d53-2e1aba5e3483" tvg-logo="https://i0.wp.com/www.freshfmnigeria.com/wp-content/uploads/2019/05/FreshFM-Nigeria1-300x144.png?fit=192,92&ssl=1" group-title="Nigeria | Oyo | Ibadan",Fresh 105.9 FM Ibadan
+https://stream.zenolive.com/e9x2n97b9uduv
+#EXTINF:-1 tvg-id="b7995f3e-dba9-473b-aaf5-8ce0e0596911" group-title="Nigeria | Oyo | Oyo",Ajísebí Òyó Radio
+https://stream-178.surfernetwork.com/v3geyw3zrzzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2M2dleXczenJ6enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI1X2lERXMxNlM5aW1pZzZCVUJfdlNBIiwiaWF0IjoxNzg4MDI2MjcwLCJleHAiOjE3ODgwMjYzMzB9.2JhqLINyX56HaZQucxs5wn7_PDNbhZCwN_sNvvbYdk8
+#EXTINF:-1 tvg-id="f69afbf3-fc53-44d1-b0ec-69911f350705" tvg-logo="https://splashfm1055.com/img/logo.png" group-title="Nigeria | Oyo | Unknown city",Splash FM 105.5
+https://edge.mixlr.com/channel/cfeki
+#EXTINF:-1 tvg-id="65e1fb3e-efa9-4698-9ebc-972f03776eba" group-title="Nigeria | Oyo | Unknown city",YES 101.7 FM
+https://stream.zenolive.com/kqgbf9g3mfhvv
+#EXTINF:-1 tvg-id="7e66acae-0f86-4d20-ba2a-b79909df9c47" group-title="Nigeria | Oyo | Unknown city",Yes FM 101.7
+https://stream.zeno.fm/kqgbf9g3mfhvv
+#EXTINF:-1 tvg-id="088c9ccb-aa90-4de1-a019-21a7cf40b039" tvg-logo="https://1radio.ng/assets/img/logo/favicon.png" group-title="Nigeria | Rivers | Okwe",1Radio International
+https://fm.imediaport.com/1radio
+#EXTINF:-1 tvg-id="14a5fe2f-8b82-4a15-ae75-128413aa3414" tvg-logo="https://cdn.webtrend.com.ng/files/6a4b86128cede2.43019840.jpg" group-title="Nigeria | Rivers | Unknown city",1Radio Ikwerre
+https://fm.imediaport.com/ikwerre
+#EXTINF:-1 tvg-id="955ca3bd-f1a4-413f-94e0-4368d8c9ab18" tvg-logo="https://cdn.webtrend.com.ng/files/6a455d107144a1.13154008.jpg" group-title="Nigeria | Rivers | Unknown city",Hope Radio
+https://fm.imediaport.com/theark
+#EXTINF:-1 tvg-id="d529453c-08b3-42bb-bb65-4e95b43c9178" tvg-logo="https://radio.interspacemusic.com/assets/iss-logo.png" group-title="Nigeria | Rivers | Unknown city",InterSpace Sound System
+https://radio.interspacemusic.com/stream.mp3
+#EXTINF:-1 tvg-id="21087b19-1be8-41ec-a476-c7d6ca34baa4" tvg-logo="https://cdn.webtrend.com.ng/files/69f7713c86f6a9.46465160.jpg" group-title="Nigeria | Unknown region | Unknown city",1Radio Pitakwa - Port Harcourt City
+https://fm.imediaport.com/pitakwa
+#EXTINF:-1 tvg-id="fd4dc94c-9a50-493d-9258-cdd61a40d7f4" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/abim-radio.png" group-title="Nigeria | Unknown region | Unknown city",Abim Radio
+https://stream.zeno.fm/zmvhwhtzgxxtv
+#EXTINF:-1 tvg-id="061243bf-2cf8-43a4-99db-73b8aeae9fbf" group-title="Nigeria | Unknown region | Unknown city",Adamimogo 103.1 FM Abeokuta
+https://stream.zeno.fm/jnoqkv2xrryuv
+#EXTINF:-1 tvg-id="8c1726be-9cc4-44a5-9921-73a9f19f0b62" group-title="Nigeria | Unknown region | Unknown city",Adamimogo 105.1 FM
+https://stream.zeno.fm/c8xmldkzb0wuv
+#EXTINF:-1 tvg-id="22185840-f3ac-489b-bfe5-020171a4f970" tvg-logo="https://i0.wp.com/adamimogofm.com/wp-content/uploads/2022/12/logo-removebg-preview-2.png?w=494&ssl=1" group-title="Nigeria | Unknown region | Unknown city",Adamimogo FM
+http://stream.zeno.fm/sywy4vua6zhvv
+#EXTINF:-1 tvg-id="ce392f0b-c05d-4267-adc9-7d1dfe1c01be" group-title="Nigeria | Unknown region | Unknown city",Afinju 90.7 FM
+https://stream.aiir.com/jexmdfaux25vv
+#EXTINF:-1 tvg-id="90dbd426-d83f-4a20-aeca-d418d62284d1" group-title="Nigeria | Unknown region | Unknown city",Agate Radio 95.5 FM
+https://radio.dananini.com/listen/agate_radio/radio.mp3
+#EXTINF:-1 tvg-id="4cfc2c63-c4a5-4400-b92e-3c05a2247632" group-title="Nigeria | Unknown region | Unknown city",Agidigbo 88.7 FM
+https://a9.asurahosting.com/listen/agidigbo_88.7_fm/radio.mp3
+#EXTINF:-1 tvg-id="a5cffb22-655f-4beb-9db7-1abdc9e0a6a2" group-title="Nigeria | Unknown region | Unknown city",Agunbe Radio
+https://stream.zeno.fm/hzb51gjqcuftv
+#EXTINF:-1 tvg-id="8f96ccad-21f6-4584-a9aa-383cb7a7a41c" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/aim-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",AIM FM
+https://stream.zeno.fm/aa6czyqdczitv
+#EXTINF:-1 tvg-id="de168f50-d218-4047-b01e-cbbc45333072" group-title="Nigeria | Unknown region | Unknown city",Ajumose Radio
+https://stream.zeno.fm/qd300jymwryvv
+#EXTINF:-1 tvg-id="86a9e02d-ae0c-4842-ac5c-b6c5dc3393d1" group-title="Nigeria | Unknown region | Unknown city",Akorede Radio
+https://stream.zeno.fm/bi6d7ostz2xvv
+#EXTINF:-1 tvg-id="232dcae2-2221-4bd9-8ab9-3120f32f1a02" group-title="Nigeria | Unknown region | Unknown city",Alfijir Radio 93.1 Sokoto
+https://stream.zeno.fm/kpjwzvjjhuutv
+#EXTINF:-1 tvg-id="9d6f2fd0-1c9c-4617-9448-0838d17ba9fb" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/almond-94-3-fm-ibadan.png" group-title="Nigeria | Unknown region | Unknown city",Almond 94.3 FM Ibadan
+https://centova57.instainternet.com/proxy/almond?mp=/stream
+#EXTINF:-1 tvg-id="54dc7a1e-b274-4cf0-9cde-7671de39e0c1" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/alsiyada-hausa.png" group-title="Nigeria | Unknown region | Unknown city",Alsiyada - Hausa
+https://tijaniyyah.asuscomm.com:8000/stream/9/
+#EXTINF:-1 tvg-id="de59c3c5-b574-47ef-a3d2-510dbe72a265" group-title="Nigeria | Unknown region | Unknown city",Amana FM 98.1
+https://stream.zeno.fm/tu7usew49bxuv
+#EXTINF:-1 tvg-id="d46c17d1-a462-4fa0-8544-bae12c95a602" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/amen-radio.png" group-title="Nigeria | Unknown region | Unknown city",Amen Radio
+http://eu3.fastcast4u.com:5942/;
+#EXTINF:-1 tvg-id="3b8a946f-19ad-4e15-a090-603948abeb1a" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/ammasco-radio-90-7-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Ammasco Radio 90.7 FM
+https://stream.zeno.fm/sjrarxm3vneuv
+#EXTINF:-1 tvg-id="2e3e107a-0423-4a14-830d-7f7857cdea3d" group-title="Nigeria | Unknown region | Unknown city",Amuludun FM 99.1
+https://centova57.instainternet.com/proxy/amuludun?mp=/stream
+#EXTINF:-1 tvg-id="278f22fb-20e1-4079-a0f6-56360cc45f8f" group-title="Nigeria | Unknown region | Unknown city",Apala Radio
+https://stream.zeno.fm/fqcszwwxra0uv
+#EXTINF:-1 tvg-id="70228c26-6d55-4d67-8bba-d7ca87edb9e7" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/approval-radio.png" group-title="Nigeria | Unknown region | Unknown city",Approval Radio
+https://tv.bigicloud.com/8006/stream
+#EXTINF:-1 tvg-id="dc023a9d-747a-4e4b-b57c-d12b7fa1532f" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/aranmoleti-oso-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Aranmoleti Oso FM
+https://stream.zeno.fm/ziw4cij8akxvv
+#EXTINF:-1 tvg-id="60424633-5420-425b-8bc0-12ee4bea14e5" group-title="Nigeria | Unknown region | Unknown city",Area 93.5 FM
+https://areafm-atunwadigital.streamguys1.com/areafm
+#EXTINF:-1 tvg-id="bc023fe5-9932-46b2-8f7a-11c2bff62500" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/arewa-radio.png" group-title="Nigeria | Unknown region | Unknown city",Arewa Radio
+https://arewa931-atunwadigital.streamguys1.com/arewa931
+#EXTINF:-1 tvg-id="c3bcde73-d8dd-432f-8866-4c94db91ae57" group-title="Nigeria | Unknown region | Unknown city",Aso Radio 93.5
+https://stream.zeno.fm/beodzekvvgouv
+#EXTINF:-1 tvg-id="811ce404-fde6-450c-ae31-21a762671f1c" tvg-logo="https://cdn.onlineradiobox.com/img/l/6/90406.v10.png" group-title="Nigeria | Unknown region | Unknown city",Awoko Radio
+http://node-05.zeno.fm/tqq99en94v8uv
+#EXTINF:-1 tvg-id="fc9bc7ee-5f08-4df3-9103-46dd0a4a42f4" group-title="Nigeria | Unknown region | Unknown city",Ayekooto 88.3 FM
+https://stream.zeno.fm/s0ukxwtdf0hvv
+#EXTINF:-1 tvg-id="f3595b02-56b4-46c9-b2fb-67d568240d25" group-title="Nigeria | Unknown region | Unknown city",Badeggi Radio 90.1 FM
+https://stream.zeno.fm/q38pma9k9hhvv
+#EXTINF:-1 tvg-id="4e584643-b09e-4a00-a537-42b89d0d81c2" group-title="Nigeria | Unknown region | Unknown city",Bass 99.3 FM
+https://stream.zeno.fm/ptsjr0hkcihtv
+#EXTINF:-1 tvg-id="5f7cb50b-b5ba-4247-9d19-7144fc8a83ba" group-title="Nigeria | Unknown region | Unknown city",Beat FM 99.9
+https://beatfmph-atunwadigital.streamguys1.com/beatfmph
+#EXTINF:-1 tvg-id="c7627225-d229-49ab-8a47-49375858a267" group-title="Nigeria | Unknown region | Unknown city",Bigheart 92.1 FM Asaba
+https://stream.zeno.fm/dkhppzp2hsetv
+#EXTINF:-1 tvg-id="2beef6fa-7571-4f1d-b33d-ab421a78bcaf" group-title="Nigeria | Unknown region | Unknown city",Blast 98.3 FM Urban
+https://stream.zeno.fm/94a8u4h2uhhvv
+#EXTINF:-1 tvg-id="812c0692-05e2-4c9e-97b5-8b0061d2db23" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/borno-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Borno FM
+https://radio.sternhost.com:8300/radio.mp3
+#EXTINF:-1 tvg-id="d6912442-441c-4e0e-9ef6-db713b1828fd" group-title="Nigeria | Unknown region | Unknown city",Bounce 89.1 FM
+https://stream.brainioustech.com/listen/bounce_89.1fm/radio.mp3
+#EXTINF:-1 tvg-id="cdb2fdd6-6651-4f9b-bf8a-eb5ec1ff08ae" group-title="Nigeria | Unknown region | Unknown city",Brave 91.1 FM
+https://stream.zeno.fm/bh5etnuqkqmuv
+#EXTINF:-1 tvg-id="4aacd6c3-37aa-44f0-a7bf-2596bb80d40b" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/brc-radio-bauchi.jpg" group-title="Nigeria | Unknown region | Unknown city",BRC Radio Bauchi
+https://golive.abdultechltd.com/listen/brc_radio_bauchi/radio.mp3
+#EXTINF:-1 tvg-id="8c769d48-431a-4a40-9559-252d6e6d40c1" group-title="Nigeria | Unknown region | Unknown city",Bride Radio
+https://usa7.fastcast4u.com/proxy/thebride?mp=/1
+#EXTINF:-1 tvg-id="a18bea18-7444-42a5-a723-44c018298199" group-title="Nigeria | Unknown region | Unknown city",Bright 98.7 FM Abuja
+https://stream.zeno.fm/9ai1bvgwammtv
+#EXTINF:-1 tvg-id="28ae231c-9c64-45f2-a83b-16b22853a58a" group-title="Nigeria | Unknown region | Unknown city",Brothers FM 90.5
+https://ascella.streamerr.co/listen/enoch_radio_95/radio.mp3
+#EXTINF:-1 tvg-id="85597e6c-84b1-42be-b0a6-17049da1f701" group-title="Nigeria | Unknown region | Unknown city",Bubble 89.2 FM
+https://stream.zeno.fm/hb4cewut6qjvv
+#EXTINF:-1 tvg-id="dd020de3-2068-4ff3-8f93-b8821c732fe0" group-title="Nigeria | Unknown region | Unknown city",Canaan City 99.5 FM
+https://stream.zeno.fm/70h6wiobd52tv
+#EXTINF:-1 tvg-id="a6cbe2ad-317f-4114-99fc-31aa18acf7a9" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/cfaith-radio.png" group-title="Nigeria | Unknown region | Unknown city",CFaith Radio
+https://cfaith.radioca.st/stream/
+#EXTINF:-1 tvg-id="74322aea-a862-4414-8d6e-0ff0420682f0" group-title="Nigeria | Unknown region | Unknown city",Champion 90.7 FM
+https://stream.zeno.fm/oitwbkzlfk0tv
+#EXTINF:-1 tvg-id="a0c588ac-c82a-44f6-add7-28c4334fb3fa" group-title="Nigeria | Unknown region | Unknown city",CheckEdgar Radio
+https://radio.checkedgar.com/stream
+#EXTINF:-1 tvg-id="aec6b964-4c8b-4797-95f0-830359720496" group-title="Nigeria | Unknown region | Unknown city",Choice 93.3 FM Agba Community
+https://a11.asurahosting.com/listen/choicefm/radio.mp3
+#EXTINF:-1 tvg-id="b7d44bc3-5174-4cd8-8d99-b09d44be5e3b" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/choice-97-1-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Choice 97.1 FM
+https://stream.zeno.fm/k7yqxpjgotctv
+#EXTINF:-1 tvg-id="a3207963-fdcf-4cc6-bdff-08b64893f7d9" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/christovibes.png" group-title="Nigeria | Unknown region | Unknown city",Christovibes
+https://c14.radioboss.fm:8037/stream
+#EXTINF:-1 tvg-id="5e2ecc4d-df74-469c-94d1-2045e6fec0ef" group-title="Nigeria | Unknown region | Unknown city",Citizens Voice 97.1 FM
+https://stream3.voltsradio.com/listen/citizens_voice/radio.mp3
+#EXTINF:-1 tvg-id="a6d39217-d14f-42c5-920f-94618cda4cad" group-title="Nigeria | Unknown region | Unknown city",City FM 105.1
+https://city1051-atunwadigital.streamguys1.com/city1051
+#EXTINF:-1 tvg-id="d9905462-8958-4272-81a1-a744b4a5376b" group-title="Nigeria | Unknown region | Unknown city",City Radio 89.7 FM
+https://stream.zeno.fm/1rtopmpcmdqvv
+#EXTINF:-1 tvg-id="1b298234-564b-46ac-aa6a-a4fd6f3b81e9" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/classic-fm-94-3-abuja.png" group-title="Nigeria | Unknown region | Unknown city",Classic FM 94.3 Abuja
+https://classicfmabuja-atunwadigital.streamguys1.com/classicfmabuja
+#EXTINF:-1 tvg-id="396583bd-cbf9-4338-ad49-b7da5d92a773" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/clean-cooking-radio.png" group-title="Nigeria | Unknown region | Unknown city",Clean Cooking Radio
+https://a6.asurahosting.com:9470/radio.mp3
+#EXTINF:-1 tvg-id="d0ac5dcf-be57-490c-9730-5471d3ed3ff1" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/cleanbeat-91-5-fm.png" group-title="Nigeria | Unknown region | Unknown city",Cleanbeat 91.5 FM
+https://a5.asurahosting.com:8500/radio.mp3
+#EXTINF:-1 tvg-id="9d5e506d-ef2d-49d5-b640-ef14463a2785" group-title="Nigeria | Unknown region | Unknown city",Click Naija
+https://cast1.asurahosting.com/proxy/clicknai/stream
+#EXTINF:-1 tvg-id="92e7f1c4-a911-4f13-85f3-ec69c2ee9af5" tvg-logo="https://cdn.onlineradiobox.com/img/l/3/6733.v14.png" group-title="Nigeria | Unknown region | Unknown city",Cool FM
+https://coolfmlagos969-atunwadigital.streamguys1.com/coolfmlagos969
+#EXTINF:-1 tvg-id="c7df9ab6-ef2b-4bab-bf73-a13ec3b1d352" group-title="Nigeria | Unknown region | Unknown city",Cool FM 95.9 Port-Harcourt
+https://coolfmharcourt959-atunwadigital.streamguys1.com/coolfmharcourt959
+#EXTINF:-1 tvg-id="a8eb6679-9954-49a9-a7a8-bcb9597b93da" group-title="Nigeria | Unknown region | Unknown city",Cool FM Kano 96.9
+https://coolfmkano969-atunwadigital.streamguys1.com/coolfmkano969
+#EXTINF:-1 tvg-id="345a915d-e76f-48d3-85af-8da066083ec3" group-title="Nigeria | Unknown region | Unknown city",CRBC 105.5 FM
+https://c2.radioboss.fm:9078/stream
+#EXTINF:-1 tvg-id="8b19b64c-c577-4895-bb5b-4d862615d9f9" group-title="Nigeria | Unknown region | Unknown city",Crest 106.1 FM Akure
+https://stream.zeno.fm/9cgtkwg3teruv
+#EXTINF:-1 tvg-id="e2fa6330-9155-43df-b6f0-906639d61dd2" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/dala-fm-88-5-kano.jpg" group-title="Nigeria | Unknown region | Unknown city",Dala FM 88.5 Kano
+https://stream.zeno.fm/9zdvuszaanzuv
+#EXTINF:-1 tvg-id="3e70faba-39e5-4bc6-959b-b22367b28941" group-title="Nigeria | Unknown region | Unknown city",DCLM Radio Igbo
+https://airtime.dclm.org/radio/8090/igbo
+#EXTINF:-1 tvg-id="c60878b9-8b0f-4d2c-9fc6-6fd4af5935f3" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/democracy-radio-104-9-fm.png" group-title="Nigeria | Unknown region | Unknown city",Democracy Radio 104.9 FM
+https://democradio-bapson.radioca.st/stream
+#EXTINF:-1 tvg-id="262bb891-c313-4c11-970b-37e182284c69" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/destiny-radio.png" group-title="Nigeria | Unknown region | Unknown city",Destiny Radio
+https://radio.sternhost.com/listen/destiny_radio/radio.mp3
+#EXTINF:-1 tvg-id="322ffde1-a78f-4a3f-bfb4-eda54f378cc6" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/6820.v12.png" group-title="Nigeria | Unknown region | Unknown city",Domi Radio
+http://radio.shoutcastmedia.net:8302/
+#EXTINF:-1 tvg-id="29dc92fd-eaf8-4dcf-b02f-66e9513527af" group-title="Nigeria | Unknown region | Unknown city",Dominion 106.1 FM
+https://stream.zeno.fm/pqpqbcgxpfhvv
+#EXTINF:-1 tvg-id="8bc24e4d-7413-4062-94af-b3f9883ce1cb" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/dominion-mandate-radio.png" group-title="Nigeria | Unknown region | Unknown city",Dominion Mandate Radio
+https://listen.radioking.com/radio/907571/stream/978336
+#EXTINF:-1 tvg-id="95304d6a-f0b9-416c-bee3-0223eaf76d72" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/don-bosco-radio.png" group-title="Nigeria | Unknown region | Unknown city",Don Bosco Radio
+https://streamer.radio.co/sedebce8e9/listen
+#EXTINF:-1 tvg-id="f75104b7-6c7a-4b52-87cf-1e999388371e" tvg-logo="https://www.dciradio.org/favicon.ico" group-title="Nigeria | Unknown region | Unknown city",Dream Center Internet Radio
+https://admin.dciradio.org/radio/8010/radio.mp3
+#EXTINF:-1 tvg-id="8cd3c33e-eddb-4306-b16c-0b5991f2290a" group-title="Nigeria | Unknown region | Unknown city",Eagles FM 102.3
+https://www.eaglesfm.com/streaminglinkforapp
+#EXTINF:-1 tvg-id="15dbc10d-36fd-40d1-9f98-6c06e37f0104" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/ebbc-salt-98-1-fm.png" group-title="Nigeria | Unknown region | Unknown city",EBBC Salt 98.1 FM
+https://a4.asurahosting.com:8270/radio.mp3
+#EXTINF:-1 tvg-id="f5ad2f6d-5ed0-4b10-9747-1288c18df925" group-title="Nigeria | Unknown region | Unknown city",Ebi Nla Radio 102.3 FM
+https://radio.sternhost.com:8290/radio.mp3
+#EXTINF:-1 tvg-id="7e35d39e-27a5-42e5-bb8b-4b3c8dc70112" group-title="Nigeria | Unknown region | Unknown city",Echo FM 100.7
+https://stream.zeno.fm/dbiuhitu0gzvv
+#EXTINF:-1 tvg-id="7d634749-104d-4d00-9552-a8499cbf5559" group-title="Nigeria | Unknown region | Unknown city",Ekiti Radio 91.5 FM
+https://cast5.asurahosting.com/proxy/myplanet/stream?type=http
+#EXTINF:-1 tvg-id="8f5f00da-40b2-4249-b4b7-578d893cb3f7" group-title="Nigeria | Unknown region | Unknown city",EKO 89.7 FM
+https://azstream.elektranbroadcast.com/listen/eko897/radio.mp3
+#EXTINF:-1 tvg-id="63703959-9461-4f99-8713-ba681c74a417" group-title="Nigeria | Unknown region | Unknown city",Empire Radio 104.5 FM
+https://radio.sternhost.com:8190/radio.mp3
+#EXTINF:-1 tvg-id="0cdfdbb0-2634-48de-b89d-aaa94496184f" group-title="Nigeria | Unknown region | Unknown city",ESBS - Sunrise FM 96.1
+https://cast3.asurahosting.com/proxy/esbsfmen/stream
+#EXTINF:-1 tvg-id="febceb24-b943-4f7e-a086-985fd231bc39" group-title="Nigeria | Unknown region | Unknown city",Express Radio FM 90.3
+https://expressfm-bapson.radioca.st/stream
+#EXTINF:-1 tvg-id="416b6e0e-34a6-40cd-9176-1cfccdb68475" group-title="Nigeria | Unknown region | Unknown city",Faaji 106.5 FM Lagos
+https://stream.zeno.fm/kqvlfcbv81uvv
+#EXTINF:-1 tvg-id="e9c78aa3-02a0-4b04-8f72-08ebeb8006cb" group-title="Nigeria | Unknown region | Unknown city",Faati Okodoro Radio
+https://radio.i-churchresources.com/listen/faati_okodoro/radio.mp3
+#EXTINF:-1 tvg-id="ba1d6028-afa3-40e2-be5f-99e635943eee" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/fad-fm-93-1.png" group-title="Nigeria | Unknown region | Unknown city",FAD FM 93.1
+https://radio.gotright.net/radio/8030/radio.mp3
+#EXTINF:-1 tvg-id="e9ddbae2-aa14-4567-9034-6e5124bf9309" group-title="Nigeria | Unknown region | Unknown city",Faith to Faith Radio
+http://s3.voscast.com:9640/;stream1610091470088/1
+#EXTINF:-1 tvg-id="50ce62be-9b6f-488d-8a1d-988724ab0be0" group-title="Nigeria | Unknown region | Unknown city",Family FM 88.5
+https://s12.myradiostream.com:17286/listen.mp3
+#EXTINF:-1 tvg-id="fe6dcf7a-a152-488d-948f-47ba65b73361" group-title="Nigeria | Unknown region | Unknown city",Family Love FM 97.7 Port Harcourt
+https://stream.zeno.fm/kbbu9vuq65rtv
+#EXTINF:-1 tvg-id="ee34d612-51cf-4531-b902-63f00fa13777" group-title="Nigeria | Unknown region | Unknown city",Flo FM 94.9
+https://stream.zeno.fm/kmm30dbskeruv
+#EXTINF:-1 tvg-id="ef8c8458-c46c-44c8-aa98-e510549c4c4c" group-title="Nigeria | Unknown region | Unknown city",Flow FM 92.7
+https://cast5.asurahosting.com/proxy/flowfmfe/stream
+#EXTINF:-1 tvg-id="37d63baa-2bfb-4971-b2a3-464ca8f009a9" group-title="Nigeria | Unknown region | Unknown city",Fly 104.9 FM
+https://azstream.elektranbroadcast.com/listen/fly1049/radio.mp3
+#EXTINF:-1 tvg-id="a1fb7b13-f897-4086-8f84-5e15c2437bad" group-title="Nigeria | Unknown region | Unknown city",Fortis Radio 9
+https://stream.zeno.fm/r7wyswgxrnhvv
+#EXTINF:-1 tvg-id="b659353c-083d-4bcc-8b24-1bb29f690588" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/freedom-radio-kano.png" group-title="Nigeria | Unknown region | Unknown city",Freedom Radio Kano
+https://stream.zeno.fm/t8bhnmek8mzuv
+#EXTINF:-1 tvg-id="78c9894a-5177-4772-9712-7a3ef030432f" tvg-logo="https://cdn.onlineradiobox.com/img/l/9/6819.v14.png" group-title="Nigeria | Unknown region | Unknown city",Fresh 105.9 FM
+https://stream.zeno.fm/e9x2n97b9uduv
+#EXTINF:-1 tvg-id="15392242-57a0-4e31-9e2d-71859675caf8" tvg-logo="https://cdn.onlineradiobox.com/img/l/5/100965.v3.png" group-title="Nigeria | Unknown region | Unknown city",GanGan Radio
+https://stream.zeno.fm/9reuhyz8up8uv
+#EXTINF:-1 tvg-id="35ad7b75-5033-4acf-b20e-4ca37b982e25" group-title="Nigeria | Unknown region | Unknown city",Gbedu 100.1 FM
+https://stream-177.surfernetwork.com/h89kr5m78a0uv
+#EXTINF:-1 tvg-id="7d82ac8e-8378-459d-a4c6-e44031409cab" group-title="Nigeria | Unknown region | Unknown city",GCMX Radio 101.9 FM
+https://stream.zeno.fm/hv5ubvyicakuv
+#EXTINF:-1 tvg-id="a8633836-5505-43db-ad02-8376c355827b" group-title="Nigeria | Unknown region | Unknown city",GDEA Radio FM 92.3
+https://a12.asurahosting.com/listen/gdea-radio_hosanna/radio.mp3
+#EXTINF:-1 tvg-id="2c3f632b-0a60-4310-8b44-56ea63146be8" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/ggi-radio.jpg" group-title="Nigeria | Unknown region | Unknown city",GGI Radio
+https://centova57.instainternet.com/proxy/ggiradio?mp=/stream
+#EXTINF:-1 tvg-id="1125e4f4-cbad-44ef-a966-280b6f4577ed" group-title="Nigeria | Unknown region | Unknown city",Globe FM 98.5
+https://golive.abdultechltd.com/listen/globe_fm_bauchi/radio.mp3
+#EXTINF:-1 tvg-id="df754abe-ac25-41fe-b75a-1c910c0e2e61" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/glory-vibes-radio.jpg" group-title="Nigeria | Unknown region | Unknown city",Glory Vibes Radio
+https://stream.zeno.fm/0qdz39e47zhvv.acc
+#EXTINF:-1 tvg-id="f74a61cc-5119-4d8f-9dac-7b4f77c9cebe" group-title="Nigeria | Unknown region | Unknown city",Gold FM 95.5
+https://centova57.instainternet.com/proxy/gold?mp=/stream
+#EXTINF:-1 tvg-id="aed5c72c-7f47-406e-9154-177c6968252a" group-title="Nigeria | Unknown region | Unknown city",Gospotainment Radio
+https://radio.gotright.net/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="7041f36b-0b02-452d-be81-7b0c10534a35" group-title="Nigeria | Unknown region | Unknown city",Gotel FM 91.1
+https://stream.voltsradio.com/listen/gotel/radio.mp3
+#EXTINF:-1 tvg-id="2c30d91f-29a2-4a24-99bb-e56fd02e84c5" tvg-logo="https://greenradionigeria.com/wp-content/uploads/2022/04/greenlogo.png" group-title="Nigeria | Unknown region | Unknown city",Green Radio Uganda
+https://servidor17-1.brlogic.com:7940/live?source=12124
+#EXTINF:-1 tvg-id="f2c5d72f-6203-4852-8343-ec98f79c04e6" group-title="Nigeria | Unknown region | Unknown city",Groove 98.1 FM
+https://stream.zeno.fm/ii6gvsu4evfvv
+#EXTINF:-1 tvg-id="21757d03-d609-4ccd-bbd1-5d8b2872068f" group-title="Nigeria | Unknown region | Unknown city",Guts FM Ogun
+https://stream.voltsradio.com/listen/cfm/radio.mp3
+#EXTINF:-1 tvg-id="be33d0cf-5fbd-45f0-9bc4-f428610d8d1d" group-title="Nigeria | Unknown region | Unknown city",Hallmark Radio
+https://eu8.fastcast4u.com/proxy/hallmarkradio?mp=/1
+#EXTINF:-1 tvg-id="b87f527f-f258-44bc-a281-d5283b8f36b1" group-title="Nigeria | Unknown region | Unknown city",Himma Radio 91.1 FM
+https://stream.zeno.fm/ygtwjfqz2qjvv
+#EXTINF:-1 tvg-id="9c989161-ed35-4a6a-b552-0360c926737b" group-title="Nigeria | Unknown region | Unknown city",Hope FM 91.3
+https://radiohost.ifastekpanel.com/listen/hopefm/live
+#EXTINF:-1 tvg-id="d60d418e-7c45-4b51-970f-7cf228f01ce3" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/idera-radio-105-3-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Idera Radio 105.3 FM
+https://play.radioking.io/idera-radio-105-3fm3
+#EXTINF:-1 tvg-id="56a98cf4-9e9e-4e86-910c-1883db26bbb6" group-title="Nigeria | Unknown region | Unknown city",Ijinle 90.5 FM
+https://stream.zeno.fm/5d9v2z1kbd0uv
+#EXTINF:-1 tvg-id="6f094b28-7bf3-4102-a941-0b373e2f577b" group-title="Nigeria | Unknown region | Unknown city",Ikoro 93.3 FM
+https://a7.my-control-panel.com/listen/ikoro_93.3_fm/radio.mp3
+#EXTINF:-1 tvg-id="f5c697c7-03b1-42e8-a560-b4e7e2bac1ab" group-title="Nigeria | Unknown region | Unknown city",Impact Business Radio
+https://radio.ibr925fm.com:8030/radio.mp3
+#EXTINF:-1 tvg-id="d842135b-f39f-4528-b53b-031eabbcaca2" group-title="Nigeria | Unknown region | Unknown city",Inspiration FM 92.3
+https://azstream.elektranbroadcast.com/listen/ifm923/radio.mp3
+#EXTINF:-1 tvg-id="47f93372-b30c-43a2-b6f2-23c0a765993a" group-title="Nigeria | Unknown region | Unknown city",Irawo FM 92.5
+https://stream.zeno.fm/1z3xafmdbshvv
+#EXTINF:-1 tvg-id="33386271-9442-4a49-969b-43686a3a6af4" group-title="Nigeria | Unknown region | Unknown city",IRI 96.1 FM
+https://stream.zeno.fm/niruqbvyc8ntv
+#EXTINF:-1 tvg-id="9720ccee-7fd1-413f-aacd-8520b5a29083" group-title="Nigeria | Unknown region | Unknown city",Iroyin Ayo FM 101.1
+https://stream.zeno.fm/g7hxvdbz5rruv
+#EXTINF:-1 tvg-id="bea931bf-45a0-4fe3-997b-34e553badb57" group-title="Nigeria | Unknown region | Unknown city",Jarida Radio
+https://servidor13-1.brlogic.com:7024/live
+#EXTINF:-1 tvg-id="b5ff6aba-4a3f-44b3-8a62-948a87425ef4" group-title="Nigeria | Unknown region | Unknown city",JDN Radio 101.5 FM
+https://stream.zeno.fm/bu95tw6kbchvv
+#EXTINF:-1 tvg-id="d38aa000-4034-478f-a2a0-09eb22f5e0b2" group-title="Nigeria | Unknown region | Unknown city",JGIYC Radio
+https://stream.zeno.fm/atozraeju8hvv
+#EXTINF:-1 tvg-id="f20244b2-dd00-40e7-b65e-642910f6787b" group-title="Nigeria | Unknown region | Unknown city",Jireh Online Gospel Radio
+https://jirehradio.out.airtime.pro/jirehradio_a
+#EXTINF:-1 tvg-id="c4f01305-4a1a-4be6-af07-c3d1942909a4" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/joli-fm.png" group-title="Nigeria | Unknown region | Unknown city",Joli FM
+https://stream.zeno.fm/c11h98eb6p8uv
+#EXTINF:-1 tvg-id="2cfc19f9-6c87-463d-b668-2369b834b75d" group-title="Nigeria | Unknown region | Unknown city",Kakaki Ondo 100.1 FM
+https://stream.zeno.fm/jk5piprx5yyvv
+#EXTINF:-1 tvg-id="33ae96b3-1733-4ec1-b0e0-859b7008f44f" group-title="Nigeria | Unknown region | Unknown city",Kakakin 91.7 FM
+http://176.58.96.67:8004/stream
+#EXTINF:-1 tvg-id="9f7a00b9-141b-4999-b133-9ceed3e42115" group-title="Nigeria | Unknown region | Unknown city",KASMON Radio 87.8 FM
+https://a7.asurahosting.com/listen/kasmon_radio/radio.mp3
+#EXTINF:-1 tvg-id="7f22d7c2-15b8-4073-9ac3-5ae167f023c2" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/kids-fm-101-7-lagos.png" group-title="Nigeria | Unknown region | Unknown city",Kids FM 101.7 Lagos
+https://kids1017fmlagos-atunwadigital.streamguys1.com/kids1017fmlagos
+#EXTINF:-1 tvg-id="ac75889c-db31-406d-8a75-6c89805e576f" group-title="Nigeria | Unknown region | Unknown city",Konfam 89.5 FM
+https://relay.media235.com/listen/konfamfm/konfamfm096.aac
+#EXTINF:-1 tvg-id="01bae72c-7b18-46d3-8047-93f49a4a0d5a" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/ktrs-katsina-state-radio.jpg" group-title="Nigeria | Unknown region | Unknown city",KTRS Katsina State Radio
+https://radio.edus.ng/listen/ktrs/radio.mp3
+#EXTINF:-1 tvg-id="fcd8bf1f-4378-43be-8c5c-55336c07ae41" group-title="Nigeria | Unknown region | Unknown city",Lagoon Radio
+https://streams.radio.co/s704a86cbe/listen?hash=1571325825949.mp3
+#EXTINF:-1 tvg-id="28efdb93-a2d1-422f-a565-3632d5bad4f9" group-title="Nigeria | Unknown region | Unknown city",Lagos Traffic Radio FM 96.1
+https://radio.sternhost.com:8260/radio.mp3
+#EXTINF:-1 tvg-id="28a54b74-17bc-4622-b8dc-82ecd7fcf3d1" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/lagosjump-radio.png" group-title="Nigeria | Unknown region | Unknown city",LagosJump Radio
+https://radio.lagosjumpradio.com/listen/lagosjump_radio/radio.mp3
+#EXTINF:-1 tvg-id="71ec6207-3c70-4f20-bfc8-b4ca60878224" group-title="Nigeria | Unknown region | Unknown city",Lasgidi 90.1FM
+https://azstream.elektranbroadcast.com/listen/lasgidi901/radio.mp3
+#EXTINF:-1 tvg-id="e2eb3820-a0b2-4bcb-bf59-fc0258f882f1" group-title="Nigeria | Unknown region | Unknown city",Lead City 89.1 FM
+https://stream.zeno.fm/c6gkc7i0yncuv
+#EXTINF:-1 tvg-id="5eb90eec-16ea-4dc4-89ab-ec100efd519e" group-title="Nigeria | Unknown region | Unknown city",Lead FM Birnin Kebbi 91.1
+https://radio.kallo.site/listen/lead_fm_kebbi/radio.mp3
+#EXTINF:-1 tvg-id="ea7334fd-1417-4ce6-941e-f7a5d93a3b0d" group-title="Nigeria | Unknown region | Unknown city",Lead FM Gusau 91.1
+https://radio.kallo.site/listen/lead_fm_nigeria/radio.mp3
+#EXTINF:-1 tvg-id="792fb01b-1b03-48ad-9108-e2ce10d0f7b9" group-title="Nigeria | Unknown region | Unknown city",Legend FM 98.7
+https://stream.zeno.fm/cay110vfguhvv
+#EXTINF:-1 tvg-id="30aeabdb-b1be-44f5-a736-5b8f30ca9978" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/lens-university-fm-radio.jpg" group-title="Nigeria | Unknown region | Unknown city",Lens University FM Radio
+https://80-190-81-41.sslip.io/listen/lens_university_fm/radio.mp3
+#EXTINF:-1 tvg-id="41827169-c7cf-419e-89b3-2593a9f300f1" group-title="Nigeria | Unknown region | Unknown city",Liberty Radio 103.3 FM Kano
+https://stream.zeno.fm/ynxknca7vv8uv
+#EXTINF:-1 tvg-id="55186e9a-ec4a-451e-b408-c44103cfa7b2" group-title="Nigeria | Unknown region | Unknown city",Liberty Radio 91.7 FM Kaduna
+https://stream.zenolive.com/sh70ask7da5tv
+#EXTINF:-1 tvg-id="79ad0e82-3d8a-47bb-805f-05be68c364b6" group-title="Nigeria | Unknown region | Unknown city",Lion 93.9 FM
+https://stream.zeno.fm/9o3epvgwe9ouv
+#EXTINF:-1 tvg-id="d3cc7b82-e6f4-423c-b099-84fc24a064c3" group-title="Nigeria | Unknown region | Unknown city",Living Manna Radio
+https://hts10.brascast.com:7524/live
+#EXTINF:-1 tvg-id="1740ae11-0e83-4440-81bb-faed642d77c3" group-title="Nigeria | Unknown region | Unknown city",Loveworld Radio
+https://radio.superfm963.com/proxy/lwradionew/stream
+#EXTINF:-1 tvg-id="f37dcb65-763d-4539-813c-e554c7ca0555" group-title="Nigeria | Unknown region | Unknown city",Lumana Radio 94.5 FM
+https://stream.zeno.fm/mf8ezv8cz4zuv
+#EXTINF:-1 tvg-id="6f2bf655-46c2-4cb5-9bf4-f60c1b03cea4" group-title="Nigeria | Unknown region | Unknown city",Luminary Radio
+https://radio.luminaryfm.com/listen/luminary_fm/radio.mp3
+#EXTINF:-1 tvg-id="05624a6d-d7c0-4ed7-8317-d2e67978dfcb" tvg-logo="https://cdn.onlineradiobox.com/img/l/7/6597.v13.png" group-title="Nigeria | Unknown region | Unknown city",Magic FM
+https://radio.ifastekpanel.com:1565/stream
+#EXTINF:-1 tvg-id="2ee4694a-4ab8-471c-be20-3c0bb40b5c46" group-title="Nigeria | Unknown region | Unknown city",Masters 105.9 FM
+https://a4.asurahosting.com/listen/masters_105.9_fm/radio.aac
+#EXTINF:-1 tvg-id="2083c9e8-069e-4eef-95ec-687cb6645f9e" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/max-102-3-fm.png" group-title="Nigeria | Unknown region | Unknown city",Max 102.3 FM
+https://audiomax.gridpapa.com/listen/gridpapa_streaming/maxfmlagos
+#EXTINF:-1 tvg-id="33941a3b-7f41-41ba-b3f0-f1cce9a9c3fe" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/medal-fm-ibadan.jpg" group-title="Nigeria | Unknown region | Unknown city",Medal FM Ibadan
+https://radio.sternhost.com:8100/radio.mp3
+#EXTINF:-1 tvg-id="8722b4c9-a548-44d7-9739-44bb14d64083" group-title="Nigeria | Unknown region | Unknown city",Mega 89.1 FM
+https://radio.sternhost.com:8130/radio.mp3
+#EXTINF:-1 tvg-id="15b7194b-769c-4a80-ae72-bdbd6e436b64" group-title="Nigeria | Unknown region | Unknown city",Melody 107.7 FM
+https://radio.sternhost.com:8370/radio.mp3
+#EXTINF:-1 tvg-id="74902e8f-037d-466d-94f2-3408aa456b94" tvg-logo="https://memoriesmediang.com/wp-content/uploads/2022/05/memories-fm-logo.png" group-title="Nigeria | Unknown region | Unknown city",MEMORIES 96.5FM UYO
+https://a5.asurahosting.com:6670/radio.mp3
+#EXTINF:-1 tvg-id="dc3c6b97-8f2d-42ba-94b3-effc96dcb49f" group-title="Nigeria | Unknown region | Unknown city",METRO FM LAGOS
+https://go.webgateready.com/metrofm/radio.mp3
+#EXTINF:-1 tvg-id="99ed7553-edd0-41c5-ab7e-35fbd2eb8239" group-title="Nigeria | Unknown region | Unknown city",Midland FM 99.1
+http://176.58.96.67:8010/stream
+#EXTINF:-1 tvg-id="17831b77-390a-4b3e-acc5-a924ecda2901" group-title="Nigeria | Unknown region | Unknown city",Mob Urban Radio
+https://a13.asurahosting.com/listen/mob_urban_radio/radio.mp3
+#EXTINF:-1 tvg-id="ce2dc22e-3dc0-450a-805c-63f43bd9dd54" group-title="Nigeria | Unknown region | Unknown city",Nagari Radio
+http://stream.zeno.fm/287z97ksdg8uv
+#EXTINF:-1 tvg-id="2fccaa4d-0470-40bb-b062-15c564da8c4a" group-title="Nigeria | Unknown region | Unknown city",Nagarta Radio AM 747
+https://radio.sternhost.com:8450/radio.mp3
+#EXTINF:-1 tvg-id="4c9e3a4c-e5fd-43cf-8aeb-919e4655802f" group-title="Nigeria | Unknown region | Unknown city",Naija Gospel Radio
+https://radio.i-churchresources.com/listen/naija_gospel_radio/radio.mp3
+#EXTINF:-1 tvg-id="59b6ad54-0fac-4692-b371-d2fd2b46e4ac" group-title="Nigeria | Unknown region | Unknown city",Naija Hits FM
+https://stream.zeno.fm/thbqnu2wvmzuv
+#EXTINF:-1 tvg-id="cdeb19de-b2b7-4ef9-8615-6d388288d42b" tvg-logo="https://assets.laut.fm/c91d8d0d9560107fce2e620cb25afd14?t=_120x120" group-title="Nigeria | Unknown region | Unknown city",Naijatastic
+https://naijatastic.stream.laut.fm/naijatastic
+#EXTINF:-1 tvg-id="46f71aed-264a-40ca-ba78-a52f00a76cca" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/nas-fm-yola-89-9.png" group-title="Nigeria | Unknown region | Unknown city",Nas FM Yola 89.9
+https://radio.sternhost.com/listen/nas_fm_yola/radio.mp3
+#EXTINF:-1 tvg-id="8014eef2-f00a-42c1-af4f-72dd2c4e0bb7" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/nen-radio.jpg" group-title="Nigeria | Unknown region | Unknown city",NEN Radio
+https://stream.zeno.fm/mink3b8xavzuv
+#EXTINF:-1 tvg-id="37922e28-75da-46c0-9681-b2f12b9b7443" group-title="Nigeria | Unknown region | Unknown city",New Cruse 92.7 FM
+https://stream.zeno.fm/p3ft6f89mzzuv
+#EXTINF:-1 tvg-id="d0851fd6-3144-4f1d-b723-fcc7cff80912" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/nexter-radio-97-7-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Nexter Radio 97.7 FM
+https://a12.asurahosting.com/listen/nexter_radio_97.7_fm/radio.mp3
+#EXTINF:-1 tvg-id="36d4a771-6a91-454d-a6e4-d55667aa6dd4" tvg-logo="https://cdn.onlineradiobox.com/img/l/0/6600.v13.png" group-title="Nigeria | Unknown region | Unknown city",Nigeria Info
+https://nigeriainfofmlagos993-atunwadigital.streamguys1.com/nigeriainfofmlagos993
+#EXTINF:-1 tvg-id="02603c2a-8953-4dcf-afdd-2ee426472c67" group-title="Nigeria | Unknown region | Unknown city",Noble 107.1 FM Ibadan
+https://stream.zenolive.com/ysuxkw05e4duv
+#EXTINF:-1 tvg-id="f44d3608-c839-4a4e-9f14-aeb76a9c3aa8" group-title="Nigeria | Unknown region | Unknown city",Nootia 90.7 FM
+http://176.58.96.67:8001/stream
+#EXTINF:-1 tvg-id="ba4e8afd-d844-48ff-a9a5-fc27415ad5fc" group-title="Nigeria | Unknown region | Unknown city",NOUN FM 105.9
+https://stream.zeno.fm/sbf4kndv3uquv
+#EXTINF:-1 tvg-id="1a0c94b2-2e5d-4ac9-9a59-6dcec74f9280" group-title="Nigeria | Unknown region | Unknown city",NYSC Radio FM 88.3
+https://stream.zeno.fm/bdwkqbra7nhvv
+#EXTINF:-1 tvg-id="275ebc89-7d41-4d67-98bc-62a407018c89" group-title="Nigeria | Unknown region | Unknown city",Oba Ayo FM
+https://radio.sternhost.com:8390/radio.mp3
+#EXTINF:-1 tvg-id="2315c733-c205-4237-ba68-f2c481f8e944" tvg-logo="https://ngx.1network.com.ng/logos/radio/radio-06.png" group-title="Nigeria | Unknown region | Unknown city",Obi Kwankwaso Network
+https://fm.imediaport.com/okn
+#EXTINF:-1 tvg-id="2b6cb7ad-fdd1-49dc-9faa-6826409d5fc3" group-title="Nigeria | Unknown region | Unknown city",OFM 92.5 Ilorin
+https://s5.myradiostream.com:42956/listen.mp3
+#EXTINF:-1 tvg-id="8820b437-a1f5-4754-8acd-6c72747356a5" group-title="Nigeria | Unknown region | Unknown city",Ofure Radio
+https://eu9.fastcast4u.com/proxy/ihwilson?mp=/1
+#EXTINF:-1 tvg-id="7b8fa7e4-8ce9-445d-8346-ef57d1227069" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/ogene-98-3-fm.png" group-title="Nigeria | Unknown region | Unknown city",Ogene 98.3 FM
+https://stream.zeno.fm/dyhysr4afc9uv
+#EXTINF:-1 tvg-id="a80d03aa-0732-48e5-a908-952056d4ca72" group-title="Nigeria | Unknown region | Unknown city",Oil Palm Radio
+https://stream.zeno.fm/prvbntmflzhvv
+#EXTINF:-1 tvg-id="1a09ed00-aa37-4190-990e-47430b5159bf" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/okin-105-7-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Okin 105.7 FM
+https://cast3.asurahosting.com/proxy/okin/okinfm
+#EXTINF:-1 tvg-id="2208376b-4514-4ddd-bd1d-4c62b02c49fc" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/old-time-faith-radio.png" group-title="Nigeria | Unknown region | Unknown city",Old Time Faith Radio
+https://stream.zeno.fm/3q39f7wy2a0uv
+#EXTINF:-1 tvg-id="187b0138-7cfb-43bc-a3d8-efbe8936aa99" group-title="Nigeria | Unknown region | Unknown city",Omo Edema FM
+https://stream.zeno.fm/10vfzquyff5vv
+#EXTINF:-1 tvg-id="03a3f81b-ddc5-416f-8d10-c9984673fc79" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/omo-ileri-radio-2-3.png" group-title="Nigeria | Unknown region | Unknown city",Omo Ileri Radio 2.3
+https://stream.zeno.fm/wusme02gnxouv
+#EXTINF:-1 tvg-id="da523000-d97a-4b77-b4d8-93ac0d15f149" group-title="Nigeria | Unknown region | Unknown city",Omoluabi Radio 87.7 FM
+https://stream.zeno.fm/b0fj6ndhenetv
+#EXTINF:-1 tvg-id="f27898e3-e9d2-4b37-af87-cf1fe54eb82f" group-title="Nigeria | Unknown region | Unknown city",Oodua FM 106.9
+https://stream.zeno.fm/w1h5b4bvxhovv
+#EXTINF:-1 tvg-id="26f0098f-7995-4fe3-95c5-6e30d68b34bc" group-title="Nigeria | Unknown region | Unknown city",Operatune 106.3 FM
+https://stream.zeno.fm/9t3ht0sfrhhvv
+#EXTINF:-1 tvg-id="4fc81fca-c7c5-4270-a9e4-de659d340752" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/orange-94-5-fm.png" group-title="Nigeria | Unknown region | Unknown city",Orange 94.5 FM
+https://stream.zeno.fm/urfmfmv6whruv
+#EXTINF:-1 tvg-id="16866297-306f-435d-843f-5e2c0fc80091" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/osbc-104-5-fm.png" group-title="Nigeria | Unknown region | Unknown city",OSBC 104.5 FM
+https://stream.zeno.fm/n6ayvhpwpfhvv
+#EXTINF:-1 tvg-id="92b07156-8d78-4de5-a851-4a2b7df2471b" group-title="Nigeria | Unknown region | Unknown city",Owelle FM 99.5
+https://stream.zeno.fm/7f1q2wbktg8uv
+#EXTINF:-1 tvg-id="4ba732d9-93fb-459c-a95b-a1e3f8d57141" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/oxygen-fm-96-9.png" group-title="Nigeria | Unknown region | Unknown city",Oxygen FM 96.9
+https://a11.asurahosting.com:9260/radio.mp3
+#EXTINF:-1 tvg-id="70fe8b20-a099-46e1-b0ef-85691e69ff80" group-title="Nigeria | Unknown region | Unknown city",Oyato 103.3 FM
+https://stream.zeno.fm/heevdhsjba3uv
+#EXTINF:-1 tvg-id="f13e00a9-c0dc-4242-a830-e55c49a1bc5a" group-title="Nigeria | Unknown region | Unknown city",Oyomesi 97.5 FM
+https://stream.zeno.fm/ix9ya7toq8wtv
+#EXTINF:-1 tvg-id="d4f40f6f-3fc0-4035-9c81-5bfe0404ee34" group-title="Nigeria | Unknown region | Unknown city",OYSCATECH SUG Campus Radio
+https://stream.zeno.fm/mffahiwezewuv
+#EXTINF:-1 tvg-id="2ba099aa-78a0-406e-9d27-e33f004bbfb3" group-title="Nigeria | Unknown region | Unknown city",Paramount 94.5 FM
+https://centova57.instainternet.com/proxy/paramount?mp=/stream
+#EXTINF:-1 tvg-id="14a8aa23-7876-4b39-bafe-0002c1874348" group-title="Nigeria | Unknown region | Unknown city",Parrot FM 101.1
+https://stream.zeno.fm/50kxrhfrdlwvv
+#EXTINF:-1 tvg-id="0c3096d8-8de0-4fa3-a039-e38fc2ffecbf" group-title="Nigeria | Unknown region | Unknown city",Peace FM 102.5
+https://peacefm-bapson.radioca.st/stream
+#EXTINF:-1 tvg-id="0b3436b5-b3c4-427a-92ca-3a34ea2344da" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/pensioners-106-7-fm-ibadan.png" group-title="Nigeria | Unknown region | Unknown city",Pensioners 106.7 FM Ibadan
+https://stream.zeno.fm/uvdsgwx3a60vv
+#EXTINF:-1 tvg-id="c76721c9-cf72-4c88-b37a-c2348f9f9cc0" group-title="Nigeria | Unknown region | Unknown city",People's FM 93.1
+https://stream.zeno.fm/qh1yigvx5e2tv
+#EXTINF:-1 tvg-id="aa45e39a-c01c-4061-9d43-7b165e809d1a" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/pep-100-3-fm.png" group-title="Nigeria | Unknown region | Unknown city",Pep 100.3 FM
+https://stream.zeno.fm/3gvydd5x6sntv
+#EXTINF:-1 tvg-id="ac768f53-eb22-415d-be6d-e713af9b2270" group-title="Nigeria | Unknown region | Unknown city",Pidgin Radio
+https://stream.rcast.net/66702
+#EXTINF:-1 tvg-id="8361e730-0354-40b4-a2f4-e5076000f364" group-title="Nigeria | Unknown region | Unknown city",Positive FM 102.5
+https://centova57.instainternet.com/proxy/positive?mp=/stream
+#EXTINF:-1 tvg-id="6cbd771b-43c4-4940-b5ea-a09009e8cb4e" group-title="Nigeria | Unknown region | Unknown city",Premier Radio 102.7 FM
+https://s9.yesstreaming.net:9050/stream.mp3
+#EXTINF:-1 tvg-id="01b5a430-0fd0-4d12-b2be-8a0a849698b7" group-title="Nigeria | Unknown region | Unknown city",Premium 89.9 FM
+https://radio.sternhost.com:8320/radio.mp3
+#EXTINF:-1 tvg-id="ee17f3d4-6440-4c5c-a11f-54529db5d22b" group-title="Nigeria | Unknown region | Unknown city",Prestige FM 91.7
+https://prestigefmradio.org.ng/radio
+#EXTINF:-1 tvg-id="0c62b3ee-9edb-443a-b509-01d0e716be80" group-title="Nigeria | Unknown region | Unknown city",Prince 89.7 FM
+https://cast5.my-control-panel.com/proxy/princefm/stream
+#EXTINF:-1 tvg-id="76a08650-d771-4a54-8a35-2aacb5c50eb3" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/proclaim-radio.png" group-title="Nigeria | Unknown region | Unknown city",Proclaim Radio
+https://stream.zeno.fm/00c13r9451zuv
+#EXTINF:-1 tvg-id="94350705-8e49-4d55-8d7f-c833d4e749b1" group-title="Nigeria | Unknown region | Unknown city",Progress FM 100.5
+https://centova57.instainternet.com/proxy/progress?mp=/stream
+#EXTINF:-1 tvg-id="372809ae-1183-465b-ac0a-15872a6fa13f" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/pyramid-fm-103-5.jpg" group-title="Nigeria | Unknown region | Unknown city",Pyramid FM 103.5
+https://golive.abdultechltd.com/listen/pyramid_fm_kano/radio.mp3
+#EXTINF:-1 tvg-id="5a0c3261-be44-4a51-8ddf-329d56339eb1" group-title="Nigeria | Unknown region | Unknown city",Quest 106.1 FM Asaba
+https://a9.asurahosting.com:7350/radio.mp3
+#EXTINF:-1 tvg-id="25b68bf4-259e-4b6a-8f6c-3dbdd5fbdb1e" group-title="Nigeria | Unknown region | Unknown city",Radio Benue Makurdi 95.0
+https://mira.streamerr.co/listen/radio_benue_makurdi/radio.mp3
+#EXTINF:-1 tvg-id="329c69dd-6c4f-44f4-a4e1-7518a00ab0d0" group-title="Nigeria | Unknown region | Unknown city",Radio IITA 88.5 FM
+https://s3.radio.co/sb3fb8fe8d/listen
+#EXTINF:-1 tvg-id="1ab50bb0-fd1f-4e0b-b397-9bdb6f603166" group-title="Nigeria | Unknown region | Unknown city",Radio Kano FM
+https://radiokanofm-bapson.radioca.st/stream
+#EXTINF:-1 tvg-id="564b4b04-f4ed-43c7-8306-dbb4e1566541" group-title="Nigeria | Unknown region | Unknown city",Radio Lagos 107.5 FM
+https://azstream.elektranbroadcast.com/listen/radiolagos1075/radio.mp3
+#EXTINF:-1 tvg-id="dd4b33a0-b81a-43ff-9ad6-a67eb7da6a57" group-title="Nigeria | Unknown region | Unknown city",Radio Omokootu 95.7 FM
+https://eu8.fastcast4u.com/proxy/greatlord365?mp=/1
+#EXTINF:-1 tvg-id="cbd7acc0-9fa8-4069-ad24-d723984e48de" group-title="Nigeria | Unknown region | Unknown city",Radio TNT 102.5 FM
+https://azstream.elektranbroadcast.com/listen/tnt1025/radio.mp3
+#EXTINF:-1 tvg-id="bd84e569-e827-4ddf-91af-d2c9378614fa" group-title="Nigeria | Unknown region | Unknown city",RadioTiwa
+https://stream.zeno.fm/tvqvamkwe5zuv
+#EXTINF:-1 tvg-id="5f9a9575-2117-4217-9ef4-6ce28d03e4e3" group-title="Nigeria | Unknown region | Unknown city",RadioTiwa
+https://stream.zeno.fm/tvqvamkwe5zuv
+#EXTINF:-1 tvg-id="e3a8a194-f1ce-4650-af63-e8cc774c0024" group-title="Nigeria | Unknown region | Unknown city",Rapid 98.1 FM
+https://a2.asurahosting.com:6190/radio.mp3
+#EXTINF:-1 tvg-id="ce2292ba-c456-4b75-a13e-f9ea82078619" group-title="Nigeria | Unknown region | Unknown city",Rave FM 91.7
+https://stream.zeno.fm/0fxekubhg6quv
+#EXTINF:-1 tvg-id="a5844d40-f19f-4457-bbbb-f42f91aef672" group-title="Nigeria | Unknown region | Unknown city",Raypower 100.5 FM Abuja
+https://streamlive2.hearthis.at:8000/9065169.ogg
+#EXTINF:-1 tvg-id="a19786ca-3277-48f1-a865-d4cd8672a340" group-title="Nigeria | Unknown region | Unknown city",Raypower 106.5 FM Katsina
+https://stream.zeno.fm/rnjkygwochgvv
+#EXTINF:-1 tvg-id="0bbe1392-8d92-447a-8381-7615cc33369b" tvg-logo="https://centralparishradio.org/wp-content/uploads/2019/11/church.jpg" group-title="Nigeria | Unknown region | Unknown city",RCCG Central Parish Radio
+https://s2.radio.co/s82911d13a/low
+#EXTINF:-1 tvg-id="2a287518-5114-4cac-a6ee-48e14486cb48" group-title="Nigeria | Unknown region | Unknown city",Real FM Abuja
+https://stream-14.aiir.com/c1h9e8se8kluv
+#EXTINF:-1 tvg-id="5286ae67-0b7d-45b2-b9cd-cb422b6a9a93" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/reality-96-3-fm.png" group-title="Nigeria | Unknown region | Unknown city",Reality 96.3 FM
+https://stream.zeno.fm/i1o5qyotzzwtv
+#EXTINF:-1 tvg-id="6e1c82e1-0de9-45bb-b1c4-2d22d4899e59" group-title="Nigeria | Unknown region | Unknown city",Redemption Radio
+https://radio.rhm.com.ng/listen/redemption_hour_ministry/radio.mp3
+#EXTINF:-1 tvg-id="e2b6003b-2b62-4941-b084-13adfb8f6a36" group-title="Nigeria | Unknown region | Unknown city",Remo Radio 88.3 FM
+https://stream.zeno.fm/srr611vzfkhvv
+#EXTINF:-1 tvg-id="989b6998-973a-44b4-b2a9-9fc596b36c9b" group-title="Nigeria | Unknown region | Unknown city",Rewind Radio 107.9 FM
+https://rewindfm-atunwadigital.streamguys1.com/rewindfm
+#EXTINF:-1 tvg-id="85550c05-c693-11e8-a498-52543be04c81" group-title="Nigeria | Unknown region | Unknown city",RFI Haoussa
+http://rfihaoussa96k.ice.infomaniak.ch/rfihaoussa-96k.mp3
+#EXTINF:-1 tvg-id="8f95885e-5519-4c7c-8266-8f3aaf4a1adf" group-title="Nigeria | Unknown region | Unknown city",Rhogic Radio
+http://hyades.shoutca.st:8095/stream
+#EXTINF:-1 tvg-id="1c6ccf04-1963-413a-b860-9ae2a63da4bc" group-title="Nigeria | Unknown region | Unknown city",Rock FM 92.3
+https://stream.zeno.fm/2f8pycxvhrhvv
+#EXTINF:-1 tvg-id="df75ee08-d9a0-4e53-a76e-7dedbb1e8b56" group-title="Nigeria | Unknown region | Unknown city",Rockcity 101.9 FM Abeokuta
+https://stream.zeno.fm/qp8qhm5u9qzuv
+#EXTINF:-1 tvg-id="6d118ed6-788a-435f-ab8f-7b93cf4b5041" group-title="Nigeria | Unknown region | Unknown city",Rockstone 102.5 FM
+https://stream.zeno.fm/ed7yxscmnrhvv
+#EXTINF:-1 tvg-id="fbda4e53-b4a1-40b4-9d42-c178f147b90c" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/roots-fm-97-1.jpg" group-title="Nigeria | Unknown region | Unknown city",Roots FM 97.1
+https://stream.zeno.fm/qusahyyfghruv
+#EXTINF:-1 tvg-id="ac4b911d-9734-4cf1-9ebc-03b8f897723d" group-title="Nigeria | Unknown region | Unknown city",Royal 90.7 FM Abeokuta
+https://a4.asurahosting.com:8620/radio.mp3
+#EXTINF:-1 tvg-id="42df78b4-b044-4ff2-ad63-5bd14906201d" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/royal-fm-95-1-ilorin.png" group-title="Nigeria | Unknown region | Unknown city",Royal FM 95.1 Ilorin
+https://a9.asurahosting.com:8520/radio.mp3
+#EXTINF:-1 tvg-id="7dbad607-0616-44ac-b8d4-6d769833596b" group-title="Nigeria | Unknown region | Unknown city",Royal Roots 92.9 FM
+https://stream.zeno.fm/9qg6op2dikutv
+#EXTINF:-1 tvg-id="bbd57db9-ac67-4413-8bc6-3c099b903db3" group-title="Nigeria | Unknown region | Unknown city",Saalim 92.3 FM
+https://stream.zeno.fm/pr7nvnfer2zuv
+#EXTINF:-1 tvg-id="729ea5ec-6ae5-4e4f-881f-81c321aee69a" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/sahel-fm-89-5.png" group-title="Nigeria | Unknown region | Unknown city",Sahel FM 89.5
+https://stream.zeno.fm/7tc90dxx77zuv
+#EXTINF:-1 tvg-id="83493260-05e8-4f70-afeb-8dfd842597ef" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/savealife-88-9-fm.png" group-title="Nigeria | Unknown region | Unknown city",SaveALife 88.9 FM
+https://a7.asurahosting.com/listen/savealife_radio/radio.mp3
+#EXTINF:-1 tvg-id="ef06c3df-6b56-4c91-90ad-16b73c473254" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/seasoned-apologist-radio.png" group-title="Nigeria | Unknown region | Unknown city",Seasoned Apologist Radio
+https://radio.i-churchresources.com/listen/seasoned_apologist_radio/radio.mp3
+#EXTINF:-1 tvg-id="8bea9748-6ec7-4a10-a8b0-3955d64c73f7" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/sfi-radio.png" group-title="Nigeria | Unknown region | Unknown city",SFI Radio
+https://stream.zeno.fm/zxw3uqg4usruv
+#EXTINF:-1 tvg-id="c89d8e76-c2f8-4ff2-903a-efe92da6e2f1" group-title="Nigeria | Unknown region | Unknown city",SGC Radio
+https://streaming.radio.co/sbbe7e422b/listen
+#EXTINF:-1 tvg-id="2d10e007-bf82-40d9-ad2a-9272e1391588" group-title="Nigeria | Unknown region | Unknown city",Shamuwa Global 88.7 FM
+https://stream.zeno.fm/c1zee0y885rtv
+#EXTINF:-1 tvg-id="cb9af4c8-1149-48f5-9762-2e4caa6f0bb0" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/shekinah-radio.png" group-title="Nigeria | Unknown region | Unknown city",Shekinah Radio
+https://shoutio.live/stream/shekinahradio-high
+#EXTINF:-1 tvg-id="a06f1ff5-689d-43fd-9e5f-fed9651a24f8" group-title="Nigeria | Unknown region | Unknown city",Smailz Radio 98.7 FM
+https://servidor17.brlogic.com:7144/live
+#EXTINF:-1 tvg-id="6157f37b-c85b-4bdb-9b2a-a2bc7f2956b4" group-title="Nigeria | Unknown region | Unknown city",Smooth 98.1 FM
+http://smoothlive.smooth981.fm:8000/smoothlivefm128
+#EXTINF:-1 tvg-id="b33f95bc-5527-42ae-b563-1a26a10fc6a5" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/soar-radio.png" group-title="Nigeria | Unknown region | Unknown city",Soar Radio
+https://stream.zeno.fm/1c64s8r19nhvv.mp3
+#EXTINF:-1 tvg-id="b0c8fd35-93a1-4795-a7d4-376477e2186b" group-title="Nigeria | Unknown region | Unknown city",Solid FM 100.9
+https://stream.zeno.fm/hgybvl94ystvv
+#EXTINF:-1 tvg-id="e0df2d55-8d40-4e50-a96a-293f69496534" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/solutions-93-9-fm.png" group-title="Nigeria | Unknown region | Unknown city",Solutions 93.9 FM
+https://radiocentrix.com/proxy/solutions-939-fm-ibadan-burx/live
+#EXTINF:-1 tvg-id="22cb6325-936a-48df-8ea9-6b8b406a36d7" group-title="Nigeria | Unknown region | Unknown city",Space FM 90.1
+https://stream.zeno.fm/ekswoiqqjznvv
+#EXTINF:-1 tvg-id="1a8851b3-9631-4240-abc3-910b0178feeb" group-title="Nigeria | Unknown region | Unknown city",Speed FM 98.5
+https://stream.zeno.fm/udf8tf8542quv
+#EXTINF:-1 tvg-id="92041a7e-33de-453a-9a52-e5c88a2d7cd5" tvg-logo="https://splashfm1055.com/img/logo.png" group-title="Nigeria | Unknown region | Unknown city",Splash FM Abeokuta
+https://stream.zeno.fm/m9x6zr5trp8uv
+#EXTINF:-1 tvg-id="96ed2ff8-649f-45a0-b744-1aca8497609e" group-title="Nigeria | Unknown region | Unknown city",Star FM 101.5
+https://radio.sternhost.com:8110/radio.mp3
+#EXTINF:-1 tvg-id="772ad2ac-63ab-42d1-a912-64b11fd034b6" group-title="Nigeria | Unknown region | Unknown city",State Affairs
+https://radio.ibr925fm.com:8010/radio.mp3
+#EXTINF:-1 tvg-id="68be8f8e-a219-4fb0-bfd9-9850f8c89ff7" group-title="Nigeria | Unknown region | Unknown city",Success 105.3 FM
+https://stream.zeno.fm/gibm3fmdsr1uv
+#EXTINF:-1 tvg-id="4a0cd7f2-48a6-4a3f-9553-b5b2412e8b89" group-title="Nigeria | Unknown region | Unknown city",Sunna Radio
+https://sunnaradio.qd.je/listen/sunna_radio_/radio.mp3
+#EXTINF:-1 tvg-id="d097406b-8cdd-44a2-8f4b-e97850dc7b5f" group-title="Nigeria | Unknown region | Unknown city",Sunshine 96.5 FM Alalaye
+https://stream.zeno.fm/h7f4rmpxw7zuv
+#EXTINF:-1 tvg-id="8c78dc8c-ca7e-4a54-8e4a-f4aecb4519c4" group-title="Nigeria | Unknown region | Unknown city",Sunsplash FM
+https://a12.asurahosting.com/listen/sunsplashefon/radio.mp3
+#EXTINF:-1 tvg-id="d3ff98e0-be3a-45aa-95b8-a53ddfb0d076" group-title="Nigeria | Unknown region | Unknown city",Supreme Radio 101.1 FM
+https://stream.zeno.fm/zpupi7locbbuv
+#EXTINF:-1 tvg-id="12e6c38e-89d9-4087-acad-761908c29d84" group-title="Nigeria | Unknown region | Unknown city",Sure 97.5 FM
+https://radio.sternhost.com:8410/radio.mp3
+#EXTINF:-1 tvg-id="312c03a1-fd88-4886-ada0-15c476c2cb12" group-title="Nigeria | Unknown region | Unknown city",Sweet Estate Online Radio
+https://stream.zeno.fm/ixfi5qk6py2tv
+#EXTINF:-1 tvg-id="0a4f9dc4-f21e-4563-a1af-ea210b926aae" group-title="Nigeria | Unknown region | Unknown city",Tang Sio Radio 102.7 FM
+https://stream.zeno.fm/ip8gzvuqsosuv
+#EXTINF:-1 tvg-id="c01753a9-16e1-412f-821c-1ee41d6c4c59" group-title="Nigeria | Unknown region | Unknown city",Tashar 'Yanci 103.1 FM
+https://stream.zeno.fm/n8d9x7g5qtzuv
+#EXTINF:-1 tvg-id="6dae9e15-9dea-4ba8-9a17-1359d4e78a79" group-title="Nigeria | Unknown region | Unknown city",The Christ Radio
+https://gracefamilymedia.radioca.st/stream
+#EXTINF:-1 tvg-id="bda33571-24f2-40df-9981-56ff7d261e5e" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/the-scar-radio.png" group-title="Nigeria | Unknown region | Unknown city",The Scar Radio
+https://443-1.autopo.st/189/radio.mp3
+#EXTINF:-1 tvg-id="59ae19a9-d1d3-4da9-adf1-9995b3cd6368" group-title="Nigeria | Unknown region | Unknown city",The Voices Radio
+https://stream.zeno.fm/fkkv36v0s98uv
+#EXTINF:-1 tvg-id="36e21105-4c08-4c71-a106-2fc4f7e5e3d5" group-title="Nigeria | Unknown region | Unknown city",Timsed 94.1 FM
+https://stream.zeno.fm/540swes1h18uv
+#EXTINF:-1 tvg-id="f6af0fc8-7dcd-471d-86cd-2c49cfb474c6" group-title="Nigeria | Unknown region | Unknown city",TiwanTiwa Radio 106.5 FM
+https://stream.zeno.fm/bos7v8uhnwatv
+#EXTINF:-1 tvg-id="54d49123-89ea-4d08-b7b5-fe2ec27ba21f" group-title="Nigeria | Unknown region | Unknown city",Toast 90.3 FM
+https://toastfmo-gecko.radioca.st/stream
+#EXTINF:-1 tvg-id="739c55e3-0ee9-4c45-a020-f58042574c6e" group-title="Nigeria | Unknown region | Unknown city",TopCrown 97.9 FM
+https://stream.zeno.fm/urkuqf7nknwtv
+#EXTINF:-1 tvg-id="b5aa5f56-c329-448b-b056-f38eff69a61b" group-title="Nigeria | Unknown region | Unknown city",Truth 99.7 FM
+https://artemis.streamerr.co/listen/truth_fm_99.7_osogbo/radio.mp3
+#EXTINF:-1 tvg-id="dfbd46a6-556e-479a-9f58-983db48efa13" group-title="Nigeria | Unknown region | Unknown city",Truth and Life Radio
+https://stream.zeno.fm/y5m72qy3zf9uv
+#EXTINF:-1 tvg-id="c3ef20fc-8516-4b4f-bd1d-6a1bc49a9b3c" group-title="Nigeria | Unknown region | Unknown city",Tungba FM 100.9
+https://stream.zeno.fm/3vd633m7ctzuv
+#EXTINF:-1 tvg-id="cdd0ed22-935c-4b9d-8b31-6c7e946a0bf6" group-title="Nigeria | Unknown region | Unknown city",Tungba FM 90.3 Osun
+https://stream.zeno.fm/qp6fnadw4k8uv
+#EXTINF:-1 tvg-id="7c494d2e-9e57-40dd-bda5-6cf409794ff4" group-title="Nigeria | Unknown region | Unknown city",Unilag Radio 103.1 FM
+https://stream.voltsradio.com/listen/unilag_radio/radio.mp3
+#EXTINF:-1 tvg-id="aa9c154d-b930-4fe0-b761-7864cc0a2bd2" group-title="Nigeria | Unknown region | Unknown city",Unimaid Radio 97.7 FM
+https://stream.zeno.fm/t4xejmg8umavv
+#EXTINF:-1 tvg-id="ddaa8d12-111f-427b-9339-c24131243314" group-title="Nigeria | Unknown region | Unknown city",Uniq FM 103.1
+https://stream.zeno.fm/0amjfbqkftnvv
+#EXTINF:-1 tvg-id="5ed4335b-542b-4ec3-a026-37ba522a392b" group-title="Nigeria | Unknown region | Unknown city",Usaku FM 90.5
+https://eu8.fastcast4u.com/proxy/usakufm?mp=/1
+#EXTINF:-1 tvg-id="5462dac8-adaa-483f-b128-31d8d580e2c2" group-title="Nigeria | Unknown region | Unknown city",Usmaniyya Radio FM 103.7
+https://radio.edus.ng/listen/usmaniyya_radio/radio.mp3
+#EXTINF:-1 tvg-id="0561aefc-4560-46a0-8261-0584606e620d" group-title="Nigeria | Unknown region | Unknown city",Verified Radio
+https://streaming.radio.co/se82853615/listen
+#EXTINF:-1 tvg-id="43e4fc04-98eb-42c2-a898-c686fce6896a" group-title="Nigeria | Unknown region | Unknown city",Vibes 97.3 FM
+https://s45.myradiostream.com/:12728/listen.mp3
+#EXTINF:-1 tvg-id="583ca058-7040-4dc3-b7a9-e665abb20e96" group-title="Nigeria | Unknown region | Unknown city",Vicinity 95.3 FM
+https://radio.fmmaria.com:8020/radio.mp3
+#EXTINF:-1 tvg-id="c433ff00-094d-4f1c-ab98-0ec5aab52261" group-title="Nigeria | Unknown region | Unknown city",Victory Life Internet Radio
+https://victorym.radioca.st/stream
+#EXTINF:-1 tvg-id="0ef251bd-d7f2-4e83-afc7-858ea20bdf20" group-title="Nigeria | Unknown region | Unknown city",Vision FM 92.1 Abuja
+https://stream.zeno.fm/v1ukdpefou2uv
+#EXTINF:-1 tvg-id="1cb4666f-4e50-4ad1-ac38-7d7a1b20a1a3" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/vogue-97-7-fm.png" group-title="Nigeria | Unknown region | Unknown city",Vogue 97.7 FM
+https://stream.zeno.fm/96cz8aji9nstv
+#EXTINF:-1 tvg-id="d621f188-b0f2-41e4-a5d4-749e40ac0305" group-title="Nigeria | Unknown region | Unknown city",Voice of the People 90.3 FM
+https://stream.zeno.fm/5h9s3hg85uhvv
+#EXTINF:-1 tvg-id="e3f83800-913f-42db-9a3f-61e0b3d6251a" group-title="Nigeria | Unknown region | Unknown city",Volt 104.3 FM
+https://radio.yusocial.com/listen/volt1043fm/aac64
+#EXTINF:-1 tvg-id="d7f8c883-8816-4960-8b39-5ae1f1c60342" tvg-logo="https://vybzfm.com/wp-content/uploads/2020/06/VYBZ-94.5-FM-YELLOW.png" group-title="Nigeria | Unknown region | Unknown city",Vybz 94.5 FM
+https://mpc.my-control-panel.eu/stream/8138
+#EXTINF:-1 tvg-id="2939fcca-96af-4667-b2ab-76effd8364c6" group-title="Nigeria | Unknown region | Unknown city",WakaGospel Radio
+https://azura13.instainternet.com/listen/wakahood_radio/radio.mp3
+#EXTINF:-1 tvg-id="a5ba112d-1246-43d1-818d-ee0e9adc6aff" group-title="Nigeria | Unknown region | Unknown city",Wellsradio 89.3 FM
+https://centova57.instainternet.com/proxy/wellsradio893?mp=/stream
+#EXTINF:-1 tvg-id="16a3a9b1-c81f-42bd-9201-aa0de436fe5d" group-title="Nigeria | Unknown region | Unknown city",WEMI Prayer Radio
+https://radio.wordeternity.org:8000/wemi.aac
+#EXTINF:-1 tvg-id="f6f97997-f9c0-4b23-bd78-8cb128284db3" group-title="Nigeria | Unknown region | Unknown city",WiGRadio
+https://stream.zeno.fm/k4w8hv26nzzuv
+#EXTINF:-1 tvg-id="ca84c503-2513-45dd-80cb-fd8f4aa88085" group-title="Nigeria | Unknown region | Unknown city",Wish 99.5 FM
+https://stream.zeno.fm/ymbbyhhosiotv
+#EXTINF:-1 tvg-id="8f6086f3-1c0e-42a6-8f36-e0a0bce1e1bb" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/women-radio-91-7-fm.jpg" group-title="Nigeria | Unknown region | Unknown city",Women Radio 91.7 FM
+https://s28.myradiostream.com:11618/listen.mp3
+#EXTINF:-1 tvg-id="17adcd8f-7b3e-4183-93e7-fe0b4783bbe7" group-title="Nigeria | Unknown region | Unknown city",World FM 97.3
+https://stream.zeno.fm/28d5bx9bwp8uv
+#EXTINF:-1 tvg-id="02de8c3b-15e5-4b3f-9726-3c924e13b279" tvg-logo="https://archive.org/download/radiostationlogos/Nigeria/worldbeat-radio.png" group-title="Nigeria | Unknown region | Unknown city",WorldBeat Radio
+https://www.radioking.com/play/worldbeat
+#EXTINF:-1 tvg-id="63e82a90-6ab3-4790-924b-6c75010b8934" group-title="Nigeria | Unknown region | Unknown city",Yanga FM 89.9
+https://audiomax.gridpapaservers.com/listen/yangafm_lagos/yangafm
+#EXTINF:-1 tvg-id="6937d565-3389-4f28-aaa1-d5d04252d581" group-title="Nigeria | Unknown region | Unknown city",Yewa Frontier FM
+https://stream.zeno.fm/kx5yngvz3iruv
+#EXTINF:-1 tvg-id="715af1ef-15f4-44dd-b451-b5267065c9b8" group-title="Nigeria | Unknown region | Unknown city",Zents 90.9 FM
+https://stream.zeno.fm/2itawnrjclivv

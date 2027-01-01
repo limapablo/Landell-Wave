@@ -1,0 +1,311 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="4e15caee-76eb-4fda-ab38-ed2bec14324d" group-title="Costa Rica | Alajuela | San Rafael",Tiquicia Rock
+https://usa19.fastcast4u.com:5860/;?type=http&nocache=1690470873
+#EXTINF:-1 tvg-id="96384a61-0601-11e8-ae97-52543be04c81" tvg-logo="https://www.frecuenciatierra.com/wp-content/uploads/2012/11/cropped-cuadrado-125-x-1251-180x180.png" group-title="Costa Rica | Alajuela | Unknown city",Radio Frecuencia Tierra
+http://68.235.35.243:9008/stream
+#EXTINF:-1 tvg-id="84945114-8cc1-40cd-996f-e8e359b48c56" group-title="Costa Rica | Alajuela | Unknown city",Radio IanJesus
+https://virtual3.emisorasvirtuales.com:8110/live
+#EXTINF:-1 tvg-id="257efc70-d67c-43d1-aeee-b93e55a42825" tvg-logo="https://radiosancarlos.co.cr/wp-content/uploads/2025/11/cropped-radio-logo-512-512-180x180.webp" group-title="Costa Rica | Alajuela | Unknown city",Radio San Carlos 1430 AM
+https://live.turadio.stream:7010/;
+#EXTINF:-1 tvg-id="e4617e70-a0c0-4ccc-b85f-3aa001e9faa1" group-title="Costa Rica | Cartago | Cartago",Melodía CR
+https://stream.zeno.fm/l5w0sg63ya1tv
+#EXTINF:-1 tvg-id="240ff8f2-31d9-4413-8156-9ef1f8717a6f" group-title="Costa Rica | Cartago | Unknown city",Radio Brumosa
+https://stream.zeno.fm/a2pt2bdcfphvv
+#EXTINF:-1 tvg-id="1c757545-62cc-4a53-8f03-17c8f8109768" tvg-logo="https://radioculturalturrialba.com/uploads/pwa/icon-512x512_1761869655.png" group-title="Costa Rica | Cartago | Unknown city",Radio Cultural de Turrialba
+https://host.rowrigo.com:8150/radioculturalturrialba
+#EXTINF:-1 tvg-id="e89e5958-53df-4133-a420-3264cb0d3890" group-title="Costa Rica | Cartago | Unknown city",Radio Turrialba
+https://stream.zeno.fm/4nmxaa0n9bhvv
+#EXTINF:-1 tvg-id="78566076-394c-4619-9715-ecbe780e301f" group-title="Costa Rica | Cartago Province | San Diego",1047hit
+https://live.turadio.stream:7004/stream;
+#EXTINF:-1 tvg-id="c4ee5a17-df43-458d-8ac6-82a730da1ac4" group-title="Costa Rica | Cartago Province | Tucurrique",Radio Hit
+https://live.turadio.stream:7004/stream?type=http&nocache=596
+#EXTINF:-1 tvg-id="7cbecdf7-b7da-4e45-95e9-dad88ab08d90" tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/756/radio-diria.87fda3c0.png" group-title="Costa Rica | Guanacaste | Santa Cruz",Radio Diriá
+https://stream.zeno.fm/xk0xpwtc4ttvv.mp3
+#EXTINF:-1 tvg-id="84b5deb2-27f7-4886-a651-b5bbde6e7e30" group-title="Costa Rica | Guanacaste | Sámara",Radio Nosara
+https://sonicpanel.zonaradio.net/8038/stream
+#EXTINF:-1 tvg-id="42534fce-6477-490f-b79a-857f5fe47d96" group-title="Costa Rica | Guanacaste | Unknown city",Guanacaste FM
+https://stream10.usastreams.com/8008/guanacastefm
+#EXTINF:-1 tvg-id="5b241370-7213-4320-aa51-df5022eed5c8" group-title="Costa Rica | Guanacaste | Unknown city",Onda Brava
+https://cast4.my-control-panel.com/proxy/ondabra3/stream
+#EXTINF:-1 tvg-id="66d0ca7d-61ac-4c70-aeec-643e30f4f7fb" group-title="Costa Rica | Guanacaste | Unknown city",Radio Cultural Tilarán
+https://stream.zeno.fm/4he9aae3mv8uv
+#EXTINF:-1 tvg-id="299c3792-e226-4911-9534-e9d1a9247815" tvg-logo="https://6d55210151.cbaul-cdnwnd.com/bf76b3c5effab9507036a76df4be8d71/200000000-b5cc4b5cc6/Radio%20Folkl%C3%B3rica%20%20Logo.png?ph=6d55210151" group-title="Costa Rica | Guanacaste | Unknown city",Radio Folklórica
+https://stream.zeno.fm/1vc70hy6u7zuv
+#EXTINF:-1 tvg-id="94a2cb67-5f89-4390-80e7-e66f4406d0c2" group-title="Costa Rica | Heredia | La Virgen",Conexiones del Ayer
+https://stream.conexionpositivaradio.com/listen/conexiones_del_ayer/radio.mp3
+#EXTINF:-1 tvg-id="1bffb3da-6f8f-455e-8c53-c9df02309f67" group-title="Costa Rica | Heredia | La Virgen",Conexión Positiva Radio
+https://stream.conexionpositivaradio.com/listen/conexion_positiva/radio.mp3
+#EXTINF:-1 tvg-id="31b085a9-b026-4454-ad95-28b9711da158" tvg-logo="https://antenajoven.com/apple-touch-icon.png" group-title="Costa Rica | Heredia | Unknown city",Antena Joven CR
+https://custom-azura1.asurahosting.com/listen/antena_joven_cr/radio.mp3
+#EXTINF:-1 tvg-id="92a2730a-415f-4e48-94cf-2526e442f578" group-title="Costa Rica | Heredia | Unknown city",BestMusic Clásicos Radio
+https://app.sonicpanelradio.com/8150/stream
+#EXTINF:-1 tvg-id="6b1e24e6-b3c9-4df9-ab75-048e893c7d42" group-title="Costa Rica | Limón | Unknown city",La Voz de Talamanca 88.3 FM
+https://stream.zeno.fm/r7h1v4t5kv8uv
+#EXTINF:-1 tvg-id="949e90bd-b80e-4be9-a077-27110dda0928" group-title="Costa Rica | Limón | Unknown city",Radio Bahía Limón 107.9 FM
+https://s44.myradiostream.com:8368/;
+#EXTINF:-1 tvg-id="4d573307-7fff-4b2c-a2da-3d35a0b0931e" group-title="Costa Rica | Limón | Unknown city",Radio Batalents
+https://stream.zeno.fm/419zyn1p6x8uv
+#EXTINF:-1 tvg-id="d392650a-4d0e-4d61-b752-69004a36fe5b" group-title="Costa Rica | Limón | Unknown city",Radio Frecuencia Cristiana
+https://servers58.com/proxy/wwwradio/stream
+#EXTINF:-1 tvg-id="70d8c8a0-efec-4281-ad6b-895adf726856" tvg-logo="https://www.openradiocr.net/wp-content/uploads/2020/06/cropped-Logo-Rojo-Open-1-180x180.jpg" group-title="Costa Rica | Puntarenas | Unknown city",Open Radio Costa Rica
+https://stream.zeno.fm/0dqffefm21zuv
+#EXTINF:-1 tvg-id="9dab899d-f6eb-41c3-b157-5107408b8b25" group-title="Costa Rica | Puntarenas | Unknown city",Radio Bahía Puntarenas 107.9 FM
+https://s40.myradiostream.com/20178/;
+#EXTINF:-1 tvg-id="8c15014f-d052-4837-8e21-07dc9d27a9e8" group-title="Costa Rica | San José | Guadalupe",Radio Mil Recuerdos Stereo
+https://sechin.grupocentroserver.com/radio/8060/radio.mp3
+#EXTINF:-1 tvg-id="77cf1175-eced-444a-8c07-70294c9b6d97" group-title="Costa Rica | San José | San Isidro",Dabar
+https://a1.asurahosting.com:8720/radio.mp3
+#EXTINF:-1 tvg-id="6a802097-b54f-49c7-9eaf-a6c3896041a4" group-title="Costa Rica | San José | San José",Estereo Visión 98.3 FM
+https://live.turadio.stream:7009/
+#EXTINF:-1 tvg-id="9f41f5e7-1d3f-4fab-b933-f3247bbf98aa" group-title="Costa Rica | San José | San José",Teletica Radio
+https://g2qd375ol7an-hls-live.5centscdn.com/Radio/eae835e83c0494a376229f254f7d3392.sdp/chunks.m3u8
+#EXTINF:-1 tvg-id="cdad4475-158f-4f4c-827a-6a4589e582db" tvg-logo="https://i0.wp.com/www.urbano106.com/wp-content/uploads/2018/10/LOGO-PARA-WEBS.png" group-title="Costa Rica | San José | San José",Urbano 106 - 105.9 FM - San José, Costa Rica
+https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1
+#EXTINF:-1 tvg-id="cad28be0-3d75-4b8a-aef4-a951ff362706" tvg-logo="https://radiodos.com/assets/LogoRadio2.svg" group-title="Costa Rica | San José | San Juan",Radio Dos (2) Costa Rica
+https://s5.radio.co/sd515b7b34/listen
+#EXTINF:-1 tvg-id="aa7788b5-6ce3-4ff0-89cd-e66e63e83cc6" tvg-logo="https://static.wixstatic.com/media/8b4d79_81c53da55c504638ab0a4fc8cdd084cb~mv2.png/v1/fill/w_513,h_326,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Naranja-blanco-1000x800-transparente.png" group-title="Costa Rica | San José | San Pablo",FRECUENCIA CCI
+https://streaming.radio.co/s6729aeaac/listen
+#EXTINF:-1 tvg-id="3fb2a110-e7b1-4ffa-8f86-6f7f29619cd0" group-title="Costa Rica | San José | Unknown city",506ROCK Radio
+https://servidor37.brlogic.com:7534/live
+#EXTINF:-1 tvg-id="aab2b18c-0154-4d37-b63b-a5011cfa296d" tvg-logo="https://i0.wp.com/www.88stereo.com/wp-content/uploads/2017/06/cropped-88Stereo-favicon.jpg?fit=180%2C180&ssl=1" group-title="Costa Rica | San José | Unknown city",88 Stereo
+https://stream4.305stream.com:9146/stream/;
+#EXTINF:-1 tvg-id="fb523cfe-4ce5-4cab-9570-f2c784c84317" tvg-logo="https://avanceradio.com/images/logo.svg" group-title="Costa Rica | San José | Unknown city",Avance Radio
+https://radios.solumedia.com:6512/;
+#EXTINF:-1 tvg-id="3cc60020-29ce-49a2-82ec-f0115376ac3f" group-title="Costa Rica | San José | Unknown city",La Caliente 90.7 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LA_CALIENTE_CR.mp3
+#EXTINF:-1 tvg-id="b6f68e14-535f-4cc5-b543-761f509a0afa" tvg-logo="https://lifemedios.com/wp-content/uploads/2020/07/cropped-favicon-180x180.jpg" group-title="Costa Rica | San José | Unknown city",Life FM
+https://radio.zarza.com/proxy/life?mp=/stream
+#EXTINF:-1 tvg-id="94e45e53-0d41-4073-b145-6225ad842e9b" group-title="Costa Rica | San José | Unknown city",Los 40 104.3 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS_40_CR.mp3
+#EXTINF:-1 tvg-id="4d6f8a6c-bc02-4a4c-8975-623be174242a" tvg-logo="https://matchcr.fm/wp-content/uploads/2026/12/match-costa-rica-logo.jpg" group-title="Costa Rica | San José | Unknown city",Match Costa Rica
+https://stream01.cyberfuel.com:9000/stream/1/
+#EXTINF:-1 tvg-id="69a7d76f-fbc3-486e-9553-68edb8857cee" group-title="Costa Rica | San José | Unknown city",MCC Radio
+https://stream.zeno.fm/ufd5gasyvn0tv
+#EXTINF:-1 tvg-id="e0423d5c-48d5-4423-9a70-81a304ec15de" tvg-logo="https://static.wixstatic.com/media/73e3f8_4e925d9eef834d9da575e5704b870fad%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/73e3f8_4e925d9eef834d9da575e5704b870fad%7Emv2.png" group-title="Costa Rica | San José | Unknown city",Nova Stereo
+https://streaming.rapidocdn.us:8220/radio.mp3
+#EXTINF:-1 tvg-id="c3662c9d-c151-4ebf-a105-58bc69c5ddc4" group-title="Costa Rica | San José | Unknown city",Nuevecinconueve
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_959AAC.aac
+#EXTINF:-1 tvg-id="0203970c-2990-4a72-93cb-fa5a7b2496c3" group-title="Costa Rica | San José | Unknown city",Planet 107.5
+https://stream20.usastreams.com/8094/stream
+#EXTINF:-1 tvg-id="cf937383-5585-42fe-896f-6f317b97a7d5" group-title="Costa Rica | San José | Unknown city",Radio Columbia 98.7 FM
+https://s2.radio.co/s83b86382e/listen
+#EXTINF:-1 tvg-id="cd442ddf-1205-4383-9909-9dc1b1b6877f" tvg-logo="https://radiofides.co.cr/wp-content/uploads/2026/08/cropped-icono-web-fides-192x192.png" group-title="Costa Rica | San José | Unknown city",Radio Fides 93.1
+https://stream20.usastreams.com/8004/;
+#EXTINF:-1 tvg-id="5cead9e1-ffe5-4a29-9378-cc28fb90e390" tvg-logo="https://www.monumental.co.cr/wp-content/themes/ned-radio/assets/images/icons/apple-touch-icon.png" group-title="Costa Rica | San José | Unknown city",Radio Monumental 93.5 FM
+https://ddycmnicl95kp.cloudfront.net/live/zbzsy31mnb4q/master.m3u8
+#EXTINF:-1 tvg-id="d9792185-25aa-11e9-a80b-52543be04c81" group-title="Costa Rica | San José | Unknown city",Radio Omega 105.1 FM
+http://rtvhd.net:9932/stream
+#EXTINF:-1 tvg-id="15014f96-83bb-4c62-a4a5-0fcf237ff940" tvg-logo="https://pulsodefe.org/img/icon-512.png" group-title="Costa Rica | San José | Unknown city",Radio Pulso de Fe 24/7
+https://pulsodefe.org/api/radio/stream
+#EXTINF:-1 tvg-id="2aa42555-3073-4d16-9b19-8c28b5edb90f" group-title="Costa Rica | San José | Unknown city",Radio Rocola FM
+https://stream.zeno.fm/g1iir6nh5guuv
+#EXTINF:-1 tvg-id="9db01688-f856-4ff2-b829-1958edf56da4" group-title="Costa Rica | San José | Unknown city",Radio Spectro
+https://stream20.usastreams.com/8090/stream
+#EXTINF:-1 tvg-id="e5fcff8f-4058-4a7f-ba64-c760dfefe9f6" group-title="Costa Rica | San José | Unknown city",Radio Universidad 96.7 FM
+https://r90.letio.com/io/?gs=8120&gsm=8120&type=live.m3u8
+#EXTINF:-1 tvg-id="cc70c7fe-895f-4667-b049-1bf2b38f6904" group-title="Costa Rica | San José | Unknown city",Radio Zona Latina
+https://guri.tepuyserver.net/8068/stream
+#EXTINF:-1 tvg-id="f91f863e-6518-4da9-8f27-4571f8a5f877" tvg-logo="https://mmo.aiircdn.com/943/63d062c743beb.png" group-title="Costa Rica | Unknown region | Unknown city",103 (FM 103.1)
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_103_1AAC.aac
+#EXTINF:-1 tvg-id="74ef0ff1-5aac-4f8a-bdef-2d40e0140b9d" group-title="Costa Rica | Unknown region | Unknown city",88.2 FM Control Music
+https://stream.zeno.fm/47m7nuzbrfeuv
+#EXTINF:-1 tvg-id="16ea5ac8-b898-4c2f-abc0-7bae48b6255b" group-title="Costa Rica | Unknown region | Unknown city",Actual FM
+https://sa1.azulstream.com/listen/actualfm/stream
+#EXTINF:-1 tvg-id="cd9f30e7-5fc0-4d64-9f88-091abe955630" tvg-logo="https://alternativeradiocr.com/wp-content/uploads/2024/08/cropped-images-2-180x180.png" group-title="Costa Rica | Unknown region | Unknown city",Alternative Radio
+https://panel.gruponovaradial.com/listen/gruponovaradial/radio.mp3
+#EXTINF:-1 tvg-id="f28a9d1c-83cd-4ac8-9cf1-b5ec1e7ac1e4" tvg-logo="https://horizons-cdn.hostinger.com/7f7dc094-60a6-4cec-8aae-1d18b6721f60/logo-coraza3n-amor-ilustrado-rojo-JjDG9.png" group-title="Costa Rica | Unknown region | Unknown city",Amor Eterno FM
+https://live.streamingradiosmr.com/8110/stream
+#EXTINF:-1 tvg-id="c459c782-9605-412e-befe-f29dd5defe7c" group-title="Costa Rica | Unknown region | Unknown city",Amor FM 93.9
+https://player.hostingtico.com/proxy/8094
+#EXTINF:-1 tvg-id="a2e51fa6-3b5a-44f4-a551-7f36b2e1b21b" group-title="Costa Rica | Unknown region | Unknown city",ArsenicMusic Radio
+https://stream.zeno.fm/atfvtjlh4lktv
+#EXTINF:-1 tvg-id="b59359d4-a1c2-4465-8d35-c5fc30a74b64" group-title="Costa Rica | Unknown region | Unknown city",Aviva Puntarenas
+https://miestacion.turadioonline.com.ar/8192/stream
+#EXTINF:-1 tvg-id="0219814f-fdbb-4e27-b758-9722451ad594" group-title="Costa Rica | Unknown region | Unknown city",Aztek Radio
+https://stream.zeno.fm/ffqrp8m7cy8uv
+#EXTINF:-1 tvg-id="b774859a-ba7a-42ac-b0cb-0cea6e53ce26" tvg-logo="https://mmo.aiircdn.com/943/63d062c6d0e2c.png" group-title="Costa Rica | Unknown region | Unknown city",Azul 99.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_999AAC.aac
+#EXTINF:-1 tvg-id="c635640e-a5d5-43bc-9928-585f2994f7a6" tvg-logo="https://static.wixstatic.com/media/c3e62d_023bd0a803274919af5579eaae2806f4~mv2.png/v1/fill/w_274,h_275,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo%20Barvak_PNG2.png" group-title="Costa Rica | Unknown region | Unknown city",Barvak Radio
+https://stream.zeno.fm/g3p6s6mlijxtv
+#EXTINF:-1 tvg-id="54473462-e87b-43d6-975b-16c92c3d9bdb" group-title="Costa Rica | Unknown region | Unknown city",Bésame 89.9
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_CRAAC.aac
+#EXTINF:-1 tvg-id="9ef65b19-b71f-4ffd-867a-b233085615a6" tvg-logo="https://static.wixstatic.com/media/88b483_c2a525ad452f44a9881d8d1414a67d25~mv2.jpg/v1/fill/w_510,h_510,al_c,q_80,usm_0.66_1.00_0.01,enc_auto/88b483_c2a525ad452f44a9881d8d1414a67d25~mv2.jpg" group-title="Costa Rica | Unknown region | Unknown city",Classics Pop & Rock
+http://c9.radioboss.fm:8035/stream
+#EXTINF:-1 tvg-id="70e47c55-78f5-4270-b496-0c63117c7cb6" tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FjzOzGtt3a2s_feaaAtASbR2wIxZEDnx6tYu91XxoAr0%2Frs%3Afit%3A1500%3A600%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURncl9MWTZBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURnNzZLSHNRb01vZ0VFZW1WdWJ3L21pY3Jvc2l0ZS9iYWNrZ3JvdW5kX2ltYWdlLz91cGRhdGVkPTE3MTI3NjU4ODUwMDA.webp&w=1920&q=70" group-title="Costa Rica | Unknown region | Unknown city",CLUB DANCE MUSIC
+https://stream.zeno.fm/5x4sda9kxtzuv
+#EXTINF:-1 tvg-id="a23eade8-4600-40b1-8e51-30a73cd048c8" group-title="Costa Rica | Unknown region | Unknown city",Clásicos Costa Rica Español
+https://phoebe.streamerr.co:2140/;
+#EXTINF:-1 tvg-id="6b3b2feb-f873-4bc8-8731-4c7a4818a123" group-title="Costa Rica | Unknown region | Unknown city",Clásicos de Costa Rica
+https://phoebe.streamerr.co:2100/;
+#EXTINF:-1 tvg-id="cb45b54f-ac9b-48d8-9d9c-9eae99b798af" tvg-logo="https://clasicosdeoro.com/uploads/sitio/logo_6831c82e8a056.jpg" group-title="Costa Rica | Unknown region | Unknown city",Clásicos de Oro
+https://host.rowrigo.com:8060/clasicosdeoro
+#EXTINF:-1 tvg-id="9bdd83b5-0b0e-48d7-871c-b288fae7c06a" group-title="Costa Rica | Unknown region | Unknown city",Colosal FM 88.3
+https://5eac7b031d945.streamlock.net/canal3/canal3/playlist.m3u8
+#EXTINF:-1 tvg-id="60951832-3971-4d80-9647-1ee5b80880f9" tvg-logo="https://columbiaestereo.com/wp-content/uploads/2022/09/fndo-rosa-05-2-768x244.png" group-title="Costa Rica | Unknown region | Unknown city",Columbia Estéreo 92.7 FM
+https://s5.radio.co/sca838cc60/listen
+#EXTINF:-1 tvg-id="e2da5b61-35cc-44c3-987c-e4a4f08de1d3" tvg-logo="https://mmo.aiircdn.com/943/63d05efc1bbc6.png" group-title="Costa Rica | Unknown region | Unknown city",CRC 89.1 RADIO
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_89_1AAC.aac
+#EXTINF:-1 tvg-id="d0016192-6508-43a1-bf77-b87ab77ce7e8" group-title="Costa Rica | Unknown region | Unknown city",Dabar Radio
+https://a1.asurahosting.com:8720/radio.mp3/;
+#EXTINF:-1 tvg-id="da19e5ac-9481-4d55-8b16-41e491b442c2" tvg-logo="https://eliteradiocr.com/wp-content/uploads/2023/01/cropped-cropped-Logotipo-1.png" group-title="Costa Rica | Unknown region | Unknown city",Elite radio 88.5 FM
+https://stream20.usastreams.com/8008/stream
+#EXTINF:-1 tvg-id="d1e992f6-2cf2-41ea-b824-5033bdedccc8" tvg-logo="https://static.wixstatic.com/media/dac284_276982c02ba14397be618d8a3df6bbb6%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/dac284_276982c02ba14397be618d8a3df6bbb6%7Emv2.jpg" group-title="Costa Rica | Unknown region | Unknown city",Enlace Juvenil CR
+https://stream.zenolive.com/52hf40q405quv
+#EXTINF:-1 tvg-id="3e84abcf-9ab7-4803-a9c1-699ffdc80df1" tvg-logo="https://entredosfm.live/assets/img/icons/apple-touch-icon.png?v=1786821428" group-title="Costa Rica | Unknown region | Unknown city",Entre Dos FM
+https://stream.hazteunsitio.net/streams/marco_d3f207
+#EXTINF:-1 tvg-id="ab7d6817-f9f3-4540-be94-7378cc4cc3f8" tvg-logo="https://www.farodelcaribe.org/images/emisoras-cintillo.png" group-title="Costa Rica | Unknown region | Unknown city",Faro del Caribe 97.1 FM y 1080 AM
+https://sp.unoredcdn.net/8032/stream
+#EXTINF:-1 tvg-id="8eb17cd9-7c30-487c-83c1-c59be57fcb81" tvg-logo="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=180,h=180,fit=crop,f=png/ALpe2qWvxZszP509/logo-golden-oldies-standard-v1.0-03feb2025-Y4LDPreVzQUjwqjZ.png" group-title="Costa Rica | Unknown region | Unknown city",Golden Oldies FM
+https://live.streamingradiosmr.com/8632/stream
+#EXTINF:-1 tvg-id="13bf8a41-a371-48b7-9797-988be131f300" group-title="Costa Rica | Unknown region | Unknown city",Guatuso Radio
+https://centova01.logicahost.com.br:20001/stream
+#EXTINF:-1 tvg-id="516af0cd-7dbc-4a76-bf26-99043583e995" tvg-logo="https://www.hot78radio.com/wp-content/uploads/2020/08/cropped-20200802_213007_0000-1-180x180.png" group-title="Costa Rica | Unknown region | Unknown city",Hot 78 Radio - Reggae Music
+https://us5new.listen2myradio.com:2199/live.mp3?typeportmount=s2_8266_stream
+#EXTINF:-1 tvg-id="41b94c5c-71fc-497a-8972-c8e8585153aa" group-title="Costa Rica | Unknown region | Unknown city",Influencia Positiva Radio
+https://panel.gruponovaradial.com/listen/influencia_positiva_radio/radio.mp3
+#EXTINF:-1 tvg-id="e8f49fa4-5468-11ea-be63-52543be04c81" tvg-logo="https://cdn-radiotime-logos.tunein.com/s50287q.png" group-title="Costa Rica | Unknown region | Unknown city",IQ Radio
+http://rtvhd.net:9942/;stream/1
+#EXTINF:-1 tvg-id="531bb97b-af78-4e55-8f93-4fc6fd17fd77" group-title="Costa Rica | Unknown region | Unknown city",IQ Radio 105.5 FM
+http://rtvhd.net:9942/;
+#EXTINF:-1 tvg-id="6fad8651-a288-47a1-8bf2-3831c604325c" tvg-logo="https://955jazz.com/wp-content/uploads/2022/08/Logo-Jazz.png" group-title="Costa Rica | Unknown region | Unknown city",JAZZ 95.5 FM
+https://streaming.radio.co/s36bd2a451/listen
+#EXTINF:-1 tvg-id="fdb2299d-6ec7-4852-bbe6-5ba6e415e45c" tvg-logo="https://jukeboxnovahits.com/wp-content/uploads/2023/10/cropped-cropped-JUKEBOX-NOVAHITS-Agua-180x180.png" group-title="Costa Rica | Unknown region | Unknown city",Jukebox Nova Hits
+https://panel.gruponovaradial.com/listen/jukebox_nova_hits/radio.mp3
+#EXTINF:-1 tvg-id="a70072ff-1433-447a-aa85-71852503ba58" group-title="Costa Rica | Unknown region | Unknown city",La Mega
+https://laradio.stream/proxy/lamega/stream
+#EXTINF:-1 tvg-id="5116e4cf-2c6a-4ed2-af5f-ab5a52954999" tvg-logo="https://assets.laut.fm/e7ceee065409ef24c830c5656b888402?t=_120x120" group-title="Costa Rica | Unknown region | Unknown city",Latropicalisima Radio
+https://latropicalisimaradio.stream.laut.fm/latropicalisimaradio
+#EXTINF:-1 tvg-id="c05fa6c4-d2bd-4b68-a224-c5ca1c48ce67" tvg-logo="https://www.lexxradio.com/logo-lexradio.png" group-title="Costa Rica | Unknown region | Unknown city",Lex Radio
+https://stream.zeno.fm/rgfniwauxxdtv
+#EXTINF:-1 tvg-id="977ce958-2e8f-4dc8-b35a-c16d150092f3" group-title="Costa Rica | Unknown region | Unknown city",Limón Roots Radio
+https://ramiro-rowrigos.radioca.st/live
+#EXTINF:-1 tvg-id="15f5aefd-1ae3-4fe2-bab1-230a6e5bd53d" group-title="Costa Rica | Unknown region | Unknown city",Mala Fama Radio
+https://live.streamingradiosmr.com/8818/stream
+#EXTINF:-1 tvg-id="2235e0d9-d46f-4743-9eab-0df20e22c3cb" group-title="Costa Rica | Unknown region | Unknown city",Matiz Al Suave Radio
+https://guri.tepuyserver.net/8106/stream
+#EXTINF:-1 tvg-id="bf5e2351-f521-4a8e-9328-e11f42f4ce27" tvg-logo="https://www.mixiafm.com/_api/app/icon?size=512" group-title="Costa Rica | Unknown region | Unknown city",MIXIA FM Latinoamérica (MP3)
+https://www.mixiafm.com/_api/radio/mp3?ed=cr
+#EXTINF:-1 tvg-id="3c041fd3-8522-4794-8f8e-1b93dd885f34" group-title="Costa Rica | Unknown region | Unknown city",Mundo Beatles Radio
+https://live.streamingradiosmr.com/8512/stream
+#EXTINF:-1 tvg-id="49d80fb7-d4f1-406e-bdd3-bca2b32f87d8" group-title="Costa Rica | Unknown region | Unknown city",Mundo Rock Radio
+https://as100.globalhost1.com/8046/stream
+#EXTINF:-1 tvg-id="5294bfc0-f12d-4f03-89a4-a0271768face" group-title="Costa Rica | Unknown region | Unknown city",Máxima Digital
+https://host.rowrigo.com:8030/maximacr
+#EXTINF:-1 tvg-id="a5bf09aa-732f-4e94-bd92-35e7f29cd636" tvg-logo="https://mmo.aiircdn.com/943/63d062c76c332.png" group-title="Costa Rica | Unknown region | Unknown city",Nueve Cuatro Siete - 94.7 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/CRC_947AAC.aac?_=819140
+#EXTINF:-1 tvg-id="c9a35531-f217-4d38-b5f8-44e0c4fe0e70" group-title="Costa Rica | Unknown region | Unknown city",Oldies Hits Inglés
+https://centova01.logicahost.com.br:20037/live
+#EXTINF:-1 tvg-id="6bf0957e-724c-443a-be46-63df0480ecc4" group-title="Costa Rica | Unknown region | Unknown city",onda digital fm sancarlos
+https://radio.serviciosderadio.com/listen/onda_digital_fm_costa_rica/radio.aac
+#EXTINF:-1 tvg-id="0dff21ac-5537-4826-85cf-928195ec43bb" group-title="Costa Rica | Unknown region | Unknown city",One Hits Radio
+https://stream.zeno.fm/qd59r9pdx98uv
+#EXTINF:-1 tvg-id="c23c49fd-ae59-48a9-8ce7-1bc964cea77d" group-title="Costa Rica | Unknown region | Unknown city",Orbit Live
+https://stream.zeno.fm/v5z8tg2cswzuv
+#EXTINF:-1 tvg-id="3495e01e-2517-4446-a17a-1680aa6cc531" group-title="Costa Rica | Unknown region | Unknown city",Osa Radio Online
+https://radioscr.digitaltvcr.xyz/listen/osaonline/osaradio
+#EXTINF:-1 tvg-id="f9f95e02-9bb9-4428-a649-4465adacae6e" tvg-logo="https://puertolimonradio.com/uploads/pwa/icon-512x512_1766111294.png" group-title="Costa Rica | Unknown region | Unknown city",Puerto Limón Radio
+https://puertolimonradio-rowrigos.radioca.st/live
+#EXTINF:-1 tvg-id="b62d661b-12e2-4347-9b75-562e2027316f" group-title="Costa Rica | Unknown region | Unknown city",RADIO 1075
+http://65.60.45.74:8400/;stream/1;
+#EXTINF:-1 tvg-id="a4d9f60d-57e4-401f-a09b-c1902de47e6d" group-title="Costa Rica | Unknown region | Unknown city",Radio Ambiente 102.1 FM
+https://stream.zeno.fm/lwvdix3ppnytv
+#EXTINF:-1 tvg-id="1aa6be0b-6223-4f7f-9812-b93b274c7745" group-title="Costa Rica | Unknown region | Unknown city",Radio Casino
+https://host.rowrigo.com/listen/radiocasino/radiocasino
+#EXTINF:-1 tvg-id="5d95ee54-074f-4510-b490-6197e7e5283b" group-title="Costa Rica | Unknown region | Unknown city",Radio Centro
+https://radio.standishco.com:8200/stream
+#EXTINF:-1 tvg-id="6b61695b-1e58-4676-a822-c99d623eebb6" tvg-logo="https://static.wixstatic.com/media/6245ae_d32b65ac4c2e42808018074e871fd195~mv2.png" group-title="Costa Rica | Unknown region | Unknown city",Radio CR NIC
+https://stream.zeno.fm/mvz2kbyr6s8uv
+#EXTINF:-1 tvg-id="a3edcb6c-2f98-4cff-8467-f9e91a6b749a" group-title="Costa Rica | Unknown region | Unknown city",Radio Cristiana Costa Rica
+https://stream.zeno.fm/mxvhs9rxcfhvv
+#EXTINF:-1 tvg-id="875c0c80-4657-4482-b663-0232920893e9" group-title="Costa Rica | Unknown region | Unknown city",Radio Cultural Maleku
+https://stream.zeno.fm/btufrmu8cm0uv
+#EXTINF:-1 tvg-id="d4dfd67d-3037-48f2-8830-229d5cd7c871" group-title="Costa Rica | Unknown region | Unknown city",Radio Emmanuel
+https://stream.zeno.fm/82kpcdb7m48uv
+#EXTINF:-1 tvg-id="29b92482-f1e9-46b1-8372-b8a51ad121f8" tvg-logo="https://platform-upload.cdn-brlogic.com/251793/mobileicon/2f83035b8a18814fbb0249ca466b1fdd.png" group-title="Costa Rica | Unknown region | Unknown city",Radio Emunah CR
+https://servidor39.brlogic.com:7010/live
+#EXTINF:-1 tvg-id="30126690-3933-448e-a7f9-72ed1d68c4e6" tvg-logo="https://img1.wsimg.com/isteam/ip/75380f17-280f-498d-bd00-2b95796dbc8f/favicon/36822f9c-a9dd-4dd7-9ee9-abc74eb083f7.png/:/rs=w:180,h:180,m" group-title="Costa Rica | Unknown region | Unknown city",Radio Extrema de Costa Rica
+https://sp.unoredcdn.net:7065/stream
+#EXTINF:-1 tvg-id="3e1eb514-125f-4313-afd8-bd0f7bb1accf" group-title="Costa Rica | Unknown region | Unknown city",Radio Francismar
+https://www.radiofrancismar.com/radio/
+#EXTINF:-1 tvg-id="74cf9cc6-5ca9-4d5c-9a40-66334886b696" group-title="Costa Rica | Unknown region | Unknown city",Radio Guachi
+https://stream.zeno.fm/jaovug37fhztv
+#EXTINF:-1 tvg-id="e502d6bf-6514-4462-9d31-47a4973553f1" tvg-logo="https://kabod.cr/assets/apple-touch-icon.png" group-title="Costa Rica | Unknown region | Unknown city",Radio Kabod
+https://stream.zeno.fm/xt0cg7k0pnhvv
+#EXTINF:-1 tvg-id="05025e6d-f7c8-44f4-8280-cf5e7002522a" tvg-logo="https://radiolivepower.net/wp-content/uploads/2025/06/iconolivepower-300x300.webp" group-title="Costa Rica | Unknown region | Unknown city",Radio Live Power
+https://cdn4.onstream.audio/proxy/livepow/stream
+#EXTINF:-1 tvg-id="14ccb99a-12b5-43b5-ba9b-1e92de1d44d2" group-title="Costa Rica | Unknown region | Unknown city",Radio Malpaís
+https://stm1.hostingtico.com:8006/stream
+#EXTINF:-1 tvg-id="39866648-5a87-11e9-a622-52543be04c81" group-title="Costa Rica | Unknown region | Unknown city",Radio María Costa Rica - 100.7 FM
+http://dreamsiteradiocp2.com:8044/stream
+#EXTINF:-1 tvg-id="bc1c6c37-914f-480b-a0b5-4d48a757febf" tvg-logo="https://radiomejimhs.com/uploads/pwa/icon-512x512_1763989923.jpg" group-title="Costa Rica | Unknown region | Unknown city",Radio Mejim HS
+https://host.rowrigo.com/radio/8130/radiomejimhs
+#EXTINF:-1 tvg-id="aab46e15-8d19-47af-971f-dfd025d3f8f7" group-title="Costa Rica | Unknown region | Unknown city",Radio Misericordia Juvenil
+https://stream.zeno.fm/4uwe49beakhvv
+#EXTINF:-1 tvg-id="de36932d-7929-4a06-b6a3-e23d524e2577" tvg-logo="https://radiomusical.com/wp-content/uploads/2020/11/logo-musical.png" group-title="Costa Rica | Unknown region | Unknown city",Radio Musical 97.5
+https://live.turadio.stream:7005/stream?type=http&nocache=596
+#EXTINF:-1 tvg-id="ded77232-e4ff-43e1-b63e-c97ad2ac220b" group-title="Costa Rica | Unknown region | Unknown city",Radio Omega 105.1 FM
+https://centova.hostingtico.com:7008/;
+#EXTINF:-1 tvg-id="bad3012f-1d2f-4cb1-9942-185b1a8484c2" group-title="Costa Rica | Unknown region | Unknown city",Radio Punto 9
+https://radios.mediosdecostarica.com/8092/stream
+#EXTINF:-1 tvg-id="8c1fb932-4ad6-48ac-ba92-13bb1341d1de" tvg-logo="https://www.radiopzcr.com/wp-content/uploads/2022/10/disco1-300x300.png" group-title="Costa Rica | Unknown region | Unknown city",Radio PZ CR
+http://stream.shoutcastservices.com:8172/:
+#EXTINF:-1 tvg-id="b4590416-b09b-4af3-85d0-db433d0ee6cf" group-title="Costa Rica | Unknown region | Unknown city",Radio Rica
+https://app.sonicpanelradio.com/8110/stream
+#EXTINF:-1 tvg-id="0eeb708a-798d-4008-bedb-b49363ae3aa8" group-title="Costa Rica | Unknown region | Unknown city",Radio Sideral 1340 AM
+http://cdn4.onstream.audio:9125/sideral
+#EXTINF:-1 tvg-id="5ab92e7f-50c8-4384-8577-646ab239de6d" group-title="Costa Rica | Unknown region | Unknown city",Radio Sinaí 103.9 FM
+https://centova12.instainternet.com/proxy/sinaicr/stream;
+#EXTINF:-1 tvg-id="c4793350-3dac-40f2-89de-d27fedf3cac9" group-title="Costa Rica | Unknown region | Unknown city",Radio Sinfonola
+https://live.turadio.stream:7006/
+#EXTINF:-1 tvg-id="65329a30-6ea9-4859-9621-b8c2d6b021a1" group-title="Costa Rica | Unknown region | Unknown city",Radio Sonora 700 AM
+https://stream20.usastreams.com/8022/stream
+#EXTINF:-1 tvg-id="884a4759-193c-43a8-a15c-a61f46c5392e" tvg-logo="https://radiotica.com/wp-content/uploads/2026/06/cropped-Radio-Tica-Logo-180x180.png" group-title="Costa Rica | Unknown region | Unknown city",Radio Tica
+https://radiotica-rowrigos.radioca.st/;.mp3
+#EXTINF:-1 tvg-id="45abe915-ebeb-4b70-b98b-51c19b1b4342" tvg-logo="https://ticosound.com/wp-content/uploads/TS-favicon-180x180.png" group-title="Costa Rica | Unknown region | Unknown city",Radio Ticosound
+https://live.streamingradiosmr.com/8152/stream
+#EXTINF:-1 tvg-id="9ffcdbd5-e8a1-4a80-8751-e61f8bc28fbd" group-title="Costa Rica | Unknown region | Unknown city",Radio Tiempo Final
+https://sonic.mediacp.eu/8126/stream
+#EXTINF:-1 tvg-id="63246077-45ff-4ab0-9b69-eace105212a7" group-title="Costa Rica | Unknown region | Unknown city",Radio Torre Stereo
+https://ssl.hostingtico.com:7000/stream/1/
+#EXTINF:-1 tvg-id="806a7ac2-9f1b-4d44-b547-9fe1bbe8eaef" group-title="Costa Rica | Unknown region | Unknown city",Radio Tropicalisima CR
+https://cdn4.onstream.audio/proxy/tropicalisimacr/stream
+#EXTINF:-1 tvg-id="044fd519-c99c-47a6-bc1c-7dd6f54b3616" group-title="Costa Rica | Unknown region | Unknown city",Radio Unción 106.7 FM
+http://radiouncion.rtvhd.net:9946/;
+#EXTINF:-1 tvg-id="b3358ee5-4993-455f-83a2-36b5a618865c" group-title="Costa Rica | Unknown region | Unknown city",Radio Vida Celestial CR
+https://stream.zeno.fm/2q28yxda568uv
+#EXTINF:-1 tvg-id="9e981499-0faa-486d-ae9c-be8a6897182e" group-title="Costa Rica | Unknown region | Unknown city",Raver Nation Radio Online
+https://stream.zeno.fm/1eu9wzr8uc9uv
+#EXTINF:-1 tvg-id="4287532f-298b-424e-b468-5a39bfa72b4f" tvg-logo="https://i0.wp.com/reggaetico.com/wp-content/uploads/2020/09/cropped-sesion-logo_Mesa-de-trabajo-1-copia.png?fit=180%2C180&ssl=1" group-title="Costa Rica | Unknown region | Unknown city",ReggaeTico Radio
+https://usa17.fastcast4u.com/proxy/tico?mp=/1
+#EXTINF:-1 tvg-id="10e7db92-d6d3-4dee-ba08-8caf16931885" group-title="Costa Rica | Unknown region | Unknown city",ReggaeWorld Radio
+https://usa18.fastcast4u.com/proxy/frortega?mp=/1
+#EXTINF:-1 tvg-id="6d5c128e-439f-493c-94ff-640a8d85cd49" tvg-logo="https://retrohitsradio.co/images/logo-radio-transparent.png" group-title="Costa Rica | Unknown region | Unknown city",Retro Hits Radio CR
+https://retrohitsradio.radioca.st/stream.mp3
+#EXTINF:-1 tvg-id="dc486d42-eeb3-4970-bd6f-4af1adc57c9c" tvg-logo="https://cdn1.artcltn.com/storage/39578/01a25b54-9b44-702c-b47c-9fa6aaa80dc2/logo_de_rockala2.jpg" group-title="Costa Rica | Unknown region | Unknown city",Rock a La 2
+https://streaming.radio.co/s0ebd65fd5/listen
+#EXTINF:-1 tvg-id="e723db05-a9f7-4b58-9b40-6e59fbeb760d" group-title="Costa Rica | Unknown region | Unknown city",Señal Radio Elite
+https://stream20.usastreams.com/8008/;
+#EXTINF:-1 tvg-id="466445df-8e85-4c00-adc4-25ed786b9fcb" tvg-logo="https://www.radioshiloh.com/icons/apple-touch-icon.png?v=20260715" group-title="Costa Rica | Unknown region | Unknown city",Shiloh Costa Rica Radio
+https://c15.radioboss.fm:8626/stream
+#EXTINF:-1 tvg-id="bd28d2c9-791a-4543-b671-8e1f65cf4079" group-title="Costa Rica | Unknown region | Unknown city",Siglo 21 Radio
+https://stream.zeno.fm/53f898p741zuv
+#EXTINF:-1 tvg-id="398518f5-470c-48e6-9d0a-0389c470d519" group-title="Costa Rica | Unknown region | Unknown city",Smooth Feeling
+https://stream.zeno.fm/eqrf9mmfeg8uv
+#EXTINF:-1 tvg-id="d81b40b4-0ead-4f68-bb0b-a878e189d8e9" group-title="Costa Rica | Unknown region | Unknown city",Stereo Vida 102.1 FM
+https://stream.zeno.fm/5et6h417m5zuv
+#EXTINF:-1 tvg-id="a4bdefb9-4cf1-4c2a-8f23-e9403b5cd019" tvg-logo="https://s3.amazonaws.com/cdn.radionewproject.com/159483f7bfc97d1739e349a93daa2baa.jpg" group-title="Costa Rica | Unknown region | Unknown city",Super Radio 102.3
+http://superradio.rtvhd.net:8010/stream/1/
+#EXTINF:-1 tvg-id="fbdea1dd-aef2-4c98-b98c-239a8e1bb03d" tvg-logo="https://thebeatlesradio.com/uploads/sitio/logo_6867de12580c3.png" group-title="Costa Rica | Unknown region | Unknown city",The Beatles Radio
+https://host.rowrigo.com:8100/thebeatlesradio
+#EXTINF:-1 tvg-id="36c4e9b4-c9a2-4133-ad6a-e87169ce09ee" group-title="Costa Rica | Unknown region | Unknown city",Tico CR Radio
+https://ticocr-rowrigos.radioca.st/stream
+#EXTINF:-1 tvg-id="74039849-26f7-43f8-aa55-90827e0ae4bb" group-title="Costa Rica | Unknown region | Unknown city",TV Radio Gracia y Verdad
+https://radio.grscr.com/listen/radio_gracia_y_verdad/radio.mp3
+#EXTINF:-1 tvg-id="bdc4af1f-1c90-4c7f-b207-29e21e977da6" tvg-logo="https://s3.amazonaws.com/cdn.radionewproject.com/2ceff7f48f0d205be4d94c74a052623f.jpg" group-title="Costa Rica | Unknown region | Unknown city",Urbano 106 105.9
+https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/stream/1/
+#EXTINF:-1 tvg-id="08ac9892-2746-4608-9189-22f6370e7a35" group-title="Costa Rica | Unknown region | Unknown city",Vida al Máximo Radio
+https://stream.zeno.fm/0z2k0tsmx38uv
+#EXTINF:-1 tvg-id="3243cf84-b9ad-4ac3-b7e8-b999f16319c1" group-title="Costa Rica | Unknown region | Unknown city",Vieven FM
+https://a7.asurahosting.com:7440/radio.mp3
+#EXTINF:-1 tvg-id="c246f820-0e0e-4231-8448-07dbd1f37e28" tvg-logo="https://visiticas.com/images/visiticas-logo-600.png" group-title="Costa Rica | Unknown region | Unknown city",Visiticas
+https://radio.triptica.com/listen/visiticas/visiticas.aac
